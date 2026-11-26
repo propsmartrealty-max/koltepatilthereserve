@@ -55,7 +55,6 @@ http://thereserve.koltepatil.digital/*    https://thereserve.koltepatil.digital/
 # ------------------------------------------------------------------------------
 /the-reserve/*              /overview 301
 /kolte-patil-the-reserve/*  /overview 301
-/vyana/*                    /the-residences 301
 /project/the-reserve        /overview 301
 /home                       / 301
 /index.html                 / 301

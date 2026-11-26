@@ -16,6 +16,8 @@ const INDEXNOW_KEY = process.env.INDEXNOW_KEY || 'koltepatilthereserve2026';
 
 const HIGH_PRIORITY_URLS = [
   `${BASE_URL}/`,
+  `${BASE_URL}/vyana`,
+  `${BASE_URL}/kolte-patil-vyana-the-reserve`,
   `${BASE_URL}/kolte-patil-the-reserve-price`,
   `${BASE_URL}/kolte-patil-the-reserve-brochure`,
   `${BASE_URL}/kolte-patil-the-reserve-floor-plans`,

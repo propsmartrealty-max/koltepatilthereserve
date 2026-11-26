@@ -195,6 +195,8 @@ export default function RevealFooter() {
             {/* Cluster 1: Configurations & Residences */}
             <div className="flex flex-col gap-2">
               <span className="text-white font-medium text-xs text-[#D4AF37] mb-1">Configurations &amp; Living</span>
+              <Link href="/vyana" className="hover:text-white transition-colors font-medium text-[#D4AF37]">Vyana Phase 1 Official Portal</Link>
+              <Link href="/kolte-patil-vyana-the-reserve" className="hover:text-white transition-colors">Kolte Patil Vyana Sinhgad Road</Link>
               <Link href="/the-residences/2-bhk-pune" className="hover:text-white transition-colors">2 BHK Flats Sinhgad Road (791 Sq.Ft.)</Link>
               <Link href="/the-residences/3-bhk-pune" className="hover:text-white transition-colors">3 BHK Luxury Residences Pune (1,016 Sq.Ft.)</Link>
               <Link href="/the-residences/4-bhk-pune" className="hover:text-white transition-colors">4 BHK Sky Suites &amp; Combined Residences</Link>

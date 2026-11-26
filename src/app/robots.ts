@@ -16,6 +16,8 @@ export default function robots(): MetadataRoute.Robots {
           'Googlebot-News',
           'Google-InspectionTool',
           'Google-Extended',
+          'GoogleOther',
+          'Google-CloudVertexBot',
           'Mediapartners-Google',
           'Storebot-Google',
           'Bingbot',

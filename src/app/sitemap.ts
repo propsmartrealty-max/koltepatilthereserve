@@ -54,6 +54,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 1. High-Priority Core Landing Pages
   const coreRoutes = [
     { route: '', priority: 1.0, changeFrequency: 'daily' as const },
+    { route: '/vyana', priority: 0.99, changeFrequency: 'daily' as const },
+    { route: '/kolte-patil-vyana-the-reserve', priority: 0.98, changeFrequency: 'daily' as const },
     { route: '/kolte-patil-the-reserve-price', priority: 0.98, changeFrequency: 'daily' as const },
     { route: '/kolte-patil-the-reserve-brochure', priority: 0.98, changeFrequency: 'daily' as const },
     { route: '/kolte-patil-the-reserve-floor-plans', priority: 0.98, changeFrequency: 'daily' as const },

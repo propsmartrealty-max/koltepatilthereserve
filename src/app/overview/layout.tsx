@@ -24,7 +24,6 @@ export default function OverviewLayout({ children }: { children: React.ReactNode
 
   return (
     <>
-      <h1 className="sr-only">The Reserve by Kolte Patil Sinhgad Road - Overview</h1>
       <Script id="json-ld-overview" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {children}
     </>

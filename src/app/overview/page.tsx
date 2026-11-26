@@ -48,16 +48,18 @@ export default function OverviewPage() {
           </motion.p>
           <motion.h1 
             initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, delay: 0.4 }}
-            className="text-5xl md:text-7xl lg:text-8xl font-light tracking-tighter mb-8 text-white drop-shadow-xl"
+            className="text-4xl sm:text-6xl md:text-7xl font-serif tracking-tight mb-6 text-white drop-shadow-xl"
           >
-            Some addresses are built.<br />
-            <span className="italic text-[#d4af37]">This one was set aside.</span>
+            Kolte Patil The Reserve
+            <span className="block font-light text-2xl sm:text-3xl md:text-4xl text-[#d4af37] tracking-wider mt-2">
+              21.03-Acre Riverside Sanctuary, Sinhgad Road
+            </span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 0.8 }}
-            className="text-white/80 text-lg md:text-xl font-light max-w-2xl mx-auto"
+            className="text-white/80 text-base md:text-xl font-light max-w-2xl mx-auto italic"
           >
-            A 21-acre sanctuary of ultra-luxury riverside residences designed for those who demand the absolute best in life.
+            Some addresses are built. This one was set aside.
           </motion.p>
         </div>
       </section>

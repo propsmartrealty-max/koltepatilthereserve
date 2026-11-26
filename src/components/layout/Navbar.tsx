@@ -13,6 +13,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Overview", href: "/overview" },
+    { name: "Vyana Phase 1", href: "/vyana" },
     { name: "Floor Plans", href: "/kolte-patil-the-reserve-floor-plans" },
     { name: "Pricing", href: "/kolte-patil-the-reserve-price" },
     { name: "Towers", href: "/kolte-patil-the-reserve-towers" },

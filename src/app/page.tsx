@@ -119,6 +119,9 @@ export default function Home() {
             <span className="block font-light text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#D4AF37] tracking-[0.08em] mt-2">
               by Kolte-Patil
             </span>
+            <span className="block font-sans text-xs sm:text-sm md:text-base font-semibold tracking-[0.25em] uppercase text-white/80 mt-4">
+              Vyana Phase 1 • Sinhgad Road, Pune
+            </span>
           </motion.h1>
 
           {/* Narrative Subtitle (Targeted by Google Assistant / Voice Search Speakable Schema) */}

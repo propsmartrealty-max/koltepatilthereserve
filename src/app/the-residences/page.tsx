@@ -39,9 +39,12 @@ export default function TheResidences() {
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.4 }}
-            className="font-serif text-5xl md:text-[8rem] leading-none mb-12 text-slate-100 uppercase tracking-tight"
+            className="font-serif text-4xl sm:text-6xl md:text-7xl leading-tight mb-8 text-slate-100 uppercase tracking-tight"
           >
-            Residences.
+            Vyana Residences
+            <span className="block font-light text-2xl sm:text-3xl md:text-4xl text-[#d4af37] tracking-wider mt-2">
+              The Reserve by Kolte Patil
+            </span>
           </motion.h1>
         </div>
       </div>
