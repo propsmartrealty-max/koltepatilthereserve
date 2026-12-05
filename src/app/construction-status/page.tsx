@@ -6,14 +6,9 @@ import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
 import { 
   Building2, 
   ShieldCheck, 
-  Calendar, 
-  CheckCircle2, 
-  Layers, 
   HardHat, 
   Clock, 
-  Sparkles, 
-  Camera, 
-  ArrowRight 
+  Camera 
 } from "lucide-react";
 
 export const metadata: Metadata = {

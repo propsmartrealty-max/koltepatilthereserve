@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { MapPin, Phone, MessageCircle, ExternalLink, ShieldCheck } from "lucide-react";
+import { MapPin, MessageCircle, ExternalLink, ShieldCheck } from "lucide-react";
 import { useConcierge } from "@/context/ConciergeContext";
 
 export default function RevealFooter() {

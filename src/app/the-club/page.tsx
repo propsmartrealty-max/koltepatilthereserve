@@ -1,6 +1,5 @@
 "use client";
 
-import RevealFooter from "@/components/layout/RevealFooter";
 import HorizontalScroll from "@/components/ui/HorizontalScroll";
 import Image from "next/image";
 import { useState } from "react";

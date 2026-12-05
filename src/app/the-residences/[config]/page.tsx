@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
-import { Calendar, MessageCircle, ShieldCheck, Ruler, ArrowRight } from "lucide-react";
+import { MessageCircle, ShieldCheck, Ruler } from "lucide-react";
 
 export async function generateStaticParams() {
   return Object.keys(configData).map((cfg) => ({

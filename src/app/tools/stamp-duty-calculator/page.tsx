@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from 'react';
-import RevealFooter from "@/components/layout/RevealFooter";
 import { motion } from "framer-motion";
 
 export default function StampDutyCalculator() {

@@ -126,7 +126,10 @@ export const metadata: Metadata = {
     site: "@koltepatilltd",
   },
   verification: {
-    google: "_KeXkPdmvdlGxf7txGc-eGMTTLpaxsssiNgaIHAX_IA",
+    google: [
+      "_KeXkPdmvdlGxf7txGc-eGMTTLpaxsssiNgaIHAX_IA",
+      "VU-EOSplCFYBZtl4QpzXU4VucNJ7Noa26k5J-3xVO-E",
+    ],
   },
   robots: {
     index: true,
@@ -153,9 +156,6 @@ export default function RootLayout({
       className={`${outfit.variable} ${cinzel.variable} h-full antialiased`}
     >
       <head>
-        <meta name="google-site-verification" content="_KeXkPdmvdlGxf7txGc-eGMTTLpaxsssiNgaIHAX_IA" />
-        <meta name="google-site-verification" content="VU-EOSplCFYBZtl4QpzXU4VucNJ7Noa26k5J-3xVO-E" />
-        
         {/* Geo & Local Search Signals for Google SERP */}
         <meta name="geo.region" content="IN-MH" />
         <meta name="geo.placename" content="Vadgaon Khurd, Sinhgad Road, Pune" />

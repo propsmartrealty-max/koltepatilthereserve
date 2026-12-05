@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import Script from "next/script";
 import { getAllInsights, getAllGuides, getAllCompares } from "@/lib/mdx";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
-import { BookOpen, Calendar, ArrowRight, Sparkles, Compass, ShieldCheck } from "lucide-react";
+import { Calendar, ArrowRight, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Pune Real Estate Editorial & Market Reports | Kolte Patil The Reserve",

@@ -7,18 +7,8 @@ import { motion } from "framer-motion";
 import { useConcierge } from "@/context/ConciergeContext";
 import RevealFooter from "@/components/layout/RevealFooter";
 import {
-  ShieldCheck,
   Calendar,
-  Maximize2,
-  CheckCircle2,
-  MapPin,
-  Building2,
-  Waves,
-  Trees,
-  Compass,
-  Download,
-  Phone,
-  ArrowRight
+  Download
 } from "lucide-react";
 
 export default function VyanaPage() {

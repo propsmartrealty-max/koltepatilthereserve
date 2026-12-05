@@ -7,15 +7,8 @@ import {
   ShieldCheck, 
   CheckCircle2, 
   ExternalLink, 
-  Building2, 
-  Landmark, 
-  FileText, 
-  QrCode, 
   Scale, 
-  Calendar, 
-  Sparkles,
-  MapPin,
-  Lock
+  Lock 
 } from "lucide-react";
 
 export const metadata: Metadata = {

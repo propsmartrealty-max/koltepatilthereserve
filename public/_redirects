@@ -1,23 +1,8 @@
 # ==============================================================================
-# CLOUDFLARE PAGES EDGE 301 REDIRECTS & CANONICAL DOMAIN HARDENING
-# Apex Domain: koltepatil.digital
-# Target Canonical: https://thereserve.koltepatil.digital
+# CLOUDFLARE PAGES EDGE 301 REDIRECTS & CANONICAL PATH NORMALIZATION
+# Domain-level redirects (apex koltepatil.digital, www.koltepatil.digital,
+# and HTTP -> HTTPS) are enforced at the Cloudflare Zone Edge Ruleset level.
 # ==============================================================================
-
-# 1. Staging Domain (.pages.dev) -> Canonical Custom Domain
-https://koltepatilthereserve.pages.dev/*  https://thereserve.koltepatil.digital/:splat  301!
-http://koltepatilthereserve.pages.dev/*   https://thereserve.koltepatil.digital/:splat  301!
-
-# 2. Apex koltepatil.digital -> Canonical Subdomain
-https://koltepatil.digital/*              https://thereserve.koltepatil.digital/:splat  301!
-http://koltepatil.digital/*               https://thereserve.koltepatil.digital/:splat  301!
-
-# 3. www.koltepatil.digital -> Canonical Subdomain
-https://www.koltepatil.digital/*          https://thereserve.koltepatil.digital/:splat  301!
-http://www.koltepatil.digital/*           https://thereserve.koltepatil.digital/:splat  301!
-
-# 4. Insecure HTTP -> Forced HTTPS
-http://thereserve.koltepatil.digital/*    https://thereserve.koltepatil.digital/:splat  301!
 
 # ------------------------------------------------------------------------------
 # RSS & Syndication Feed Redirects

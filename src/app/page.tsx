@@ -10,14 +10,11 @@ import MasterplanNavigator from "@/components/home/MasterplanNavigator";
 import CompetitorComparison from "@/components/home/CompetitorComparison";
 import {
   Calendar,
-  FileText,
   MapPin,
   Maximize2,
   CheckCircle2,
   ArrowRight,
-  ShieldCheck,
   Compass,
-  Trees,
   Waves,
   Building2,
   Phone,

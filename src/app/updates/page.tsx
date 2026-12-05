@@ -1,5 +1,4 @@
 
-import RevealFooter from "@/components/layout/RevealFooter";
 import Image from "next/image";
 
 export const metadata = {

@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
 
-import RevealFooter from '@/components/layout/RevealFooter';
 import Link from 'next/link';
 
 const ArchitecturalModel3D = dynamic(() => import('@/components/ui/ArchitecturalModel3D'), { 

@@ -5,14 +5,7 @@ import Script from "next/script";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
 import { 
   Building2, 
-  ShieldCheck, 
-  Compass, 
-  Maximize2, 
-  Sparkles, 
-  Layers, 
-  ArrowRight,
-  Eye,
-  CheckCircle2
+  Eye
 } from "lucide-react";
 
 export const metadata: Metadata = {

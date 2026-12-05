@@ -4,16 +4,10 @@ import Link from "next/link";
 import Script from "next/script";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
 import { 
-  FileText, 
   Download, 
-  ShieldCheck, 
   Eye, 
   Sparkles, 
-  CheckCircle2, 
-  Building2, 
-  Layers, 
-  MapPin, 
-  PhoneCall 
+  CheckCircle2 
 } from "lucide-react";
 
 export const metadata: Metadata = {

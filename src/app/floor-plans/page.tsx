@@ -4,8 +4,6 @@ import { motion } from 'framer-motion';
 import { useState } from 'react';
 import Image from 'next/image';
 
-import RevealFooter from '@/components/layout/RevealFooter';
-
 const plans = {
   '3BHK': {
     name: 'Vyana 3 BHK Luxury Residence',

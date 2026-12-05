@@ -5,7 +5,6 @@ import Image from 'next/image';
 import Script from 'next/script';
 import Link from 'next/link';
 import MagneticButton from '@/components/ui/MagneticButton';
-import RevealFooter from '@/components/layout/RevealFooter';
 
 const schema = {
   "@context": "https://schema.org",

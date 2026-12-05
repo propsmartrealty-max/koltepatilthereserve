@@ -4,15 +4,7 @@ import Link from "next/link";
 import Script from "next/script";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
 import { 
-  Calendar, 
-  ShieldCheck, 
-  Clock, 
-  CheckCircle2, 
-  Building2, 
-  Sparkles, 
-  FileText, 
-  ArrowRight,
-  Landmark,
+  Calendar,
   Scale
 } from "lucide-react";
 

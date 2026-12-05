@@ -1,17 +1,11 @@
 "use client";
 
-import RevealFooter from "@/components/layout/RevealFooter";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 
 export default function TheResidences() {
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
-
-  const floorplans = [
-    { type: "Vyana 2 BHK Riverside Residence", size: "791 sq.ft. (Carpet Area)", price: "Enquire for Pricing" },
-    { type: "Vyana 3 BHK Luxury Residence", size: "1,016 sq.ft. (Carpet Area)", price: "Enquire for Pricing" }
-  ];
 
   return (
     <div className="relative bg-slate-950 text-slate-100 selection:bg-[#d4af37] selection:text-white">

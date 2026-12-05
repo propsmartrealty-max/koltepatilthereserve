@@ -1,4 +1,3 @@
-import RevealFooter from "@/components/layout/RevealFooter";
 import Link from "next/link";
 import Image from "next/image";
 

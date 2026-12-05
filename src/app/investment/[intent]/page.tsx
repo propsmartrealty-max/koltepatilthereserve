@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
-import { Calendar, MessageCircle, TrendingUp, ShieldCheck } from "lucide-react";
+import { Calendar, MessageCircle, TrendingUp } from "lucide-react";
 
 export async function generateStaticParams() {
   return Object.keys(investmentData).map((inv) => ({

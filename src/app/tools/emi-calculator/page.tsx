@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
-import RevealFooter from "@/components/layout/RevealFooter";
 import { motion } from "framer-motion";
 
 

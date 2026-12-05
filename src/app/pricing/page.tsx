@@ -5,16 +5,10 @@ import Script from "next/script";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
 import { 
   ShieldCheck, 
-  CheckCircle2, 
-  Download, 
-  Calendar, 
   Landmark, 
-  HelpCircle, 
   Sparkles,
-  ArrowRight,
   Calculator,
-  Percent,
-  FileSpreadsheet
+  Percent
 } from "lucide-react";
 
 export const metadata: Metadata = {

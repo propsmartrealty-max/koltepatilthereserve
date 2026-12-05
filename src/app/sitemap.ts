@@ -69,20 +69,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/kolte-patil-the-reserve-specifications', priority: 0.92, changeFrequency: 'weekly' as const },
     { route: '/kolte-patil-the-reserve-contact', priority: 0.92, changeFrequency: 'daily' as const },
     { route: '/overview', priority: 0.95, changeFrequency: 'daily' as const },
-    { route: '/pricing', priority: 0.95, changeFrequency: 'daily' as const },
-    { route: '/brochure', priority: 0.95, changeFrequency: 'daily' as const },
-    { route: '/towers', priority: 0.92, changeFrequency: 'weekly' as const },
-    { route: '/construction-status', priority: 0.92, changeFrequency: 'daily' as const },
-    { route: '/possession-date', priority: 0.92, changeFrequency: 'weekly' as const },
     { route: '/the-residences', priority: 0.95, changeFrequency: 'daily' as const },
-    { route: '/floor-plans', priority: 0.95, changeFrequency: 'daily' as const },
-    { route: '/master-layout', priority: 0.9, changeFrequency: 'weekly' as const },
-    { route: '/master-plan', priority: 0.9, changeFrequency: 'weekly' as const },
-    { route: '/amenities', priority: 0.9, changeFrequency: 'weekly' as const },
-    { route: '/specifications', priority: 0.9, changeFrequency: 'weekly' as const },
-    { route: '/location', priority: 0.9, changeFrequency: 'weekly' as const },
     { route: '/investment', priority: 0.9, changeFrequency: 'weekly' as const },
-    { route: '/contact', priority: 0.9, changeFrequency: 'daily' as const },
     { route: '/residences', priority: 0.85, changeFrequency: 'weekly' as const },
     { route: '/the-club', priority: 0.85, changeFrequency: 'weekly' as const },
     { route: '/the-vision', priority: 0.85, changeFrequency: 'weekly' as const },
@@ -160,14 +148,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: defaultImages,
   }));
 
-  // 8. Dynamic Project Feature Pages
-  const projectRoutes = Object.keys(projectData).map((feat) => ({
-    url: `${baseUrl}/project/${feat}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.85,
-    images: getImagesForRoute(`/project/${feat}`),
-  }));
+  // 8. Dynamic Project Feature Pages (exclude routes redirected in _redirects)
+  const projectRoutes = Object.keys(projectData)
+    .filter((feat) => feat !== 'rera-approvals-pm1261012600748')
+    .map((feat) => ({
+      url: `${baseUrl}/project/${feat}`,
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+      images: getImagesForRoute(`/project/${feat}`),
+    }));
 
   // 9. Interactive Financial SEO Tools
   const toolRoutes = [

@@ -124,21 +124,13 @@ async function main() {
   console.log(`[SEO Engine] Target Sitemap: ${SITEMAP_URL}`);
   console.log(`[SEO Engine] Submitting ${HIGH_PRIORITY_URLS.length} high-priority canonical URLs...`);
 
-  // 1. Google Sitemap & RSS Ping
-  const googlePing = await pingUrl(`https://www.google.com/ping?sitemap=${encodeURIComponent(SITEMAP_URL)}`);
-  console.log(`[Google Sitemap Ping] Status: ${googlePing.status || googlePing.error}`);
+  // 1. Verify Canonical Sitemap & Feeds are live (Google/Bing deprecated /ping?sitemap= endpoints)
+  for (const endpoint of [`${BASE_URL}/sitemap.xml`, `${BASE_URL}/rss.xml`, `${BASE_URL}/feed.xml`, `${BASE_URL}/robots.txt`]) {
+    const check = await pingUrl(endpoint);
+    console.log(`[Feed/Sitemap Health] ${endpoint} -> ${check.status || check.error}`);
+  }
 
-  const googleRssPing = await pingUrl(`https://www.google.com/ping?sitemap=${encodeURIComponent(`${BASE_URL}/rss.xml`)}`);
-  console.log(`[Google RSS Ping] Status: ${googleRssPing.status || googleRssPing.error}`);
-
-  // 2. Bing Sitemap & RSS Ping
-  const bingPing = await pingUrl(`https://www.bing.com/ping?sitemap=${encodeURIComponent(SITEMAP_URL)}`);
-  console.log(`[Bing Sitemap Ping] Status: ${bingPing.status || bingPing.error}`);
-
-  const bingRssPing = await pingUrl(`https://www.bing.com/ping?sitemap=${encodeURIComponent(`${BASE_URL}/rss.xml`)}`);
-  console.log(`[Bing RSS Ping] Status: ${bingRssPing.status || bingRssPing.error}`);
-
-  // 3. IndexNow Batch Submission
+  // 2. IndexNow Batch Submission (Bing, Yahoo, Yandex, Naver, Seznam)
   const indexNowResult = await submitIndexNow(DOMAIN, INDEXNOW_KEY, HIGH_PRIORITY_URLS);
   console.log(`[IndexNow] Status: ${indexNowResult.status || indexNowResult.error}`);
 

@@ -2,7 +2,6 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import RevealFooter from '@/components/layout/RevealFooter';
 import Link from 'next/link';
 
 const connectivityCategories = [

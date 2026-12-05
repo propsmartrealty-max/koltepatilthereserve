@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
-import { Calendar, MessageCircle, Sparkles, ShieldCheck } from "lucide-react";
+import { Calendar, MessageCircle, Sparkles } from "lucide-react";
 
 export const revalidate = 3600;
 

@@ -1,6 +1,5 @@
 "use client";
 
-import RevealFooter from "@/components/layout/RevealFooter";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 

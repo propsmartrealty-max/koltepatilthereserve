@@ -1,5 +1,4 @@
 import React from 'react';
-import RevealFooter from "@/components/layout/RevealFooter";
 import Image from "next/image";
 import Script from "next/script";
 import TiltCard from "@/components/ui/TiltCard";
