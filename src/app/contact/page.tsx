@@ -19,7 +19,7 @@ export default function ContactPage() {
     setIsSubmitting(true);
     
     try {
-      await fetch("https://formsubmit.co/ajax/propsmartrealty@gmail.com", {
+      await fetch("/api/lead", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
