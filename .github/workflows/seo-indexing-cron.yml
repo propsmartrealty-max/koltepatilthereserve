@@ -1,4 +1,4 @@
-name: Automated Google & IndexNow Search Engine Dispatch
+name: Automated Google, Gemini & IndexNow Search Engine Dispatch
 
 on:
   push:
@@ -9,9 +9,14 @@ on:
     - cron: '0 4 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: seo-indexing-cron
+  cancel-in-progress: true
+
 jobs:
   index-and-ping:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -19,13 +24,31 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
+          cache: 'npm'
 
-      - name: Execute Automated Search Engine Ping, Infra Audit & IndexNow Dispatch
-        run: |
-          node scripts/generate-rss-feed.mjs
-          node scripts/ping-search-engines.mjs
-          node scripts/audit-infra.mjs
-          curl -sf https://koltepatil-seo-guardian.vikas-yewle.workers.dev/
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Generate RSS & Atom Syndication Feeds
+        run: node scripts/generate-rss-feed.mjs
+
+      - name: Google Search Console Sitemap Sync & IndexNow Dispatch
+        run: node scripts/ping-search-engines.mjs
         env:
           INDEXNOW_KEY: koltepatilthereserve2026
+          GSC_CLIENT_EMAIL: ${{ secrets.GSC_CLIENT_EMAIL }}
+          GSC_PRIVATE_KEY: ${{ secrets.GSC_PRIVATE_KEY }}
+
+      - name: Gemini API SEO & SERP Intelligence Audit
+        run: node scripts/gemini-seo-audit.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Cloudflare Edge, DNS & Well-Known Infra Audit
+        run: node scripts/audit-infra.mjs
+
+      - name: Trigger Cloudflare SEO Guardian Worker Calibration
+        run: |
+          curl -sf https://koltepatil-seo-guardian.vikas-yewle.workers.dev/ | head -c 1000
+          echo ""

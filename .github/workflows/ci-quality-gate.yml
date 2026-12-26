@@ -1,0 +1,52 @@
+name: CI Quality Gate & Gemini SEO Verification
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: ci-quality-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: ESLint & TypeScript Check
+        run: |
+          npm run lint
+          npx tsc --noEmit
+
+      - name: Next.js Static Export Build
+        run: npm run build
+
+      - name: Verify Static Export Artifacts
+        run: |
+          test -f out/index.html
+          test -f out/sitemap.xml
+          test -f out/robots.txt
+          test -f out/rss.xml
+          test -f out/llms.txt
+
+      - name: Gemini API Build & SEO Audit
+        run: node scripts/gemini-seo-audit.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

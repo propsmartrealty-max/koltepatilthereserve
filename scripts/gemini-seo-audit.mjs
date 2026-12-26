@@ -2,8 +2,8 @@
 
 /**
  * Programmatic Gemini SEO & Indexing Intelligence Check
- * Uses GEMINI_API_KEY (from environment) to evaluate sitemap coverage and
- * generate fresh Pune Real Estate SERP recommendations without storing secrets.
+ * Uses GEMINI_API_KEY (from environment) to evaluate sitemap coverage,
+ * agent-discovery endpoints, and Pune Real Estate SERP recommendations.
  */
 
 import fs from 'fs';
@@ -14,18 +14,46 @@ if (!API_KEY) {
   process.exit(0);
 }
 
-async function main() {
-  const sitemapPath = 'out/sitemap.xml';
-  const urlCount = fs.existsSync(sitemapPath)
-    ? (fs.readFileSync(sitemapPath, 'utf8').match(/<loc>/g) || []).length
-    : 0;
+async function getSitemapCount() {
+  const localSitemap = 'out/sitemap.xml';
+  if (fs.existsSync(localSitemap)) {
+    const xml = fs.readFileSync(localSitemap, 'utf8');
+    return {
+      source: 'local (out/sitemap.xml)',
+      count: (xml.match(/<loc>/g) || []).length,
+    };
+  }
 
-  const prompt = `Audit this SEO setup for https://koltepatil.digital/ (The Reserve by Kolte-Patil, Vyana Phase 1, Vadgaon Khurd, Sinhgad Road, Pune, MahaRERA PM1261012600748):
+  for (const url of [
+    'https://koltepatil.digital/sitemap.xml',
+    'https://koltepatilthereserve.pages.dev/sitemap.xml',
+  ]) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) {
+        const xml = await res.text();
+        return {
+          source: url,
+          count: (xml.match(/<loc>/g) || []).length,
+        };
+      }
+    } catch {
+      // try fallback origin
+    }
+  }
+  return { source: 'unavailable', count: 0 };
+}
+
+async function main() {
+  const sitemap = await getSitemapCount();
+
+  const prompt = `Audit this SEO & AI-discovery setup for https://koltepatil.digital/ (The Reserve by Kolte-Patil, Vyana Phase 1, Vadgaon Khurd, Sinhgad Road, Pune, MahaRERA PM1261012600748):
 - Canonical apex URL: https://koltepatil.digital/
-- Sitemap URLs: ${urlCount}
+- Sitemap URLs (${sitemap.source}): ${sitemap.count}
 - RSS/Atom feeds: /rss.xml and /feed.xml
-- Edge: Cloudflare Pages + HTMLRewriter + IndexNow
-Give 3 concise, high-impact Google Search ranking actions for Pune real estate.`;
+- AI Discovery: /llms.txt, /.well-known/api-catalog, /.well-known/agent-card.json, /.well-known/mcp/server-card.json, WebMCP
+- Edge: Cloudflare Pages + HTMLRewriter + seo-guardian Worker + IndexNow + Google Search Console API
+Give 3 concise, high-impact Google Search & AI Overviews ranking actions for Pune real estate.`;
 
   const res = await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(API_KEY)}`,
@@ -34,7 +62,7 @@ Give 3 concise, high-impact Google Search ranking actions for Pune real estate.`
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.2, maxOutputTokens: 250 },
+        generationConfig: { temperature: 0.2, maxOutputTokens: 300 },
       }),
     }
   );
@@ -45,7 +73,15 @@ Give 3 concise, high-impact Google Search ranking actions for Pune real estate.`
   }
   const data = await res.json();
   const text = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
+  console.log(`[Gemini SEO Audit] Sitemap=${sitemap.count} (${sitemap.source})`);
   console.log('[Gemini SEO Recommendations]\n' + text);
+
+  if (process.env.GITHUB_STEP_SUMMARY && text) {
+    fs.appendFileSync(
+      process.env.GITHUB_STEP_SUMMARY,
+      `### Gemini SEO & SERP Intelligence Audit\n- **Sitemap**: ${sitemap.count} URLs (${sitemap.source})\n\n${text}\n\n`
+    );
+  }
 }
 
 main().catch((err) => {

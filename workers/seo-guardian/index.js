@@ -1,4 +1,4 @@
-export default {
+const seoGuardianWorker = {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/health") {
@@ -14,6 +14,8 @@ export default {
     await runCalibration(env);
   },
 };
+
+export default seoGuardianWorker;
 
 async function runCalibration(env) {
   const checks = [
