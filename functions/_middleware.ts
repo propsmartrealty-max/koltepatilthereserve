@@ -105,6 +105,13 @@ export const onRequest = async (context: {
 
   const headers = new Headers(transformed.headers);
   headers.set("X-Edge-Engine", "Cloudflare-HTMLRewriter");
+  headers.set("Content-Language", "en-IN");
+  headers.set(
+    "X-Robots-Tag",
+    url.pathname.startsWith("/thank-you")
+      ? "noindex, nofollow"
+      : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  );
   headers.set("Vary", "Accept");
   headers.append(
     "Link",
