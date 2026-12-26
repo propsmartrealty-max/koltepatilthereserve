@@ -16,7 +16,8 @@ const REDIRECT_HOSTS = ['www.koltepatil.digital', 'thereserve.koltepatil.digital
 function requestHeaders(url) {
   return new Promise((resolve) => {
     const client = url.startsWith('https://') ? https : http;
-    const req = client.request(url, { method: 'HEAD' }, (res) => {
+    const req = client.request(url, { method: 'HEAD', agent: false, timeout: 8000 }, (res) => {
+      res.resume();
       resolve({
         url,
         status: res.statusCode,
@@ -28,6 +29,9 @@ function requestHeaders(url) {
         link: res.headers.link || null,
         contentType: res.headers['content-type'] || null,
       });
+    });
+    req.on('timeout', () => {
+      req.destroy(new Error('Request timeout'));
     });
     req.on('error', (err) => resolve({ url, error: err.message }));
     req.end();
