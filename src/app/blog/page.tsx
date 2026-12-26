@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Script from "next/script";
 import { getAllInsights, getAllGuides, getAllCompares } from "@/lib/mdx";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
-import { Calendar, ArrowRight, Sparkles } from "lucide-react";
+import BlogDirectory, { BlogArticleItem } from "@/components/blog/BlogDirectory";
+import { Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Pune Real Estate Editorial & Market Reports | Kolte Patil The Reserve",
@@ -30,11 +30,32 @@ export default function BlogPage() {
   const guides = getAllGuides();
   const compares = getAllCompares();
 
-  const allArticles = [
-    ...guides.map((g) => ({ ...g, type: "Master Guide", url: `/guides/${g.slug}` })),
-    ...insights.map((i) => ({ ...i, type: "Market Insight", url: `/insights/${i.slug}` })),
-    ...compares.map((c) => ({ ...c, type: "Project Comparison", url: `/compare/${c.slug}` })),
-  ].sort((a, b) => (new Date(a.meta.date) > new Date(b.meta.date) ? -1 : 1));
+  const allArticles: BlogArticleItem[] = [
+    ...guides.map((g) => ({
+      url: `/guides/${g.slug}`,
+      type: "Master Guide" as const,
+      title: g.meta.title,
+      excerpt: g.meta.excerpt,
+      date: g.meta.date,
+      category: g.meta.category,
+    })),
+    ...insights.map((i) => ({
+      url: `/insights/${i.slug}`,
+      type: "Market Insight" as const,
+      title: i.meta.title,
+      excerpt: i.meta.excerpt,
+      date: i.meta.date,
+      category: i.meta.category,
+    })),
+    ...compares.map((c) => ({
+      url: `/compare/${c.slug}`,
+      type: "Project Comparison" as const,
+      title: c.meta.title,
+      excerpt: c.meta.excerpt,
+      date: c.meta.date,
+      category: c.meta.category,
+    })),
+  ].sort((a, b) => (new Date(a.date) > new Date(b.date) ? -1 : 1));
 
   const blogSchema = {
     "@context": "https://schema.org",
@@ -49,10 +70,10 @@ export default function BlogPage() {
     },
     "blogPost": allArticles.map((art) => ({
       "@type": "BlogPosting",
-      "headline": art.meta.title,
-      "description": art.meta.excerpt,
+      "headline": art.title,
+      "description": art.excerpt,
       "url": `https://koltepatil.digital${art.url}`,
-      "datePublished": art.meta.date,
+      "datePublished": art.date,
       "author": {
         "@type": "Organization",
         "name": "Kolte-Patil Research Desk"
@@ -91,56 +112,8 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* ARTICLES GRID */}
-      <section className="py-20 px-6 md:px-12 max-w-7xl mx-auto">
-        <div className="flex items-center justify-between mb-12 border-b border-white/10 pb-6">
-          <span className="font-sans text-xs uppercase tracking-[0.25em] text-[#D4AF37] font-bold">
-            All Publications ({allArticles.length})
-          </span>
-          <span className="text-xs text-white/50 font-light hidden sm:inline">
-            Verified by Kolte-Patil Research Desk • MahaRERA PM1261012600748
-          </span>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {allArticles.map((article) => (
-            <Link
-              key={article.url}
-              href={article.url}
-              className="group flex flex-col justify-between p-7 rounded-3xl bg-[#081E13] border border-white/10 hover:border-[#D4AF37]/50 transition-all duration-300 shadow-xl hover:-translate-y-1"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <span className="px-3 py-1 rounded-full bg-[#0E2E1D] border border-[#D4AF37]/30 text-[10px] uppercase tracking-wider font-semibold text-[#D4AF37]">
-                    {article.type}
-                  </span>
-                  <span className="text-[10px] text-white/40 flex items-center gap-1.5 font-light">
-                    <Calendar className="w-3 h-3 text-[#D4AF37]/60" />
-                    {new Date(article.meta.date).toLocaleDateString("en-IN", {
-                      day: "numeric",
-                      month: "short",
-                      year: "numeric",
-                    })}
-                  </span>
-                </div>
-
-                <h2 className="font-serif text-xl text-white group-hover:text-[#D4AF37] transition-colors line-clamp-2 leading-snug">
-                  {article.meta.title}
-                </h2>
-
-                <p className="mt-3 text-xs text-white/70 font-light leading-relaxed line-clamp-3">
-                  {article.meta.excerpt}
-                </p>
-              </div>
-
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-[#D4AF37] group-hover:text-white transition-colors">
-                <span>Read Full Analysis</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
+      {/* INTERACTIVE ARTICLES DIRECTORY */}
+      <BlogDirectory articles={allArticles} />
 
       {/* INTERNAL LINKING MESH */}
       <section className="py-16 px-6 md:px-12 border-t border-white/10">

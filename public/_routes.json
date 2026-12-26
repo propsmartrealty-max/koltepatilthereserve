@@ -1,7 +1,22 @@
 {
   "version": 1,
   "include": [
-    "/api/*"
+    "/*"
   ],
-  "exclude": []
+  "exclude": [
+    "/_next/static/*",
+    "/images/*",
+    "/fonts/*",
+    "/favicon.ico",
+    "/favicon.png",
+    "/apple-touch-icon.png",
+    "/kolte-patil-logo.png",
+    "/kolte-patil-logo.jpg",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/manifest.json",
+    "/llms.txt",
+    "/rss.xml",
+    "/feed.xml"
+  ]
 }
