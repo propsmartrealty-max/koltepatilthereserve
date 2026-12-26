@@ -430,6 +430,110 @@ export const locationData: Record<string, { title: string; keyword: string; exce
     distance: "7.8 km",
     driveTime: "16 mins",
     highlight: "Upgrade from congested South Pune lanes to 21.03 acres of landscaped riverfront living."
+  },
+  "wagholi": {
+    title: "Flats in Wagholi vs Kolte Patil The Reserve Sinhgad Road Pune",
+    keyword: "Flats in Wagholi Pune vs Sinhgad Road",
+    excerpt: "Compare East Pune's Wagholi & Ivy Estate corridor against The Reserve by Kolte-Patil (Vyana Phase I, MahaRERA PM1261012600748) at Vadgaon Khurd, Sinhgad Road—21.03 acres with PMC civic infrastructure.",
+    distance: "24.5 km",
+    driveTime: "42 mins",
+    highlight: "PMC municipal water, Mutha riverfront views, and Sinhgad Road Elevated Flyover connectivity."
+  },
+  "charholi": {
+    title: "Flats in Charholi & Pride World City Belt vs The Reserve Sinhgad Road",
+    keyword: "Flats in Charholi Pune vs The Reserve",
+    excerpt: "Evaluating North-East Pune townships in Charholi vs Kolte-Patil The Reserve on Sinhgad Road. Compare 791 & 1,016 sq.ft. monolithic Aluform 2 & 3 BHK homes with central Pune proximity.",
+    distance: "25.0 km",
+    driveTime: "45 mins",
+    highlight: "Closer to Kothrud, Swargate Metro, and established South-West Pune schools & hospitals."
+  },
+  "lohegaon": {
+    title: "Flats in Lohegaon & Airport Road vs The Reserve Sinhgad Road Pune",
+    keyword: "Flats in Lohegaon Pune",
+    excerpt: "Compare Lohegaon residential launches with The Reserve by Kolte-Patil—21.03-acre Mutha riverside sanctuary in PMC limits with 19,750 sq.ft. clubhouse and NDA hill views.",
+    distance: "22.5 km",
+    driveTime: "40 mins",
+    highlight: "PMC jurisdiction, low-density 487-unit Vyana Phase I, and 30% EV-ready parking."
+  },
+  "mundhwa": {
+    title: "Flats in Mundhwa & Magarpatta vs The Reserve Sinhgad Road Pune",
+    keyword: "Flats in Mundhwa Pune",
+    excerpt: "Compare Mundhwa's high-rise pricing per sq.ft. against The Reserve by Kolte-Patil on Sinhgad Road, offering larger 2 & 3 BHK river-view homes from ₹85 Lacs*.",
+    distance: "19.5 km",
+    driveTime: "34 mins",
+    highlight: "Significantly lower price-per-sq.ft. with 21.03-acre masterplanned riverside greens."
+  },
+  "undri": {
+    title: "Flats in Undri & NIBM Annex vs The Reserve Sinhgad Road Pune",
+    keyword: "Flats in Undri Pune",
+    excerpt: "South-East Pune buyers comparing Undri with Sinhgad Road choose The Reserve by Kolte-Patil for PMC civic limits, Swargate Metro access, and Mutha riverfront views.",
+    distance: "15.0 km",
+    driveTime: "28 mins",
+    highlight: "Full PMC civic infrastructure with faster access to West Pune & NH-48."
+  },
+  "mohammed-wadi": {
+    title: "Flats in Mohammed Wadi vs Kolte Patil The Reserve Sinhgad Road",
+    keyword: "Flats in Mohammed Wadi Pune",
+    excerpt: "Compare Mohammed Wadi luxury apartments with Vyana Phase I at The Reserve (MahaRERA PM1261012600748)—100% Aluform monolithic build and 84×27 ft. resort pool.",
+    distance: "14.5 km",
+    driveTime: "27 mins",
+    highlight: "Exclusive 21.03-acre riverfront sanctuary by publicly listed Kolte-Patil Developers."
+  },
+  "pisoli": {
+    title: "Flats in Pisoli vs The Reserve by Kolte Patil Sinhgad Road Pune",
+    keyword: "Flats in Pisoli Pune",
+    excerpt: "Upgrade from Pisoli to PMC-limits riverside luxury at The Reserve, Vadgaon Khurd—featuring 791 sq.ft. 2 BHK and 1,016 sq.ft. 3 BHK homes with 70%+ open spaces.",
+    distance: "13.5 km",
+    driveTime: "25 mins",
+    highlight: "Direct Sinhgad Road & Pune Ring Road growth corridor with Kolte-Patil quality."
+  },
+  "pimple-saudagar": {
+    title: "Flats in Pimple Saudagar vs The Reserve Sinhgad Road Pune",
+    keyword: "Flats in Pimple Saudagar Pune",
+    excerpt: "PCMC buyers evaluating Pimple Saudagar resale prices discover brand-new 2 & 3 BHK river-view homes at The Reserve by Kolte-Patil, Sinhgad Road.",
+    distance: "19.0 km",
+    driveTime: "30 mins",
+    highlight: "Brand-new monolithic Aluform construction with 3.05 m ceiling heights."
+  },
+  "pimple-nilakh": {
+    title: "Flats in Pimple Nilakh vs The Reserve by Kolte Patil Pune",
+    keyword: "Flats in Pimple Nilakh Pune",
+    excerpt: "Compare Pimple Nilakh's dense urban pockets with The Reserve's 21.03-acre riverside masterplan at Vadgaon Khurd, connected via NH-48 and upcoming Ring Road.",
+    distance: "18.5 km",
+    driveTime: "29 mins",
+    highlight: "70%+ open landscaped greens, pickleball court, and Mutha riverfront promenade."
+  },
+  "moshi": {
+    title: "Flats in Moshi PCMC vs Kolte Patil The Reserve Sinhgad Road",
+    keyword: "Flats in Moshi Pune",
+    excerpt: "Compare North PCMC Moshi developments against South-West Pune's flagship Kolte-Patil The Reserve (Vyana Phase I, MahaRERA PM1261012600748) in PMC limits.",
+    distance: "27.0 km",
+    driveTime: "42 mins",
+    highlight: "Prime PMC location with immediate proximity to Kothrud, Warje, and Swargate."
+  },
+  "model-colony": {
+    title: "Model Colony & Shivajinagar Families Upgrading to The Reserve Pune",
+    keyword: "Luxury Flats Near Model Colony Pune",
+    excerpt: "Legacy Model Colony families seeking larger gated amenities—19,750 sq.ft. clubhouse, resort pool, and multi-level EV parking—choose The Reserve on Sinhgad Road.",
+    distance: "12.5 km",
+    driveTime: "24 mins",
+    highlight: "Modern G+21 gated township comfort without standalone redevelopment compromises."
+  },
+  "boat-club-road": {
+    title: "Boat Club Road & Koregaon Park Investors | Kolte Patil The Reserve",
+    keyword: "Luxury Real Estate Pune Boat Club Road",
+    excerpt: "HNI investors from Boat Club Road & Koregaon Park diversify into South-West Pune's Ring Road & riverfront growth belt at The Reserve by Kolte-Patil.",
+    distance: "15.5 km",
+    driveTime: "28 mins",
+    highlight: "High capital appreciation entry point backed by Kolte-Patil's 33+ year Pune legacy."
+  },
+  "senapati-bapat-road": {
+    title: "Senapati Bapat Road (SB Road) & Law College Road to The Reserve",
+    keyword: "Flats Near Senapati Bapat Road Pune",
+    excerpt: "Professionals working along SB Road & Law College Road enjoy quick arterial access to The Reserve at Vadgaon Khurd via Sinhgad Road Elevated Flyover.",
+    distance: "11.5 km",
+    driveTime: "22 mins",
+    highlight: "Seamless central-west Pune commute to peaceful riverside living."
   }
 };
 

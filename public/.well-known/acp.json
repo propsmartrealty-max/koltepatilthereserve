@@ -1,0 +1,22 @@
+{
+  "protocol": {
+    "name": "acp",
+    "version": "1.0.0"
+  },
+  "api_base_url": "https://koltepatil.digital/api",
+  "transports": ["http", "https", "json"],
+  "capabilities": {
+    "services": [
+      {
+        "id": "property-concierge",
+        "name": "AI Property Advisor",
+        "endpoint": "https://koltepatil.digital/api/concierge"
+      },
+      {
+        "id": "site-visit-booking",
+        "name": "VIP Site Visit & Cost Sheet Booking",
+        "endpoint": "https://koltepatil.digital/api/lead"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "serverInfo": {
+    "name": "kolte-patil-the-reserve-mcp",
+    "version": "1.0.0"
+  },
+  "protocolVersion": "2025-03-26",
+  "endpoint": "https://koltepatil.digital/mcp",
+  "transport": "streamable-http",
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": { "subscribe": false, "listChanged": false },
+    "prompts": { "listChanged": false }
+  }
+}

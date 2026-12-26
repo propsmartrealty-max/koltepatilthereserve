@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "kolte-patil-the-reserve",
+      "type": "skill-md",
+      "description": "Official property intelligence, floor plans, pricing, MahaRERA PM1261012600748 details, and Pune connectivity for The Reserve by Kolte-Patil (Vyana Phase I), Sinhgad Road.",
+      "url": "https://koltepatil.digital/.well-known/agent-skills/kolte-patil-the-reserve/SKILL.md",
+      "digest": "sha256:8887db51c999f68b12a5c3aa715cfdf84ba91b1e598d29e457e49a28c46e89bc"
+    }
+  ]
+}

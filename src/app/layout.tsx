@@ -9,6 +9,7 @@ import { ConciergeProvider } from "@/context/ConciergeContext";
 import ConciergePanel from "@/components/ui/ConciergePanel";
 import LuxuryConciergePill from "@/components/ui/LuxuryConciergePill";
 import JsonLd from "@/components/seo/JsonLd";
+import WebMcpRegistrar from "@/components/seo/WebMcpRegistrar";
 import LenisProvider from "@/components/ui/LenisProvider";
 import { PulseProvider } from "@/context/PulseContext";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
@@ -205,6 +206,7 @@ export default function RootLayout({
           </Script>
         )}
         <JsonLd />
+        <WebMcpRegistrar />
         <CursorProvider>
           <ConciergeProvider>
             <PulseProvider>

@@ -1,0 +1,53 @@
+# As a condition of accessing this website, you agree to abide by the following
+# content signals (https://contentsignals.org/):
+# search=yes: allow search indexing and snippets
+# ai-train=no: disallow training/fine-tuning foundation models
+# ai-input=yes: allow real-time retrieval/grounding for AI answers
+
+User-Agent: Googlebot
+User-Agent: Googlebot-Image
+User-Agent: Googlebot-Video
+User-Agent: Googlebot-Mobile
+User-Agent: Googlebot-News
+User-Agent: Google-InspectionTool
+User-Agent: Google-Extended
+User-Agent: GoogleOther
+User-Agent: Google-CloudVertexBot
+User-Agent: Mediapartners-Google
+User-Agent: Storebot-Google
+User-Agent: Bingbot
+User-Agent: Applebot
+User-Agent: Applebot-Extended
+User-Agent: GPTBot
+User-Agent: ChatGPT-User
+User-Agent: anthropic-ai
+User-Agent: Claude-Web
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+Content-Signal: ai-train=no, search=yes, ai-input=yes
+Allow: /
+Disallow: /api/
+Disallow: /private/
+Disallow: /thank-you
+
+User-Agent: Bytespider
+User-Agent: Barkrowler
+User-Agent: SeekportBot
+User-Agent: MJ12bot
+User-Agent: DotBot
+User-Agent: PetalBot
+User-Agent: Baiduspider
+User-Agent: YandexBot
+Disallow: /
+
+User-Agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=yes
+Allow: /
+Disallow: /api/
+Disallow: /private/
+Disallow: /thank-you
+
+Host: https://koltepatil.digital
+Sitemap: https://koltepatil.digital/sitemap.xml
+Sitemap: https://koltepatil.digital/rss.xml
+Sitemap: https://koltepatil.digital/feed.xml

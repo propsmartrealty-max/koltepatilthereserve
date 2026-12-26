@@ -1,0 +1,30 @@
+{
+  "name": "Kolte-Patil The Reserve Advisor",
+  "version": "1.0.0",
+  "description": "Official AI Property Advisor for The Reserve by Kolte-Patil (Vyana Phase I, Vadgaon Khurd, Sinhgad Road, Pune, MahaRERA PM1261012600748).",
+  "supportedInterfaces": [
+    {
+      "url": "https://koltepatil.digital/api/concierge",
+      "protocolBinding": "HTTP+JSON"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/markdown"],
+  "skills": [
+    {
+      "id": "property-qa",
+      "name": "Property & MahaRERA Q&A",
+      "description": "Answers verified questions on 2 BHK (791 sq.ft.), 3 BHK (1,016 sq.ft.), MahaRERA PM1261012600748, amenities, and Sinhgad Road connectivity."
+    },
+    {
+      "id": "lead-booking",
+      "name": "VIP Site Visit & Brochure Dispatch",
+      "description": "Submits buyer site visit and cost-sheet requests via /api/lead."
+    }
+  ]
+}

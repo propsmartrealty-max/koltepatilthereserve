@@ -109,3 +109,53 @@
   Cache-Control: public, max-age=31536000, immutable
   Content-Type: image/png
 
+/.well-known/api-catalog
+  Cache-Control: public, max-age=3600
+  Content-Type: application/linkset+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/openid-configuration
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/oauth-authorization-server
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/agent-card.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/agent-skills/index.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/agent-skills/kolte-patil-the-reserve/SKILL.md
+  Cache-Control: public, max-age=3600
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/mcp/server-card.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/acp.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/openapi.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/openapi+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/jwks.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+

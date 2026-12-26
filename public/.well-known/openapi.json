@@ -1,0 +1,67 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "The Reserve by Kolte-Patil API",
+    "version": "1.0.0",
+    "description": "Official AI Property Advisor, Lead Concierge, and Health APIs for The Reserve by Kolte-Patil (Vyana Phase I, Sinhgad Road, Pune, MahaRERA PM1261012600748)."
+  },
+  "servers": [
+    { "url": "https://koltepatil.digital" }
+  ],
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Service health check",
+        "responses": {
+          "200": { "description": "Healthy" }
+        }
+      }
+    },
+    "/api/concierge": {
+      "post": {
+        "summary": "Ask grounded Gemini AI Property Advisor",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["question"],
+                "properties": {
+                  "question": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Grounded answer" }
+        }
+      }
+    },
+    "/api/lead": {
+      "post": {
+        "summary": "Submit VIP site visit or brochure enquiry",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Name": { "type": "string" },
+                  "Phone": { "type": "string" },
+                  "Email": { "type": "string" },
+                  "Interest": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "Enquiry submitted" }
+        }
+      }
+    }
+  }
+}

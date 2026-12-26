@@ -1,0 +1,46 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://koltepatil.digital/api/concierge",
+      "service-desc": [
+        {
+          "href": "https://koltepatil.digital/.well-known/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://koltepatil.digital/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://koltepatil.digital/api/health",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://koltepatil.digital/api/lead",
+      "service-desc": [
+        {
+          "href": "https://koltepatil.digital/.well-known/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://koltepatil.digital/kolte-patil-the-reserve-contact",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://koltepatil.digital/api/health",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
