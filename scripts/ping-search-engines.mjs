@@ -8,6 +8,7 @@
  */
 
 import https from 'https';
+import crypto from 'crypto';
 
 const DOMAIN = 'koltepatil.digital';
 const BASE_URL = `https://${DOMAIN}`;
@@ -133,6 +134,43 @@ async function main() {
   // 2. IndexNow Batch Submission (Bing, Yahoo, Yandex, Naver, Seznam)
   const indexNowResult = await submitIndexNow(DOMAIN, INDEXNOW_KEY, HIGH_PRIORITY_URLS);
   console.log(`[IndexNow] Status: ${indexNowResult.status || indexNowResult.error}`);
+
+  // 3. Optional Google Search Console API Sitemap Resubmission (when GSC_CLIENT_EMAIL + GSC_PRIVATE_KEY are set)
+  if (process.env.GSC_CLIENT_EMAIL && process.env.GSC_PRIVATE_KEY) {
+    try {
+      const b64 = (s) => Buffer.from(s).toString('base64').replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
+      const now = Math.floor(Date.now() / 1000);
+      const header = b64(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+      const claim = b64(JSON.stringify({
+        iss: process.env.GSC_CLIENT_EMAIL,
+        scope: 'https://www.googleapis.com/auth/webmasters',
+        aud: 'https://oauth2.googleapis.com/token',
+        exp: now + 3600,
+        iat: now,
+      }));
+      const signer = crypto.createSign('RSA-SHA256');
+      signer.update(`${header}.${claim}`);
+      const sig = signer.sign(process.env.GSC_PRIVATE_KEY.replace(/\\n/g, '\n'), 'base64').replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
+      const tokRes = await fetch('https://oauth2.googleapis.com/token', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: `${header}.${claim}.${sig}` }).toString(),
+      });
+      const { access_token: token } = await tokRes.json();
+      if (token) {
+        const encSite = encodeURIComponent(`sc-domain:${DOMAIN}`);
+        for (const sm of [SITEMAP_URL, `${BASE_URL}/rss.xml`]) {
+          const putRes = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${encSite}/sitemaps/${encodeURIComponent(sm)}`, {
+            method: 'PUT',
+            headers: { Authorization: `Bearer ${token}` },
+          });
+          console.log(`[GSC Sitemap Sync] ${sm} -> ${putRes.status}`);
+        }
+      }
+    } catch (err) {
+      console.warn('[GSC Sitemap Sync] Skipped:', err.message);
+    }
+  }
 
   console.log('[SEO Engine] Automated search engine dispatch cycle completed successfully.');
 }
