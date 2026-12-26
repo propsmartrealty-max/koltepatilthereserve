@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "audit:infra": "node scripts/audit-infra.mjs",
-    "seo:dispatch": "node scripts/generate-rss-feed.mjs && node scripts/ping-search-engines.mjs"
+    "seo:dispatch": "node scripts/generate-rss-feed.mjs && node scripts/ping-search-engines.mjs",
+    "seo:gemini": "node scripts/gemini-seo-audit.mjs"
   },
   "dependencies": {
     "@next/third-parties": "^16.2.11",

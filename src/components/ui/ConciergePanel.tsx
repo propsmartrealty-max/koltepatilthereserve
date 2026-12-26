@@ -3,12 +3,45 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useConcierge } from "@/context/ConciergeContext";
+import { Sparkles, Send } from "lucide-react";
+
+const QUICK_PROMPTS = [
+  "2 BHK vs 3 BHK carpet area?",
+  "MahaRERA PM1261012600748 details?",
+  "Distance to Swargate & Nanded City?",
+  "PMC stamp duty & female rebate?",
+];
 
 export default function ConciergePanel() {
   const { isConciergeOpen, setIsConciergeOpen } = useConcierge();
+  const [mode, setMode] = useState<"lead" | "ai">("lead");
   const [step, setStep] = useState(1);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({ name: "", phone: "", email: "", interest: "" });
+  const [aiQuestion, setAiQuestion] = useState("");
+  const [aiAnswer, setAiAnswer] = useState("");
+  const [aiLoading, setAiLoading] = useState(false);
+
+  const askGeminiAdvisor = async (q: string) => {
+    const trimmed = q.trim();
+    if (!trimmed) return;
+    setAiQuestion(trimmed);
+    setAiLoading(true);
+    setAiAnswer("");
+    try {
+      const res = await fetch("/api/concierge", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question: trimmed }),
+      });
+      const data = (await res.json()) as { success?: boolean; answer?: string; message?: string };
+      setAiAnswer(data.answer || data.message || "Please schedule a site visit for full details.");
+    } catch {
+      setAiAnswer("Unable to reach AI advisor right now. Please use VIP Callback or WhatsApp.");
+    } finally {
+      setAiLoading(false);
+    }
+  };
 
   const handleNext = () => setStep(2);
   const handleBack = () => setStep(1);
@@ -76,6 +109,89 @@ export default function ConciergePanel() {
           </button>
 
           <div className="w-full max-w-3xl px-6 relative">
+            {/* Mode Switcher */}
+            <div className="flex items-center gap-2 mb-8">
+              <button
+                type="button"
+                onClick={() => setMode("lead")}
+                className={`px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer ${
+                  mode === "lead"
+                    ? "bg-[#D4AF37] text-[#06160E]"
+                    : "bg-white/5 text-white/75 border border-white/10 hover:bg-white/10"
+                }`}
+              >
+                VIP Callback
+              </button>
+              <button
+                type="button"
+                onClick={() => setMode("ai")}
+                className={`px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer inline-flex items-center gap-1.5 ${
+                  mode === "ai"
+                    ? "bg-[#D4AF37] text-[#06160E]"
+                    : "bg-white/5 text-white/75 border border-white/10 hover:bg-white/10"
+                }`}
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                Ask Gemini AI Advisor
+              </button>
+            </div>
+
+            {mode === "ai" ? (
+              <div className="space-y-6">
+                <div>
+                  <span className="font-sans text-[10px] tracking-[0.3em] text-[#d4af37] uppercase mb-2 block">
+                    Grounded AI Property Advisor
+                  </span>
+                  <h2 className="font-serif text-3xl md:text-5xl text-white">
+                    Ask anything about The Reserve &amp; Vyana
+                  </h2>
+                </div>
+
+                <div className="flex flex-wrap gap-2">
+                  {QUICK_PROMPTS.map((q) => (
+                    <button
+                      key={q}
+                      type="button"
+                      onClick={() => askGeminiAdvisor(q)}
+                      className="px-3.5 py-2 rounded-full bg-white/5 hover:bg-[#D4AF37]/20 border border-white/15 text-xs text-white/85 transition-colors cursor-pointer"
+                    >
+                      {q}
+                    </button>
+                  ))}
+                </div>
+
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    askGeminiAdvisor(aiQuestion);
+                  }}
+                  className="flex gap-3"
+                >
+                  <input
+                    type="text"
+                    value={aiQuestion}
+                    onChange={(e) => setAiQuestion(e.target.value)}
+                    placeholder="Ask about 2/3 BHK carpet area, RERA, pricing, or commute..."
+                    className="flex-1 px-4 py-3.5 rounded-2xl bg-white/5 border border-white/15 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-[#D4AF37]"
+                  />
+                  <button
+                    type="submit"
+                    disabled={aiLoading || !aiQuestion.trim()}
+                    aria-label="Ask AI Advisor"
+                    className="px-6 py-3.5 rounded-2xl bg-[#D4AF37] text-[#06160E] font-bold text-xs uppercase tracking-wider disabled:opacity-50 cursor-pointer flex items-center gap-2"
+                  >
+                    <Send className="w-4 h-4" />
+                    <span>{aiLoading ? "Thinking..." : "Ask"}</span>
+                  </button>
+                </form>
+
+                {aiAnswer && (
+                  <div className="p-6 rounded-2xl bg-[#0B2316] border border-[#D4AF37]/30 text-sm text-[#C8D6CF] leading-relaxed whitespace-pre-line">
+                    {aiAnswer}
+                  </div>
+                )}
+              </div>
+            ) : (
             <AnimatePresence mode="wait">
               {/* Step 1: Contact Info */}
               {step === 1 && (
@@ -194,6 +310,7 @@ export default function ConciergePanel() {
                 </motion.div>
               )}
             </AnimatePresence>
+            )}
           </div>
         </motion.div>
       )}
