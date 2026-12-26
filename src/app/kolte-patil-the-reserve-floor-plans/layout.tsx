@@ -13,10 +13,10 @@ export const metadata: Metadata = {
     'MahaRERA PM1261012600748 Floor Plans'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-floor-plans',
+    canonical: 'https://koltepatil.digital/kolte-patil-the-reserve-floor-plans',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-floor-plans',
-      'x-default': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-floor-plans',
+      'en-IN': 'https://koltepatil.digital/kolte-patil-the-reserve-floor-plans',
+      'x-default': 'https://koltepatil.digital/kolte-patil-the-reserve-floor-plans',
     },
   }
 };
@@ -26,7 +26,7 @@ export default function KoltePatilFloorPlansLayout({ children }: { children: Rea
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Kolte Patil The Reserve 2 & 3 BHK Floor Plans",
-    "image": "https://thereserve.koltepatil.digital/images/floor-plans/vyana-3bhk-floorplan.png",
+    "image": "https://koltepatil.digital/images/floor-plans/vyana-3bhk-floorplan.png",
     "description": "Premium 2 and 3 BHK riverside residences by Kolte Patil on Sinhgad Road, Pune. 791 and 1,016 sq. ft. carpet areas with 3.05 m slab heights.",
     "brand": {
       "@type": "Brand",

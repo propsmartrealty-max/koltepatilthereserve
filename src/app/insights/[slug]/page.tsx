@@ -19,15 +19,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const resolvedParams = await params;
   try {
     const { meta } = getInsightBySlug(resolvedParams.slug);
-    const ogUrl = `https://thereserve.koltepatil.digital/kolte-patil-logo.jpg`;
+    const ogUrl = `https://koltepatil.digital/kolte-patil-logo.jpg`;
     return {
       title: `${meta.title} | Real Estate Market Trends | The Reserve by Kolte Patil`,
       description: `${meta.excerpt} Stay ahead of Pune property trends. Read our latest insights and book a consultation with Kolte Patil developers today.`,
       alternates: {
-        canonical: `https://thereserve.koltepatil.digital/insights/${resolvedParams.slug}`,
+        canonical: `https://koltepatil.digital/insights/${resolvedParams.slug}`,
         languages: {
-          'en-IN': `https://thereserve.koltepatil.digital/insights/${resolvedParams.slug}`,
-          'x-default': `https://thereserve.koltepatil.digital/insights/${resolvedParams.slug}`,
+          'en-IN': `https://koltepatil.digital/insights/${resolvedParams.slug}`,
+          'x-default': `https://koltepatil.digital/insights/${resolvedParams.slug}`,
         },
       },
       openGraph: {

@@ -20,7 +20,7 @@ export async function generateMetadata({
   const data = investmentData[resolvedParams.intent];
   if (!data) return { title: "Investment Page Not Found" };
 
-  const baseUrl = "https://thereserve.koltepatil.digital";
+  const baseUrl = "https://koltepatil.digital";
   const canonicalUrl = `${baseUrl}/investment/${resolvedParams.intent}`;
 
   return {

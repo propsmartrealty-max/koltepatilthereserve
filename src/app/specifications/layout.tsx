@@ -4,10 +4,10 @@ export const metadata: Metadata = {
   title: 'Kolte Patil The Reserve Specifications | Aluform Structure & Finishes',
   description: 'Detailed architectural specifications for Kolte Patil The Reserve (Vyana Phase 1), Sinhgad Road, Pune. 100% Aluform monolithic concrete, 3.05 m slab heights, Jaquar fittings, and Kajaria vitrified flooring.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/specifications',
+    canonical: 'https://koltepatil.digital/specifications',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/specifications',
-      'x-default': 'https://thereserve.koltepatil.digital/specifications',
+      'en-IN': 'https://koltepatil.digital/specifications',
+      'x-default': 'https://koltepatil.digital/specifications',
     },
   }
 };

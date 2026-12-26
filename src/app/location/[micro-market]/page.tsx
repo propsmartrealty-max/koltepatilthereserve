@@ -21,7 +21,7 @@ export async function generateMetadata({
   const data = locationData[resolvedParams["micro-market"]];
   if (!data) return { title: "Location Not Found" };
 
-  const baseUrl = "https://thereserve.koltepatil.digital";
+  const baseUrl = "https://koltepatil.digital";
   const canonicalUrl = `${baseUrl}/location/${resolvedParams["micro-market"]}`;
 
   return {
@@ -79,7 +79,7 @@ export default async function MicroMarketPage({
     "@type": "Place",
     name: `${data.title} - The Reserve by Kolte Patil`,
     description: data.excerpt,
-    image: "https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg",
+    image: "https://koltepatil.digital/images/gallery/vyana-towers.jpg",
     address: {
       "@type": "PostalAddress",
       streetAddress: "Survey Nos. 39/41/42/43/44/45/46/59, Vadgaon Khurd, Sinhgad Road",

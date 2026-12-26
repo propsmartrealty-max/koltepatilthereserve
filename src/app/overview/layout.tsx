@@ -5,10 +5,10 @@ export const metadata: Metadata = {
   title: 'Kolte Patil The Reserve Project Overview | 21-Acre Riverside Development',
   description: 'Complete overview of Kolte Patil The Reserve (Vyana Phase 1) on Sinhgad Road, Pune. 21.03 acres of riverside living, 19,750 sq.ft. clubhouse, 2 & 3 BHK luxury residences, and MahaRERA PM1261012600748 certification.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/overview',
+    canonical: 'https://koltepatil.digital/overview',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/overview',
-      'x-default': 'https://thereserve.koltepatil.digital/overview',
+      'en-IN': 'https://koltepatil.digital/overview',
+      'x-default': 'https://koltepatil.digital/overview',
     },
   }
 };
@@ -19,7 +19,7 @@ export default function OverviewLayout({ children }: { children: React.ReactNode
     "@type": "AboutPage",
     "name": "About The Reserve by Kolte Patil",
     "description": "Discover the philosophy behind The Reserve by Kolte Patil. A rare 21.03-acre riverside luxury real estate development on Sinhgad Road, Pune.",
-    "url": "https://thereserve.koltepatil.digital/overview"
+    "url": "https://koltepatil.digital/overview"
   };
 
   return (

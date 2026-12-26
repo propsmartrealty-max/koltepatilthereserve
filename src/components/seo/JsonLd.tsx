@@ -6,12 +6,12 @@ export default function JsonLd() {
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://thereserve.koltepatil.digital/#organization",
+        "@id": "https://koltepatil.digital/#organization",
         "name": "Kolte-Patil Developers Ltd",
         "url": "https://www.koltepatil.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://thereserve.koltepatil.digital/kolte-patil-logo.jpg",
+          "url": "https://koltepatil.digital/kolte-patil-logo.jpg",
           "caption": "Kolte-Patil Developers Ltd Logo"
         },
         "telephone": "+91-7744009295",
@@ -41,32 +41,32 @@ export default function JsonLd() {
       },
       {
         "@type": "WebSite",
-        "@id": "https://thereserve.koltepatil.digital/#website",
-        "url": "https://thereserve.koltepatil.digital",
+        "@id": "https://koltepatil.digital/#website",
+        "url": "https://koltepatil.digital",
         "name": "The Reserve by Kolte Patil Sinhgad Road",
         "publisher": {
-          "@id": "https://thereserve.koltepatil.digital/#organization"
+          "@id": "https://koltepatil.digital/#organization"
         },
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://thereserve.koltepatil.digital/search?q={search_term_string}",
+          "target": "https://koltepatil.digital/search?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       },
       {
         "@type": "WebPage",
-        "@id": "https://thereserve.koltepatil.digital/#webpage",
-        "url": "https://thereserve.koltepatil.digital",
+        "@id": "https://koltepatil.digital/#webpage",
+        "url": "https://koltepatil.digital",
         "name": "Kolte Patil The Reserve Sinhgad Road, Pune | 2 & 3 BHK Luxury Residences",
         "isPartOf": {
-          "@id": "https://thereserve.koltepatil.digital/#website"
+          "@id": "https://koltepatil.digital/#website"
         },
         "about": {
-          "@id": "https://thereserve.koltepatil.digital/#property"
+          "@id": "https://koltepatil.digital/#property"
         },
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg"
+          "url": "https://koltepatil.digital/images/gallery/vyana-towers.jpg"
         },
         "speakable": {
           "@type": "SpeakableSpecification",
@@ -75,7 +75,7 @@ export default function JsonLd() {
       },
       {
         "@type": "SiteNavigationElement",
-        "@id": "https://thereserve.koltepatil.digital/#navigation",
+        "@id": "https://koltepatil.digital/#navigation",
         "name": [
           "Kolte Patil The Reserve Overview",
           "Kolte Patil The Reserve Price & Cost Sheet",
@@ -92,32 +92,32 @@ export default function JsonLd() {
           "Kolte Patil The Reserve Contact"
         ],
         "url": [
-          "https://thereserve.koltepatil.digital/overview",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-price",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-brochure",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-floor-plans",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-towers",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-construction-status",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-possession-date",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-master-layout",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-amenities",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-location",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-specifications",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-rera",
-          "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-contact"
+          "https://koltepatil.digital/overview",
+          "https://koltepatil.digital/kolte-patil-the-reserve-price",
+          "https://koltepatil.digital/kolte-patil-the-reserve-brochure",
+          "https://koltepatil.digital/kolte-patil-the-reserve-floor-plans",
+          "https://koltepatil.digital/kolte-patil-the-reserve-towers",
+          "https://koltepatil.digital/kolte-patil-the-reserve-construction-status",
+          "https://koltepatil.digital/kolte-patil-the-reserve-possession-date",
+          "https://koltepatil.digital/kolte-patil-the-reserve-master-layout",
+          "https://koltepatil.digital/kolte-patil-the-reserve-amenities",
+          "https://koltepatil.digital/kolte-patil-the-reserve-location",
+          "https://koltepatil.digital/kolte-patil-the-reserve-specifications",
+          "https://koltepatil.digital/kolte-patil-the-reserve-rera",
+          "https://koltepatil.digital/kolte-patil-the-reserve-contact"
         ]
       },
       {
         "@type": ["RealEstateAgent", "LocalBusiness"],
-        "@id": "https://thereserve.koltepatil.digital/#localbusiness",
+        "@id": "https://koltepatil.digital/#localbusiness",
         "name": "The Reserve by Kolte Patil Sales Experience Centre",
-        "image": "https://thereserve.koltepatil.digital/images/overview/21-acres-masterplan.jpg",
+        "image": "https://koltepatil.digital/images/overview/21-acres-masterplan.jpg",
         "telephone": "+91-7744009295",
         "priceRange": "₹ 85 Lakhs - ₹ 1.65 Cr",
         "currenciesAccepted": "INR",
         "paymentAccepted": "Cash, Cheque, Bank Transfer, Home Loan (SBI, HDFC, ICICI, Axis)",
         "parentOrganization": {
-          "@id": "https://thereserve.koltepatil.digital/#organization"
+          "@id": "https://koltepatil.digital/#organization"
         },
         "address": {
           "@type": "PostalAddress",
@@ -191,11 +191,11 @@ export default function JsonLd() {
       },
       {
         "@type": "ApartmentComplex",
-        "@id": "https://thereserve.koltepatil.digital/#property",
+        "@id": "https://koltepatil.digital/#property",
         "name": "The Reserve by Kolte Patil (Vyana Phase 1)",
         "description": "2 & 3 BHK riverside luxury residences at Vadgaon Khurd, Sinhgad Road, Pune. 21.03 acres master development with 19,750 sq.ft. clubhouse, resort pool, and scenic NDA hill views. MahaRERA PM1261012600748.",
-        "url": "https://thereserve.koltepatil.digital",
-        "image": "https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg",
+        "url": "https://koltepatil.digital",
+        "image": "https://koltepatil.digital/images/gallery/vyana-towers.jpg",
         "hasMap": "https://www.google.com/maps/place/The+Reserve+by+Kolte+Patil/@18.4622871,73.8013712,15z/data=!4m6!3m5!1s0x3bc29503207d73ff:0xbcace0773986e884!8m2!3d18.4622871!4d73.8013712!16s%2Fg%2F11ywbwz1k0",
         "geo": {
           "@type": "GeoCoordinates",
@@ -252,11 +252,11 @@ export default function JsonLd() {
       },
       {
         "@type": "RealEstateListing",
-        "@id": "https://thereserve.koltepatil.digital/#unit-2bhk",
+        "@id": "https://koltepatil.digital/#unit-2bhk",
         "name": "Vyana 2 BHK Riverside Residence | The Reserve by Kolte Patil",
         "description": "Premium 2 BHK riverside residence with 791 sq.ft. (73.49 sq.m.) RERA carpet area, 3.05 m slab height, panoramic balcony deck, and covered parking.",
-        "url": "https://thereserve.koltepatil.digital/the-residences/2-bhk-pune",
-        "image": "https://thereserve.koltepatil.digital/images/floor-plans/vyana-2bhk-floorplan.png",
+        "url": "https://koltepatil.digital/the-residences/2-bhk-pune",
+        "image": "https://koltepatil.digital/images/floor-plans/vyana-2bhk-floorplan.png",
         "offers": {
           "@type": "Offer",
           "priceCurrency": "INR",
@@ -264,7 +264,7 @@ export default function JsonLd() {
           "availability": "https://schema.org/InStock",
           "validFrom": "2026-01-01",
           "seller": {
-            "@id": "https://thereserve.koltepatil.digital/#organization"
+            "@id": "https://koltepatil.digital/#organization"
           }
         },
         "itemOffered": {
@@ -279,17 +279,17 @@ export default function JsonLd() {
             "unitCode": "FTK"
           },
           "containedInPlace": {
-            "@id": "https://thereserve.koltepatil.digital/#property"
+            "@id": "https://koltepatil.digital/#property"
           }
         }
       },
       {
         "@type": "RealEstateListing",
-        "@id": "https://thereserve.koltepatil.digital/#unit-3bhk",
+        "@id": "https://koltepatil.digital/#unit-3bhk",
         "name": "Vyana 3 BHK Grand Sanctuary | The Reserve by Kolte Patil",
         "description": "Opulent 3 BHK riverside residence with 1,016 sq.ft. (94.39 sq.m.) RERA carpet area, 3.05 m slab height, scenic NDA hill view deck, and EV-ready parking.",
-        "url": "https://thereserve.koltepatil.digital/the-residences/3-bhk-pune",
-        "image": "https://thereserve.koltepatil.digital/images/floor-plans/vyana-3bhk-floorplan.png",
+        "url": "https://koltepatil.digital/the-residences/3-bhk-pune",
+        "image": "https://koltepatil.digital/images/floor-plans/vyana-3bhk-floorplan.png",
         "offers": {
           "@type": "Offer",
           "priceCurrency": "INR",
@@ -297,7 +297,7 @@ export default function JsonLd() {
           "availability": "https://schema.org/InStock",
           "validFrom": "2026-01-01",
           "seller": {
-            "@id": "https://thereserve.koltepatil.digital/#organization"
+            "@id": "https://koltepatil.digital/#organization"
           }
         },
         "itemOffered": {
@@ -312,17 +312,17 @@ export default function JsonLd() {
             "unitCode": "FTK"
           },
           "containedInPlace": {
-            "@id": "https://thereserve.koltepatil.digital/#property"
+            "@id": "https://koltepatil.digital/#property"
           }
         }
       },
       {
         "@type": "RealEstateListing",
-        "@id": "https://thereserve.koltepatil.digital/#unit-4bhk",
+        "@id": "https://koltepatil.digital/#unit-4bhk",
         "name": "Vyana 4 BHK Presidential Sky Suite | The Reserve by Kolte Patil",
         "description": "Exclusive combined 4 BHK luxury penthouse and sky duplex residences offering 1,807+ sq.ft. carpet area, 180-degree Mutha riverfront and NDA hill vistas, 3.05 m slab heights, and dedicated multi-bay EV parking.",
-        "url": "https://thereserve.koltepatil.digital/the-residences/4-bhk-pune",
-        "image": "https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg",
+        "url": "https://koltepatil.digital/the-residences/4-bhk-pune",
+        "image": "https://koltepatil.digital/images/gallery/vyana-towers.jpg",
         "offers": {
           "@type": "Offer",
           "priceCurrency": "INR",
@@ -330,7 +330,7 @@ export default function JsonLd() {
           "availability": "https://schema.org/InStock",
           "validFrom": "2026-01-01",
           "seller": {
-            "@id": "https://thereserve.koltepatil.digital/#organization"
+            "@id": "https://koltepatil.digital/#organization"
           }
         },
         "itemOffered": {
@@ -345,18 +345,18 @@ export default function JsonLd() {
             "unitCode": "FTK"
           },
           "containedInPlace": {
-            "@id": "https://thereserve.koltepatil.digital/#property"
+            "@id": "https://koltepatil.digital/#property"
           }
         }
       },
       {
         "@type": "VideoObject",
-        "@id": "https://thereserve.koltepatil.digital/#walkthrough-video",
+        "@id": "https://koltepatil.digital/#walkthrough-video",
         "name": "The Reserve by Kolte Patil - Official Architectural Walkthrough & Cinematic Tour",
         "description": "Cinematic walkthrough of The Reserve by Kolte Patil at Vadgaon Khurd, Sinhgad Road, Pune. Explore 21.03 acres of riverside living, 19,750 sq.ft. clubhouse, and 2 & 3 BHK residences.",
         "thumbnailUrl": [
-          "https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg",
-          "https://thereserve.koltepatil.digital/images/gallery/clubhouse-step-seating.jpg"
+          "https://koltepatil.digital/images/gallery/vyana-towers.jpg",
+          "https://koltepatil.digital/images/gallery/clubhouse-step-seating.jpg"
         ],
         "uploadDate": "2026-08-01T09:00:00+05:30",
         "contentUrl": "https://player.vimeo.com/video/394627252",
@@ -365,77 +365,77 @@ export default function JsonLd() {
       },
       {
         "@type": "ImageGallery",
-        "@id": "https://thereserve.koltepatil.digital/#gallery",
+        "@id": "https://koltepatil.digital/#gallery",
         "name": "The Reserve by Kolte Patil Architectural Renders and Floor Plans",
         "hasPart": [
           {
             "@type": "ImageObject",
             "name": "Vyana High-Rise Towers Elevation",
             "caption": "Architectural elevation of Towers T5, T6, and T7 at The Reserve by Kolte Patil",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg"
+            "contentUrl": "https://koltepatil.digital/images/gallery/vyana-towers.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "19,750 Sq.Ft. Clubhouse with Step Seating",
             "caption": "Iconic multi-tier clubhouse with amphitheater step seating",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/gallery/clubhouse-step-seating.jpg"
+            "contentUrl": "https://koltepatil.digital/images/gallery/clubhouse-step-seating.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "84-ft Resort Swimming Pool & Aqua Loungers",
             "caption": "Resort-style adult pool with kids splash pool and sun deck",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/gallery/resort-swimming-pool.jpg"
+            "contentUrl": "https://koltepatil.digital/images/gallery/resort-swimming-pool.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "Expansive Living Room & River Viewing Deck",
             "caption": "3.05m slab height living room opening into Mutha River views",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/gallery/interior-deck.jpg"
+            "contentUrl": "https://koltepatil.digital/images/gallery/interior-deck.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "Vyana 3 BHK Master Bedroom Suite",
             "caption": "Luxury master bedroom suite with premium vitrified flooring",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/gallery/master-bedroom.jpg"
+            "contentUrl": "https://koltepatil.digital/images/gallery/master-bedroom.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "Central Landscaped Boulevard & Buffer Park",
             "caption": "Green buffer and vehicular-free central boulevard",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/gallery/central-boulevard.jpg"
+            "contentUrl": "https://koltepatil.digital/images/gallery/central-boulevard.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "Championship Sports Turf & Pickleball Arena",
             "caption": "Dedicated sports arena with pickleball and cricket practice net",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/gallery/sports-turf.jpg"
+            "contentUrl": "https://koltepatil.digital/images/gallery/sports-turf.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "21.03-Acre Masterplan Layout",
             "caption": "Comprehensive master layout plan of The Reserve sanctuary",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/overview/21-acres-masterplan.jpg"
+            "contentUrl": "https://koltepatil.digital/images/overview/21-acres-masterplan.jpg"
           },
           {
             "@type": "ImageObject",
             "name": "Vyana 3 BHK 1,016 Sq.Ft. Floor Plan Blueprint",
             "caption": "Detailed architectural layout of 3 BHK luxury residence",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/floor-plans/vyana-3bhk-floorplan.png"
+            "contentUrl": "https://koltepatil.digital/images/floor-plans/vyana-3bhk-floorplan.png"
           },
           {
             "@type": "ImageObject",
             "name": "Vyana 2 BHK 791 Sq.Ft. Floor Plan Blueprint",
             "caption": "Detailed architectural layout of 2 BHK luxury residence",
-            "contentUrl": "https://thereserve.koltepatil.digital/images/floor-plans/vyana-2bhk-floorplan.png"
+            "contentUrl": "https://koltepatil.digital/images/floor-plans/vyana-2bhk-floorplan.png"
           }
         ]
       },
       {
         "@type": "Product",
-        "@id": "https://thereserve.koltepatil.digital/#product",
+        "@id": "https://koltepatil.digital/#product",
         "name": "Vyana at The Reserve by Kolte Patil (2 & 3 BHK)",
         "description": "Premium 2 BHK (791 sq.ft.) & 3 BHK (1,016 sq.ft.) riverside residences on Sinhgad Road, Pune. MahaRERA PM1261012600748.",
-        "image": "https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg",
+        "image": "https://koltepatil.digital/images/gallery/vyana-towers.jpg",
         "brand": {
           "@type": "Brand",
           "name": "Kolte-Patil Developers Ltd"
@@ -455,13 +455,13 @@ export default function JsonLd() {
           "priceValidUntil": "2027-12-31",
           "availability": "https://schema.org/InStock",
           "seller": {
-            "@id": "https://thereserve.koltepatil.digital/#organization"
+            "@id": "https://koltepatil.digital/#organization"
           }
         }
       },
       {
         "@type": "FAQPage",
-        "@id": "https://thereserve.koltepatil.digital/#faq",
+        "@id": "https://koltepatil.digital/#faq",
         "mainEntity": [
           {
             "@type": "Question",
@@ -531,43 +531,43 @@ export default function JsonLd() {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://thereserve.koltepatil.digital/#breadcrumb",
+        "@id": "https://koltepatil.digital/#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://thereserve.koltepatil.digital"
+            "item": "https://koltepatil.digital"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Residences & Floor Plans",
-            "item": "https://thereserve.koltepatil.digital/floor-plans"
+            "item": "https://koltepatil.digital/floor-plans"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Master Layout",
-            "item": "https://thereserve.koltepatil.digital/master-layout"
+            "item": "https://koltepatil.digital/master-layout"
           },
           {
             "@type": "ListItem",
             "position": 4,
             "name": "Amenities",
-            "item": "https://thereserve.koltepatil.digital/amenities"
+            "item": "https://koltepatil.digital/amenities"
           },
           {
             "@type": "ListItem",
             "position": 5,
             "name": "Specifications",
-            "item": "https://thereserve.koltepatil.digital/specifications"
+            "item": "https://koltepatil.digital/specifications"
           },
           {
             "@type": "ListItem",
             "position": 6,
             "name": "Location",
-            "item": "https://thereserve.koltepatil.digital/location"
+            "item": "https://koltepatil.digital/location"
           }
         ]
       }

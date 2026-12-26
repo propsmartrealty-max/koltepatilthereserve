@@ -5,10 +5,10 @@ export const metadata: Metadata = {
   title: 'Kolte Patil The Reserve Amenities | 19,750 Sq.Ft. Clubhouse & 84-Ft Pool',
   description: 'Experience 40+ lifestyle amenities at Kolte Patil The Reserve on Sinhgad Road, Pune. Features 19,750 sq.ft. multi-tier clubhouse, 84x27 ft. resort swimming pool, pickleball arena, and Mutha riverfront trail.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/amenities',
+    canonical: 'https://koltepatil.digital/amenities',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/amenities',
-      'x-default': 'https://thereserve.koltepatil.digital/amenities',
+      'en-IN': 'https://koltepatil.digital/amenities',
+      'x-default': 'https://koltepatil.digital/amenities',
     },
   }
 };

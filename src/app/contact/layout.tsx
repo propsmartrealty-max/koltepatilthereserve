@@ -4,10 +4,10 @@ export const metadata: Metadata = {
   title: 'Contact Kolte Patil The Reserve | Sales Office & Site Visit Booking',
   description: 'Official contact and sales experience centre details for Kolte Patil The Reserve on Sinhgad Road, Pune. Call +91 77440 09295 or schedule a personalized VIP site tour at Vadgaon Khurd. MahaRERA PM1261012600748.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/contact',
+    canonical: 'https://koltepatil.digital/contact',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/contact',
-      'x-default': 'https://thereserve.koltepatil.digital/contact',
+      'en-IN': 'https://koltepatil.digital/contact',
+      'x-default': 'https://koltepatil.digital/contact',
     },
   },
 };

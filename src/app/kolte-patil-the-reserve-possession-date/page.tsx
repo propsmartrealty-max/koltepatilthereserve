@@ -11,16 +11,16 @@ export const metadata: Metadata = {
     "MahaRERA PM1261012600748 Possession"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-possession-date",
+    canonical: "https://koltepatil.digital/kolte-patil-the-reserve-possession-date",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-possession-date",
-      "x-default": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-possession-date",
+      "en-IN": "https://koltepatil.digital/kolte-patil-the-reserve-possession-date",
+      "x-default": "https://koltepatil.digital/kolte-patil-the-reserve-possession-date",
     },
   },
   openGraph: {
     title: "Kolte Patil The Reserve Possession Date & Handover Milestones",
     description: "Verified possession schedule for Towers T5, T6, and T7 at The Reserve by Kolte Patil, Sinhgad Road, Pune. MahaRERA PM1261012600748.",
-    url: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-possession-date",
+    url: "https://koltepatil.digital/kolte-patil-the-reserve-possession-date",
     images: [
       {
         url: "/images/gallery/vyana-towers.jpg",

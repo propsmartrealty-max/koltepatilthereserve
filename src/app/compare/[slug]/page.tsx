@@ -18,15 +18,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const resolvedParams = await params;
   try {
     const { meta } = getCompareBySlug(resolvedParams.slug);
-    const ogUrl = `https://thereserve.koltepatil.digital/kolte-patil-logo.jpg`;
+    const ogUrl = `https://koltepatil.digital/kolte-patil-logo.jpg`;
     return {
       title: `${meta.title} | Property Comparison Pune | The Reserve by Kolte Patil`,
       description: `${meta.excerpt} Compare luxury properties in Pune. See why The Reserve offers unmatched value and amenities. Enquire today for exclusive details.`,
       alternates: {
-        canonical: `https://thereserve.koltepatil.digital/compare/${resolvedParams.slug}`,
+        canonical: `https://koltepatil.digital/compare/${resolvedParams.slug}`,
         languages: {
-          'en-IN': `https://thereserve.koltepatil.digital/compare/${resolvedParams.slug}`,
-          'x-default': `https://thereserve.koltepatil.digital/compare/${resolvedParams.slug}`,
+          'en-IN': `https://koltepatil.digital/compare/${resolvedParams.slug}`,
+          'x-default': `https://koltepatil.digital/compare/${resolvedParams.slug}`,
         },
       },
       openGraph: {

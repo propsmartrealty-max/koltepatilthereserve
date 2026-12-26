@@ -23,16 +23,16 @@ export const metadata: Metadata = {
     "MahaRERA Portal Project Verification"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-rera",
+    canonical: "https://koltepatil.digital/kolte-patil-the-reserve-rera",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-rera",
-      "x-default": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-rera",
+      "en-IN": "https://koltepatil.digital/kolte-patil-the-reserve-rera",
+      "x-default": "https://koltepatil.digital/kolte-patil-the-reserve-rera",
     },
   },
   openGraph: {
     title: "MahaRERA PM1261012600748 | Kolte Patil The Reserve Official Approvals",
     description: "Verify official MahaRERA registration, clear land titles, sanctioned plans, and banking approvals for The Reserve by Kolte Patil, Sinhgad Road, Pune.",
-    url: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-rera",
+    url: "https://koltepatil.digital/kolte-patil-the-reserve-rera",
     images: [
       {
         url: "/images/qr/maharera-qr.png",

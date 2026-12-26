@@ -2,7 +2,7 @@
 
 Official Next.js static export portal for **The Reserve by Kolte-Patil (Vyana Phase 1)** at Vadgaon Khurd, Sinhgad Road, Pune (`MahaRERA: PM1261012600748`).
 
-- **Canonical Production URL**: https://thereserve.koltepatil.digital
+- **Canonical Production URL**: https://koltepatil.digital
 - **Hosting & Edge**: Cloudflare Pages (`koltepatilthereserve`) + Cloudflare DNS/CDN
 
 ## Local Development

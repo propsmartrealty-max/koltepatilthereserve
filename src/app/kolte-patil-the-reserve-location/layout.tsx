@@ -12,10 +12,10 @@ export const metadata: Metadata = {
     'Flats near Nanded Fata Sinhgad Road'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-location',
+    canonical: 'https://koltepatil.digital/kolte-patil-the-reserve-location',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-location',
-      'x-default': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-location',
+      'en-IN': 'https://koltepatil.digital/kolte-patil-the-reserve-location',
+      'x-default': 'https://koltepatil.digital/kolte-patil-the-reserve-location',
     },
   }
 };

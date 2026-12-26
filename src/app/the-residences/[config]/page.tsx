@@ -21,7 +21,7 @@ export async function generateMetadata({
   const data = configData[resolvedParams.config];
   if (!data) return { title: "Configuration Not Found" };
 
-  const baseUrl = "https://thereserve.koltepatil.digital";
+  const baseUrl = "https://koltepatil.digital";
   const canonicalUrl = `${baseUrl}/the-residences/${resolvedParams.config}`;
 
   return {
@@ -80,7 +80,7 @@ export default async function ConfigurationPage({
     "@type": "Product",
     name: `${data.title} at The Reserve by Kolte Patil`,
     description: data.excerpt,
-    image: `https://thereserve.koltepatil.digital${floorplanImage}`,
+    image: `https://koltepatil.digital${floorplanImage}`,
     brand: {
       "@type": "Brand",
       name: "Kolte-Patil Developers Ltd",
@@ -93,7 +93,7 @@ export default async function ConfigurationPage({
     },
     offers: {
       "@type": "Offer",
-      url: `https://thereserve.koltepatil.digital/the-residences/${currentKey}`,
+      url: `https://koltepatil.digital/the-residences/${currentKey}`,
       priceCurrency: "INR",
       price: is2BHK ? "8500000" : "13500000",
       priceValidUntil: "2027-12-31",

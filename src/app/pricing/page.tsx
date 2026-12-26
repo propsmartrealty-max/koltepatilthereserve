@@ -24,16 +24,16 @@ export const metadata: Metadata = {
     "MahaRERA PM1261012600748 Pricing"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/pricing",
+    canonical: "https://koltepatil.digital/pricing",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/pricing",
-      "x-default": "https://thereserve.koltepatil.digital/pricing",
+      "en-IN": "https://koltepatil.digital/pricing",
+      "x-default": "https://koltepatil.digital/pricing",
     },
   },
   openGraph: {
     title: "Kolte Patil The Reserve Price & Cost Sheet | Official Developer Rates",
     description: "Official price list, payment schedules, and bank home loan approvals for The Reserve by Kolte Patil, Sinhgad Road, Pune. MahaRERA PM1261012600748.",
-    url: "https://thereserve.koltepatil.digital/pricing",
+    url: "https://koltepatil.digital/pricing",
     images: [
       {
         url: "/images/gallery/vyana-towers.jpg",

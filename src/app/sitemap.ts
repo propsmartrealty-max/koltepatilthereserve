@@ -6,7 +6,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400; // Edge Cache for 24 hours
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://thereserve.koltepatil.digital';
+  const baseUrl = 'https://koltepatil.digital';
   const now = new Date();
 
   const defaultImages = [

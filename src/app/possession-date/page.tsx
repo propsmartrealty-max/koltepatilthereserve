@@ -20,16 +20,16 @@ export const metadata: Metadata = {
     "RERA Section 18 Safeguards Pune"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/possession-date",
+    canonical: "https://koltepatil.digital/possession-date",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/possession-date",
-      "x-default": "https://thereserve.koltepatil.digital/possession-date",
+      "en-IN": "https://koltepatil.digital/possession-date",
+      "x-default": "https://koltepatil.digital/possession-date",
     },
   },
   openGraph: {
     title: "Kolte Patil The Reserve Possession Date & Handover Milestones",
     description: "Verified possession schedule for Towers T5, T6, and T7 at The Reserve by Kolte Patil, Sinhgad Road, Pune. MahaRERA PM1261012600748.",
-    url: "https://thereserve.koltepatil.digital/possession-date",
+    url: "https://koltepatil.digital/possession-date",
     images: [
       {
         url: "/images/gallery/vyana-towers.jpg",
@@ -47,7 +47,7 @@ export default function PossessionDatePage() {
     "@type": "ItemPage",
     "name": "Kolte Patil The Reserve Possession Timeline & Handover Milestones",
     "description": "Official RERA certified possession timeline for Vyana Phase 1 at The Reserve by Kolte Patil on Sinhgad Road, Pune.",
-    "url": "https://thereserve.koltepatil.digital/possession-date"
+    "url": "https://koltepatil.digital/possession-date"
   };
 
   const faqSchema = {

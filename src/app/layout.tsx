@@ -35,12 +35,12 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://thereserve.koltepatil.digital'),
+  metadataBase: new URL('https://koltepatil.digital'),
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital',
+    canonical: 'https://koltepatil.digital',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital',
-      'x-default': 'https://thereserve.koltepatil.digital',
+      'en-IN': 'https://koltepatil.digital',
+      'x-default': 'https://koltepatil.digital',
     },
   },
   icons: {
@@ -104,7 +104,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://thereserve.koltepatil.digital",
+    url: "https://koltepatil.digital",
     title: "Kolte Patil The Reserve | 2 & 3 BHK Luxury Residences, Sinhgad Road, Pune",
     description: "Experience 2 & 3 bed riverside residences at The Reserve by Kolte Patil on Sinhgad Road, Vadgaon Khurd, Pune. 21.03 acres master development. MahaRERA PM1261012600748.",
     siteName: "The Reserve by Kolte Patil",

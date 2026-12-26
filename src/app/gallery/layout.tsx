@@ -4,10 +4,10 @@ export const metadata: Metadata = {
   title: 'Kolte Patil The Reserve Image Gallery | Towers, Clubhouse & Views',
   description: 'View high-resolution photography, elevation renders, 19,750 sq.ft. clubhouse visuals, and panoramic NDA hill views for Kolte Patil The Reserve on Sinhgad Road, Pune.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/gallery',
+    canonical: 'https://koltepatil.digital/gallery',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/gallery',
-      'x-default': 'https://thereserve.koltepatil.digital/gallery',
+      'en-IN': 'https://koltepatil.digital/gallery',
+      'x-default': 'https://koltepatil.digital/gallery',
     },
   },
 };

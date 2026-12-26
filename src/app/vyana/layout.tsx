@@ -20,16 +20,16 @@ export const metadata: Metadata = {
     '3 BHK Vyana Sinhgad Road'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/vyana',
+    canonical: 'https://koltepatil.digital/vyana',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/vyana',
-      'x-default': 'https://thereserve.koltepatil.digital/vyana',
+      'en-IN': 'https://koltepatil.digital/vyana',
+      'x-default': 'https://koltepatil.digital/vyana',
     },
   },
   openGraph: {
     title: 'Vyana at The Reserve by Kolte Patil | Official Phase 1 Portal',
     description: 'Discover Vyana Phase 1 (Towers T5, T6, T7) at The Reserve by Kolte Patil, Sinhgad Road, Pune. Premium 2 & 3 BHK riverside residences from ₹85 L*. MahaRERA PM1261012600748.',
-    url: 'https://thereserve.koltepatil.digital/vyana',
+    url: 'https://koltepatil.digital/vyana',
     siteName: 'The Reserve by Kolte Patil',
     images: [
       {
@@ -46,12 +46,12 @@ export default function VyanaLayout({ children }: { children: React.ReactNode })
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ApartmentComplex',
-    '@id': 'https://thereserve.koltepatil.digital/vyana#apartmentcomplex',
+    '@id': 'https://koltepatil.digital/vyana#apartmentcomplex',
     'name': 'Vyana at The Reserve by Kolte Patil',
     'alternateName': ['Vyana Phase 1', 'Kolte Patil Vyana', 'Vyana The Reserve Pune'],
     'description': 'Vyana is the flagship Phase 1 residential enclave of The Reserve by Kolte-Patil, comprising Towers T5, T6, and T7 with 2 & 3 BHK luxury riverside residences at Vadgaon Khurd, Sinhgad Road, Pune. MahaRERA PM1261012600748.',
-    'url': 'https://thereserve.koltepatil.digital/vyana',
-    'image': 'https://thereserve.koltepatil.digital/images/gallery/vyana-towers.jpg',
+    'url': 'https://koltepatil.digital/vyana',
+    'image': 'https://koltepatil.digital/images/gallery/vyana-towers.jpg',
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': 'Survey Nos. 39/41/42/43/44/45/46/59/parts, Vadgaon Khurd, Sinhgad Road',

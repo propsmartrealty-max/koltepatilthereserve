@@ -9,7 +9,7 @@
 
 import https from 'https';
 
-const DOMAIN = 'thereserve.koltepatil.digital';
+const DOMAIN = 'koltepatil.digital';
 const BASE_URL = `https://${DOMAIN}`;
 const SITEMAP_URL = `${BASE_URL}/sitemap.xml`;
 const INDEXNOW_KEY = process.env.INDEXNOW_KEY || 'koltepatilthereserve2026';

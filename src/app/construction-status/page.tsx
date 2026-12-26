@@ -23,16 +23,16 @@ export const metadata: Metadata = {
     "MahaRERA PM1261012600748 Work Progress"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/construction-status",
+    canonical: "https://koltepatil.digital/construction-status",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/construction-status",
-      "x-default": "https://thereserve.koltepatil.digital/construction-status",
+      "en-IN": "https://koltepatil.digital/construction-status",
+      "x-default": "https://koltepatil.digital/construction-status",
     },
   },
   openGraph: {
     title: "Kolte Patil The Reserve Construction Status 2026 | Live Progress",
     description: "Verified on-site structural updates for Towers T5, T6, and T7 at The Reserve by Kolte Patil, Sinhgad Road, Pune.",
-    url: "https://thereserve.koltepatil.digital/construction-status",
+    url: "https://koltepatil.digital/construction-status",
     images: [
       {
         url: "/images/gallery/vyana-towers.jpg",
@@ -50,7 +50,7 @@ export default function ConstructionStatusPage() {
     "@type": "ItemPage",
     "name": "Kolte Patil The Reserve Construction Status & Milestone Updates",
     "description": "On-site progress tracker and structural updates for Vyana Phase 1 at The Reserve by Kolte Patil on Sinhgad Road, Pune.",
-    "url": "https://thereserve.koltepatil.digital/construction-status"
+    "url": "https://koltepatil.digital/construction-status"
   };
 
   const milestones = [

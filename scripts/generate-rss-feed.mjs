@@ -9,7 +9,7 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 
-const BASE_URL = 'https://thereserve.koltepatil.digital';
+const BASE_URL = 'https://koltepatil.digital';
 const CONTENT_DIRS = [
   { dir: 'src/content/guides', pathPrefix: 'guides' },
   { dir: 'src/content/insights', pathPrefix: 'insights' },

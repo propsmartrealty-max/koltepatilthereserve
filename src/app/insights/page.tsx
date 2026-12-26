@@ -8,10 +8,10 @@ export const metadata: Metadata = {
   title: 'Market Insights & Research Reports | The Reserve by Kolte Patil',
   description: 'Read the latest insights on Pune luxury real estate, Sinhgad Road elevated flyover impact, rent vs buy analysis, and MahaRERA PM1261012600748 trends.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/insights',
+    canonical: 'https://koltepatil.digital/insights',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/insights',
-      'x-default': 'https://thereserve.koltepatil.digital/insights',
+      'en-IN': 'https://koltepatil.digital/insights',
+      'x-default': 'https://koltepatil.digital/insights',
     },
   },
 };

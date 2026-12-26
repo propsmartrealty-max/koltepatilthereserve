@@ -4,10 +4,10 @@ export const metadata: Metadata = {
   title: 'Kolte Patil The Reserve Master Plan | 21.03-Acre Layout & Blueprints',
   description: 'Explore the expansive 21.03-acre masterplan layout for Kolte Patil The Reserve (Vyana Phase 1), Sinhgad Road, Pune. Features 3 high-rise towers, 19,750 sq.ft. clubhouse, vehicular-free boulevard, and river promenade.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/master-layout',
+    canonical: 'https://koltepatil.digital/master-layout',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/master-layout',
-      'x-default': 'https://thereserve.koltepatil.digital/master-layout',
+      'en-IN': 'https://koltepatil.digital/master-layout',
+      'x-default': 'https://koltepatil.digital/master-layout',
     },
   }
 };

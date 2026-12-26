@@ -5,10 +5,10 @@ export const metadata: Metadata = {
   title: 'Kolte Patil The Reserve Location | Sinhgad Road, Vadgaon Khurd, Pune 411041',
   description: 'Prime location map for Kolte Patil The Reserve at Vadgaon Khurd, Sinhgad Road, Pune - 411041. Immediate access to Nanded Fata, upcoming PMRDA Pune Ring Road, and Sinhgad Road flyover.',
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/location',
+    canonical: 'https://koltepatil.digital/location',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/location',
-      'x-default': 'https://thereserve.koltepatil.digital/location',
+      'en-IN': 'https://koltepatil.digital/location',
+      'x-default': 'https://koltepatil.digital/location',
     },
   }
 };

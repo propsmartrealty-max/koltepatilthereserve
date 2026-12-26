@@ -22,7 +22,7 @@ export async function generateMetadata({
   const data = projectData[resolvedParams.feature];
   if (!data) return { title: "Feature Not Found" };
 
-  const baseUrl = "https://thereserve.koltepatil.digital";
+  const baseUrl = "https://koltepatil.digital";
   const canonicalUrl = `${baseUrl}/project/${resolvedParams.feature}`;
 
   return {

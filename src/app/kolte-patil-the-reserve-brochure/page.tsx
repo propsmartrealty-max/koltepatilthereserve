@@ -13,16 +13,16 @@ export const metadata: Metadata = {
     "MahaRERA PM1261012600748 Brochure"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-brochure",
+    canonical: "https://koltepatil.digital/kolte-patil-the-reserve-brochure",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-brochure",
-      "x-default": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-brochure",
+      "en-IN": "https://koltepatil.digital/kolte-patil-the-reserve-brochure",
+      "x-default": "https://koltepatil.digital/kolte-patil-the-reserve-brochure",
     },
   },
   openGraph: {
     title: "Kolte Patil The Reserve Official Brochure PDF | Direct Download",
     description: "Get the complete architectural dossier, floor plans, master layout, and lifestyle amenities for The Reserve by Kolte Patil, Sinhgad Road, Pune.",
-    url: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-brochure",
+    url: "https://koltepatil.digital/kolte-patil-the-reserve-brochure",
     images: [
       {
         url: "/images/gallery/vyana-towers.jpg",

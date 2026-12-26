@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     "MahaRERA PM1261012600748 Guides"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/blog",
+    canonical: "https://koltepatil.digital/blog",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/blog",
-      "x-default": "https://thereserve.koltepatil.digital/blog",
+      "en-IN": "https://koltepatil.digital/blog",
+      "x-default": "https://koltepatil.digital/blog",
     },
   },
 };
@@ -41,17 +41,17 @@ export default function BlogPage() {
     "@type": "Blog",
     "name": "The Reserve by Kolte Patil Real Estate Journal",
     "description": "Comprehensive market intelligence, architectural perspectives, and micro-market guides for Pune real estate.",
-    "url": "https://thereserve.koltepatil.digital/blog",
+    "url": "https://koltepatil.digital/blog",
     "publisher": {
       "@type": "Organization",
       "name": "Kolte-Patil Developers Ltd",
-      "logo": "https://thereserve.koltepatil.digital/kolte-patil-logo.png"
+      "logo": "https://koltepatil.digital/kolte-patil-logo.png"
     },
     "blogPost": allArticles.map((art) => ({
       "@type": "BlogPosting",
       "headline": art.meta.title,
       "description": art.meta.excerpt,
-      "url": `https://thereserve.koltepatil.digital${art.url}`,
+      "url": `https://koltepatil.digital${art.url}`,
       "datePublished": art.meta.date,
       "author": {
         "@type": "Organization",

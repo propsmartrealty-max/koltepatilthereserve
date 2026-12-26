@@ -21,16 +21,16 @@ export const metadata: Metadata = {
     "MahaRERA PM1261012600748 Towers"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/towers",
+    canonical: "https://koltepatil.digital/towers",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/towers",
-      "x-default": "https://thereserve.koltepatil.digital/towers",
+      "en-IN": "https://koltepatil.digital/towers",
+      "x-default": "https://koltepatil.digital/towers",
     },
   },
   openGraph: {
     title: "Kolte Patil The Reserve Towers | Tower T5, T6, T7 Architectural Guide",
     description: "Detailed tower layouts, floor rise, orientation, and views for Towers T5, T6, and T7 at The Reserve by Kolte Patil, Sinhgad Road, Pune.",
-    url: "https://thereserve.koltepatil.digital/towers",
+    url: "https://koltepatil.digital/towers",
     images: [
       {
         url: "/images/gallery/vyana-towers.jpg",
@@ -48,7 +48,7 @@ export default function TowersPage() {
     "@type": "ItemPage",
     "name": "The Reserve by Kolte Patil Towers T5, T6, T7 Architectural Guide",
     "description": "Floor-by-floor tower specifications, elevators, slab heights, and orientations for Vyana Phase 1 on Sinhgad Road, Pune.",
-    "url": "https://thereserve.koltepatil.digital/towers"
+    "url": "https://koltepatil.digital/towers"
   };
 
   const towers = [

@@ -12,10 +12,10 @@ export const metadata: Metadata = {
     'Vyana Amenities Pune'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-amenities',
+    canonical: 'https://koltepatil.digital/kolte-patil-the-reserve-amenities',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-amenities',
-      'x-default': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-amenities',
+      'en-IN': 'https://koltepatil.digital/kolte-patil-the-reserve-amenities',
+      'x-default': 'https://koltepatil.digital/kolte-patil-the-reserve-amenities',
     },
   }
 };

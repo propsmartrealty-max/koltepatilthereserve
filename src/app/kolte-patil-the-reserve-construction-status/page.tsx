@@ -11,16 +11,16 @@ export const metadata: Metadata = {
     "MahaRERA PM1261012600748 Work Progress"
   ],
   alternates: {
-    canonical: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-construction-status",
+    canonical: "https://koltepatil.digital/kolte-patil-the-reserve-construction-status",
     languages: {
-      "en-IN": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-construction-status",
-      "x-default": "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-construction-status",
+      "en-IN": "https://koltepatil.digital/kolte-patil-the-reserve-construction-status",
+      "x-default": "https://koltepatil.digital/kolte-patil-the-reserve-construction-status",
     },
   },
   openGraph: {
     title: "Kolte Patil The Reserve Construction Status 2026 | Live Progress",
     description: "Verified on-site structural updates for Towers T5, T6, and T7 at The Reserve by Kolte Patil, Sinhgad Road, Pune.",
-    url: "https://thereserve.koltepatil.digital/kolte-patil-the-reserve-construction-status",
+    url: "https://koltepatil.digital/kolte-patil-the-reserve-construction-status",
     images: [
       {
         url: "/images/gallery/vyana-towers.jpg",

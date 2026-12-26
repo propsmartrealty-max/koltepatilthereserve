@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     'MahaRERA PM1261012600748'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/kolte-patil-vyana-the-reserve',
+    canonical: 'https://koltepatil.digital/kolte-patil-vyana-the-reserve',
   },
 };
 

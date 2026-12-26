@@ -11,10 +11,10 @@ export const metadata: Metadata = {
     'MahaRERA PM1261012600748 Master Layout'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-master-layout',
+    canonical: 'https://koltepatil.digital/kolte-patil-the-reserve-master-layout',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-master-layout',
-      'x-default': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-master-layout',
+      'en-IN': 'https://koltepatil.digital/kolte-patil-the-reserve-master-layout',
+      'x-default': 'https://koltepatil.digital/kolte-patil-the-reserve-master-layout',
     },
   }
 };

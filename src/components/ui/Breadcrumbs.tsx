@@ -19,13 +19,13 @@ export default function Breadcrumbs() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://thereserve.koltepatil.digital"
+        "item": "https://koltepatil.digital"
       },
       ...paths.map((path, index) => ({
         "@type": "ListItem",
         "position": index + 2,
         "name": path.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
-        "item": `https://thereserve.koltepatil.digital/${paths.slice(0, index + 1).join('/')}`
+        "item": `https://koltepatil.digital/${paths.slice(0, index + 1).join('/')}`
       }))
     ]
   };

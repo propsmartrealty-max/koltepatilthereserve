@@ -19,15 +19,15 @@ export async function generateMetadata({ params }: { params: Promise<{ pillar: s
   const resolvedParams = await params;
   try {
     const { meta } = getGuideBySlug(resolvedParams.pillar);
-    const ogUrl = `https://thereserve.koltepatil.digital/kolte-patil-logo.jpg`;
+    const ogUrl = `https://koltepatil.digital/kolte-patil-logo.jpg`;
     return {
       title: `${meta.title} | Luxury Apartments Pune | The Reserve by Kolte Patil`,
       description: `${meta.excerpt} Discover premium amenities and riverside living. Enquire today to learn more about the best real estate investment on Sinhagad Road.`,
       alternates: {
-        canonical: `https://thereserve.koltepatil.digital/guides/${resolvedParams.pillar}`,
+        canonical: `https://koltepatil.digital/guides/${resolvedParams.pillar}`,
         languages: {
-          'en-IN': `https://thereserve.koltepatil.digital/guides/${resolvedParams.pillar}`,
-          'x-default': `https://thereserve.koltepatil.digital/guides/${resolvedParams.pillar}`,
+          'en-IN': `https://koltepatil.digital/guides/${resolvedParams.pillar}`,
+          'x-default': `https://koltepatil.digital/guides/${resolvedParams.pillar}`,
         },
       },
       openGraph: {
@@ -57,9 +57,9 @@ export default async function GuidePost({ params }: { params: Promise<{ pillar: 
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "@id": `https://thereserve.koltepatil.digital/guides/${post.slug}#article`,
+      "@id": `https://koltepatil.digital/guides/${post.slug}#article`,
       "isPartOf": {
-        "@id": "https://thereserve.koltepatil.digital/#website"
+        "@id": "https://koltepatil.digital/#website"
       },
       "headline": post.meta.title,
       "datePublished": post.meta.date,
@@ -69,34 +69,34 @@ export default async function GuidePost({ params }: { params: Promise<{ pillar: 
       "author": [{
           "@type": "Person",
           "name": "Kolte Patil Expert",
-          "url": "https://thereserve.koltepatil.digital"
+          "url": "https://koltepatil.digital"
       }],
       "publisher": {
-        "@id": "https://thereserve.koltepatil.digital/#organization"
+        "@id": "https://koltepatil.digital/#organization"
       }
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `https://thereserve.koltepatil.digital/guides/${post.slug}#breadcrumb`,
+      "@id": `https://koltepatil.digital/guides/${post.slug}#breadcrumb`,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://thereserve.koltepatil.digital"
+          "item": "https://koltepatil.digital"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Guides",
-          "item": "https://thereserve.koltepatil.digital/guides"
+          "item": "https://koltepatil.digital/guides"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": post.meta.title,
-          "item": `https://thereserve.koltepatil.digital/guides/${post.slug}`
+          "item": `https://koltepatil.digital/guides/${post.slug}`
         }
       ]
     }

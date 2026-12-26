@@ -10,10 +10,10 @@ export const metadata: Metadata = {
     'The Reserve Vadgaon Khurd Phone Number'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-contact',
+    canonical: 'https://koltepatil.digital/kolte-patil-the-reserve-contact',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-contact',
-      'x-default': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-contact',
+      'en-IN': 'https://koltepatil.digital/kolte-patil-the-reserve-contact',
+      'x-default': 'https://koltepatil.digital/kolte-patil-the-reserve-contact',
     },
   },
 };

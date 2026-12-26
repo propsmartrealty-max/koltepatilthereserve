@@ -10,7 +10,7 @@ const schema = {
   "@context": "https://schema.org",
   "@type": "ApartmentComplex",
   "name": "The Reserve by Kolte Patil",
-  "image": "https://thereserve.koltepatil.digital/images/overview/21-acres-masterplan.jpg",
+  "image": "https://koltepatil.digital/images/overview/21-acres-masterplan.jpg",
   "description": "Ultra Luxury 2 & 3 BHK Riverside Apartments on Sinhgad Road, Vadgaon Khurd, Pune. MahaRERA PM1261012600748.",
   "address": {
     "@type": "PostalAddress",

@@ -10,10 +10,10 @@ export const metadata: Metadata = {
     'Vyana Specifications Pune'
   ],
   alternates: {
-    canonical: 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-specifications',
+    canonical: 'https://koltepatil.digital/kolte-patil-the-reserve-specifications',
     languages: {
-      'en-IN': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-specifications',
-      'x-default': 'https://thereserve.koltepatil.digital/kolte-patil-the-reserve-specifications',
+      'en-IN': 'https://koltepatil.digital/kolte-patil-the-reserve-specifications',
+      'x-default': 'https://koltepatil.digital/kolte-patil-the-reserve-specifications',
     },
   }
 };
