@@ -94,13 +94,6 @@ export default async function MicroMarketPage({
       latitude: "18.4622871",
       longitude: "73.8013712",
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "186",
-      bestRating: "5",
-      worstRating: "1",
-    },
   };
 
   // Generate contextual cross-linking to neighboring Pune micro-markets
