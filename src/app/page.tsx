@@ -931,7 +931,11 @@ export default function Home() {
                     onChange={(e) => setLeadForm({ ...leadForm, email: e.target.value })}
                     className="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/15 text-white placeholder:text-white/60 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
+                  <label htmlFor="lead-interest" className="sr-only">
+                    Select Residence Configuration
+                  </label>
                   <select
+                    id="lead-interest"
                     aria-label="Select Residence Configuration"
                     value={leadForm.interest}
                     onChange={(e) => setLeadForm({ ...leadForm, interest: e.target.value })}
@@ -952,7 +956,7 @@ export default function Home() {
                   {isSubmitting ? "Transmitting to Concierge..." : "Request Official Cost Sheet & VIP Pass →"}
                 </button>
 
-                <p className="text-[10px] text-white/40 text-center font-light mt-1">
+                <p className="text-[11px] text-white/70 text-center font-light mt-1">
                   🔒 Strictly confidential. Your details are never shared.{" "}
                   <Link href="/kolte-patil-the-reserve-rera" className="text-[#D4AF37] hover:underline">
                     MahaRERA PM1261012600748

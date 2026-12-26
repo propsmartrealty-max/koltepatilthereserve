@@ -85,7 +85,7 @@ export const onRequest = async (context: {
     })
     .on("img", {
       element(el) {
-        if (!el.getAttribute("loading")) {
+        if (!el.getAttribute("loading") && el.getAttribute("fetchpriority") !== "high") {
           el.setAttribute("loading", "lazy");
         }
         if (!el.getAttribute("decoding")) {
