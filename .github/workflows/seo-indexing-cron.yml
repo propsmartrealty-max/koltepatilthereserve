@@ -26,5 +26,6 @@ jobs:
           node scripts/generate-rss-feed.mjs
           node scripts/ping-search-engines.mjs
           node scripts/audit-infra.mjs
+          curl -sf https://koltepatil-seo-guardian.vikas-yewle.workers.dev/
         env:
           INDEXNOW_KEY: koltepatilthereserve2026

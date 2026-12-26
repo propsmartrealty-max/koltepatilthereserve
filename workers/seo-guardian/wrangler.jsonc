@@ -1,0 +1,14 @@
+{
+  "name": "koltepatil-seo-guardian",
+  "main": "index.js",
+  "compatibility_date": "2026-12-26",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "triggers": {
+    "crons": ["0 4 * * *"]
+  }
+}
