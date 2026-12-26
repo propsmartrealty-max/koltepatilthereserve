@@ -28,7 +28,7 @@ async function main() {
 Give 3 concise, high-impact Google Search ranking actions for Pune real estate.`;
 
   const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(API_KEY)}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(API_KEY)}`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
