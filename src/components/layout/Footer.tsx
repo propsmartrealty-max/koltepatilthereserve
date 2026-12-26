@@ -36,7 +36,7 @@ export default function Footer() {
               <li>Sinhgad Road, Pune,</li>
               <li>Maharashtra, India</li>
               <li className="pt-4">
-                <a href="https://wa.me/917744009295?text=I%20am%20interested%20in%20The%20Reserve%20by%20Kolte%20Patil" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">+91 77440 09295</a>
+                <a href="tel:+917744009295" aria-label="Call Sales Concierge" className="hover:text-white transition-colors">Direct Phone Concierge</a>
               </li>
               <li>
                 <a href="https://wa.me/917744009295?text=I%20am%20interested%20in%20The%20Reserve%20by%20Kolte%20Patil" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">WhatsApp Enquiry</a>

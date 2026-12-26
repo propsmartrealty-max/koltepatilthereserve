@@ -137,7 +137,7 @@ export default function ContactPage() {
                           value={formData.phone}
                           onChange={(e) => setFormData({...formData, phone: e.target.value})}
                           className="w-full border-b border-white/20 pb-3 focus:outline-none focus:border-[#d4af37] bg-transparent text-xl font-serif text-white transition-colors" 
-                          placeholder="+91 77440 09295"
+                          placeholder="+91 98XXX XXXXX"
                         />
                       </div>
 
@@ -256,7 +256,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <span className="text-[#d4af37] font-bold block mb-1">VIP Concierge</span>
-                <p className="text-white/90">+91 77440 09295</p>
+                <a href="tel:+917744009295" aria-label="Call Sales Concierge" className="text-white/90 hover:text-[#d4af37] transition-colors">Tap to Call Sales Desk</a>
               </div>
             </div>
           </div>

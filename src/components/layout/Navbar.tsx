@@ -5,69 +5,75 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { useConcierge } from "@/context/ConciergeContext";
-import { Phone, Calendar, Menu, X, ArrowUpRight } from "lucide-react";
+import { Phone, MessageCircle, Calendar, Menu, X, ArrowUpRight } from "lucide-react";
 
 export default function Navbar() {
   const { setIsConciergeOpen } = useConcierge();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  const navLinks = [
+  const primaryNavLinks = [
     { name: "Overview", href: "/overview" },
-    { name: "Vyana Phase 1", href: "/vyana" },
+    { name: "Vyana", href: "/vyana" },
     { name: "Floor Plans", href: "/kolte-patil-the-reserve-floor-plans" },
     { name: "Pricing", href: "/kolte-patil-the-reserve-price" },
-    { name: "Towers", href: "/kolte-patil-the-reserve-towers" },
     { name: "Amenities", href: "/kolte-patil-the-reserve-amenities" },
     { name: "Location", href: "/kolte-patil-the-reserve-location" },
-    { name: "MahaRERA", href: "/kolte-patil-the-reserve-rera" },
-    { name: "Brochure", href: "/kolte-patil-the-reserve-brochure" },
   ];
+
+  const directoryLinks = [
+    ...primaryNavLinks,
+    { name: "Towers T5–T7", href: "/kolte-patil-the-reserve-towers" },
+    { name: "MahaRERA", href: "/kolte-patil-the-reserve-rera" },
+    { name: "E-Brochure", href: "/kolte-patil-the-reserve-brochure" },
+    { name: "Pune Real Estate Blog", href: "/blog" },
+    { name: "EMI Calculator", href: "/tools/emi-calculator" },
+    { name: "Contact", href: "/kolte-patil-the-reserve-contact" },
+  ];
+
+  const whatsappUrl =
+    "https://wa.me/917744009295?text=Hello%20Kolte%20Patil%20Sales%20Team%2C%20I%20am%20interested%20in%20The%20Reserve%20Sinhgad%20Road.%20Please%20share%20brochure%20and%20pricing.";
 
   return (
     <>
       {/* FLOATING ARCHITECTURAL NAVBAR */}
       <header className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4 md:px-6 pointer-events-none">
-        <nav className="pointer-events-auto w-full max-w-7xl mx-auto flex items-center justify-between py-3 px-5 md:px-8 rounded-full bg-[#06160E]/90 backdrop-blur-xl border border-[#D4AF37]/25 shadow-[0_15px_40px_rgba(0,0,0,0.6)] transition-all duration-300">
-          
-          {/* LOGO SECTION */}
+        <nav className="pointer-events-auto w-full max-w-7xl mx-auto flex items-center justify-between gap-4 py-2.5 px-4 md:px-6 rounded-full bg-[#06160E]/90 backdrop-blur-xl border border-[#D4AF37]/25 shadow-[0_15px_40px_rgba(0,0,0,0.6)]">
+          {/* BRAND LOCKUP */}
           <Link
             href="/"
             onClick={() => setIsMobileMenuOpen(false)}
             className="flex items-center gap-3 group shrink-0"
           >
-            {/* Kolte Patil Logo */}
-            <div className="relative h-9 w-20 md:h-10 md:w-24">
+            <div className="relative h-9 w-9 rounded-lg overflow-hidden bg-white shrink-0">
               <Image
-                src="/kolte-patil-logo.png"
+                src="/kolte-patil-logo.jpg"
                 alt="Kolte-Patil Developers Ltd"
                 fill
-                sizes="100px"
+                sizes="36px"
                 priority
-                className="object-contain object-left filter brightness-110"
+                className="object-contain"
               />
             </div>
 
-            {/* Gold Divider */}
-            <div className="h-7 w-[1.5px] bg-gradient-to-b from-[#D4AF37] to-[#8C701B] opacity-70" />
+            <div className="h-6 w-[1px] bg-gradient-to-b from-[#D4AF37] to-[#8C701B] opacity-70 hidden sm:block" />
 
-            {/* The Reserve Brand Text */}
-            <div className="flex flex-col">
-              <span className="font-serif text-base md:text-lg tracking-[0.2em] uppercase font-bold text-white group-hover:text-[#D4AF37] transition-colors leading-tight">
+            <div className="flex flex-col leading-none">
+              <span className="font-serif text-sm md:text-base tracking-[0.18em] uppercase font-bold text-white group-hover:text-[#D4AF37] transition-colors whitespace-nowrap">
                 THE RESERVE
               </span>
-              <span className="font-sans text-[7px] md:text-[8px] tracking-[0.25em] font-semibold uppercase text-[#D4AF37]">
-                BY KOLTE PATIL • SINHGAD RD
+              <span className="font-sans text-[8px] tracking-[0.22em] font-semibold uppercase text-[#D4AF37] whitespace-nowrap mt-0.5">
+                KOLTE PATIL • SINHGAD RD
               </span>
             </div>
           </Link>
 
-          {/* DESKTOP NAVIGATION LINKS */}
-          <div className="hidden lg:flex items-center gap-6 xl:gap-8 mx-auto">
-            {navLinks.map((link) => (
+          {/* DESKTOP NAVIGATION LINKS (SINGLE LINE, ZERO WRAP) */}
+          <div className="hidden lg:flex items-center justify-center gap-5 xl:gap-7">
+            {primaryNavLinks.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className="font-sans text-xs uppercase tracking-[0.18em] font-medium text-white/80 hover:text-[#D4AF37] transition-colors relative py-1 group"
+                className="font-sans text-[11px] uppercase tracking-[0.16em] font-medium text-white/85 hover:text-[#D4AF37] transition-colors relative py-1 group whitespace-nowrap shrink-0"
               >
                 {link.name}
                 <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-[#D4AF37] transition-all duration-300 group-hover:w-full" />
@@ -75,37 +81,47 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* DESKTOP ACTIONS */}
-          <div className="flex items-center gap-3 shrink-0">
-            {/* Quick Call */}
+          {/* RIGHT ACTION CLUSTER (ICON-ONLY PHONE & WHATSAPP) */}
+          <div className="flex items-center gap-2 shrink-0">
             <a
               href="tel:+917744009295"
-              className="hidden xl:flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/5 hover:bg-white/10 text-white/90 text-xs font-mono tracking-wider border border-white/10 transition-colors"
+              aria-label="Call Sales Concierge"
               title="Call Sales Concierge"
+              className="hidden sm:flex items-center justify-center w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 border border-white/10 text-[#D4AF37] transition-colors"
             >
-              <Phone className="w-3.5 h-3.5 text-[#D4AF37]" />
-              <span>+91 77440 09295</span>
+              <Phone className="w-4 h-4" />
             </a>
 
-            {/* Enquire CTA */}
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp Sales Concierge"
+              title="WhatsApp Sales Concierge"
+              className="hidden sm:flex items-center justify-center w-9 h-9 rounded-full bg-[#25D366]/15 hover:bg-[#25D366] border border-[#25D366]/30 text-[#25D366] hover:text-slate-950 transition-colors"
+            >
+              <MessageCircle className="w-4 h-4 fill-current" />
+            </a>
+
             <button
+              type="button"
               onClick={() => setIsConciergeOpen(true)}
-              className="hidden sm:flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#B38F24] hover:from-white hover:to-white text-[#06160E] font-sans text-xs font-bold tracking-widest uppercase transition-all duration-300 shadow-lg cursor-pointer"
+              className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#B38F24] hover:from-white hover:to-white text-[#06160E] font-sans text-[11px] font-bold tracking-widest uppercase transition-all duration-300 shadow-lg cursor-pointer whitespace-nowrap"
             >
               <Calendar className="w-3.5 h-3.5" />
               <span>Book Visit</span>
             </button>
 
-            {/* Mobile / Tablet Menu Button */}
             <button
+              type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label="Toggle Navigation Menu"
-              className="flex items-center justify-center w-10 h-10 rounded-full bg-white/5 border border-white/10 text-[#D4AF37] hover:bg-white/10 transition-colors cursor-pointer"
+              className="flex items-center justify-center w-9 h-9 rounded-full bg-white/5 border border-white/10 text-[#D4AF37] hover:bg-white/10 transition-colors cursor-pointer"
             >
               {isMobileMenuOpen ? (
-                <X className="w-5 h-5 text-white" />
+                <X className="w-4 h-4 text-white" />
               ) : (
-                <Menu className="w-5 h-5 text-[#D4AF37]" />
+                <Menu className="w-4 h-4 text-[#D4AF37]" />
               )}
             </button>
           </div>
@@ -122,26 +138,26 @@ export default function Navbar() {
             transition={{ duration: 0.3 }}
             className="fixed inset-0 z-40 bg-[#06160E]/98 backdrop-blur-2xl flex flex-col justify-between p-6 pt-28 md:p-16 overflow-y-auto"
           >
-            <div className="max-w-5xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div className="max-w-5xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
               {/* Menu Links */}
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2">
                 <span className="font-sans text-[10px] tracking-[0.3em] uppercase text-[#D4AF37] font-bold mb-2">
                   Directory
                 </span>
-                {navLinks.map((link, idx) => (
+                {directoryLinks.map((link, idx) => (
                   <Link
                     key={link.name}
                     href={link.href}
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className="font-serif text-2xl md:text-4xl text-white hover:text-[#D4AF37] transition-all duration-300 flex items-center justify-between py-2 border-b border-white/5 group"
+                    className="font-serif text-xl md:text-2xl text-white hover:text-[#D4AF37] transition-all duration-300 flex items-center justify-between py-2 border-b border-white/5 group"
                   >
                     <div className="flex items-center gap-4">
                       <span className="font-sans text-xs text-[#D4AF37]/60 group-hover:text-[#D4AF37] transition-colors">
-                        0{idx + 1}
+                        {String(idx + 1).padStart(2, "0")}
                       </span>
                       <span>{link.name}</span>
                     </div>
-                    <ArrowUpRight className="w-5 h-5 text-white/30 group-hover:text-[#D4AF37] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                    <ArrowUpRight className="w-4 h-4 text-white/30 group-hover:text-[#D4AF37] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                   </Link>
                 ))}
               </div>
@@ -177,16 +193,27 @@ export default function Navbar() {
                 </Link>
 
                 {/* Direct Action Buttons */}
-                <div className="flex flex-col sm:flex-row gap-3 pt-2">
+                <div className="flex flex-wrap gap-3 pt-2">
                   <a
-                    href="https://wa.me/917744009295?text=Hello%20Kolte%20Patil%20Sales%20Team%2C%20I%20am%20interested%20in%20The%20Reserve%20Sinhgad%20Road.%20Please%20share%20brochure%20and%20pricing."
+                    href="tel:+917744009295"
+                    aria-label="Call Sales Concierge"
+                    className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/10 text-white font-sans text-xs font-bold uppercase tracking-wider"
+                  >
+                    <Phone className="w-4 h-4 text-[#D4AF37]" />
+                    <span>Call</span>
+                  </a>
+                  <a
+                    href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 py-3 px-4 rounded-xl bg-[#25D366] text-slate-950 font-sans text-xs font-bold uppercase tracking-wider text-center"
+                    aria-label="WhatsApp VIP Concierge"
+                    className="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#25D366] text-slate-950 font-sans text-xs font-bold uppercase tracking-wider"
                   >
-                    WhatsApp VIP
+                    <MessageCircle className="w-4 h-4 fill-current" />
+                    <span>WhatsApp VIP</span>
                   </a>
                   <button
+                    type="button"
                     onClick={() => {
                       setIsMobileMenuOpen(false);
                       setIsConciergeOpen(true);
@@ -203,7 +230,7 @@ export default function Navbar() {
             <div className="max-w-5xl mx-auto w-full pt-8 mt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center text-xs text-white/40 font-light">
               <span>© {new Date().getFullYear()} The Reserve by Kolte-Patil Developers Ltd.</span>
               <span className="mt-2 sm:mt-0 font-mono text-[11px] text-[#D4AF37]/80">
-                GPS: 18.4622871, 73.8013712
+                Vadgaon Khurd, Sinhgad Road, Pune
               </span>
             </div>
           </motion.div>

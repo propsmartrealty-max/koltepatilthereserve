@@ -964,10 +964,11 @@ export default function Home() {
             <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap justify-center gap-6 text-xs text-white/70">
               <a
                 href="tel:+917744009295"
-                className="hover:text-[#D4AF37] transition-colors flex items-center gap-2 font-mono"
+                aria-label="Call Sales Concierge"
+                className="hover:text-[#D4AF37] transition-colors flex items-center gap-2"
               >
-                <Phone className="w-3.5 h-3.5 text-[#D4AF37]" />
-                <span>+91 77440 09295 (Sales Concierge)</span>
+                <Phone className="w-4 h-4 text-[#D4AF37]" />
+                <span>Direct Phone Concierge</span>
               </a>
               <a
                 href="https://wa.me/917744009295?text=Hello%20Kolte%20Patil%20Sales%20Team%2C%20I%20am%20interested%20in%20The%20Reserve%20Sinhgad%20Road."

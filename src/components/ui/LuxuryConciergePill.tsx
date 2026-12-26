@@ -55,10 +55,10 @@ export default function LuxuryConciergePill() {
             <a
               href="tel:+917744009295"
               aria-label="Call Sales Concierge"
-              className="flex items-center gap-2 px-3 py-2.5 rounded-full bg-white/5 hover:bg-white/15 text-white/90 text-xs font-medium tracking-wider transition-colors"
+              title="Call Sales Concierge"
+              className="flex items-center justify-center w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 text-[#D4AF37] transition-colors"
             >
-              <Phone className="w-3.5 h-3.5 text-[#D4AF37]" />
-              <span className="font-mono text-[11px]">+91 77440 09295</span>
+              <Phone className="w-4 h-4" />
             </a>
 
             {/* Schedule Visit & Pricing Button */}

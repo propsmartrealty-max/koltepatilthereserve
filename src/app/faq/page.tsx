@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     question: "How can I book a site visit or request official pricing?",
-    answer: "You can book a private VIP presentation at our Sales Experience Centre on Sinhgad Road by contacting our concierge directly at +91 77440 09295 or submitting an online enquiry."
+    answer: "You can book a private VIP presentation at our Sales Experience Centre on Sinhgad Road by connecting via our phone or WhatsApp concierge or submitting an online enquiry."
   }
 ];
 
