@@ -6,7 +6,9 @@
     "dev": "next dev -p 4000",
     "build": "node scripts/generate-rss-feed.mjs && next build --webpack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "audit:infra": "node scripts/audit-infra.mjs",
+    "seo:dispatch": "node scripts/generate-rss-feed.mjs && node scripts/ping-search-engines.mjs"
   },
   "dependencies": {
     "@next/third-parties": "^16.2.11",

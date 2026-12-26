@@ -21,9 +21,10 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Execute Automated Search Engine Ping & IndexNow Dispatch
+      - name: Execute Automated Search Engine Ping, Infra Audit & IndexNow Dispatch
         run: |
           node scripts/generate-rss-feed.mjs
           node scripts/ping-search-engines.mjs
+          node scripts/audit-infra.mjs
         env:
           INDEXNOW_KEY: koltepatilthereserve2026
