@@ -167,14 +167,14 @@ export default function TowersPage() {
 
               <div className="flex flex-col gap-3 w-full lg:w-auto shrink-0">
                 <Link
-                  href="/floor-plans"
+                  href="/kolte-patil-the-reserve-floor-plans"
                   className="px-8 py-3.5 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#B38F24] hover:from-white hover:to-white text-[#06160E] font-sans text-xs font-bold tracking-widest uppercase text-center transition-all shadow-lg flex items-center justify-center gap-2"
                 >
                   <Eye className="w-4 h-4" />
                   <span>View Floor Plans</span>
                 </Link>
                 <Link
-                  href="/pricing"
+                  href="/kolte-patil-the-reserve-price"
                   className="px-8 py-3.5 rounded-full bg-white/5 hover:bg-white/15 text-white font-sans text-xs font-semibold tracking-wider border border-white/15 text-center transition-colors flex items-center justify-center gap-2"
                 >
                   <span>Request Tower Cost Sheet</span>

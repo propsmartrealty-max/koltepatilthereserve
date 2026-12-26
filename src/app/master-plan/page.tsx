@@ -49,7 +49,7 @@ export default function MasterPlanPage() {
               <p className="text-xs uppercase tracking-widest text-[#d4af37] font-bold">MahaRERA: PM1261012600748</p>
               <p className="text-white text-sm font-medium">Phase 1: Vyana Towers T5, T6, T7 | 487 Total Residences</p>
             </div>
-            <Link href="/master-layout" className="px-6 py-3 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0">
+            <Link href="/kolte-patil-the-reserve-master-layout" className="px-6 py-3 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0">
               View 3D Digital Twin Model →
             </Link>
           </div>
@@ -73,7 +73,7 @@ export default function MasterPlanPage() {
             <h3 className="font-serif text-2xl text-white">Explore Detailed 2 & 3 BHK Floor Plans</h3>
             <p className="text-white/60 text-xs font-light mt-1">View room-by-room metric measurements, Vastu alignment, and all-inclusive cost breakdown.</p>
           </div>
-          <Link href="/floor-plans" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0 shadow-lg">
+          <Link href="/kolte-patil-the-reserve-floor-plans" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0 shadow-lg">
             View Floor Plans →
           </Link>
         </div>

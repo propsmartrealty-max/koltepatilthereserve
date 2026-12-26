@@ -145,10 +145,10 @@ export default function ResidencesPage() {
                   </div>
 
                   <div className="flex flex-wrap gap-4">
-                    <Link href="/floor-plans" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shadow-lg">
+                    <Link href="/kolte-patil-the-reserve-floor-plans" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shadow-lg">
                       View Floor Plan Blueprint
                     </Link>
-                    <Link href="/contact" className="px-8 py-4 border border-[#d4af37] text-[#d4af37] text-xs font-bold uppercase tracking-widest rounded-full hover:bg-[#d4af37] hover:text-slate-950 transition-colors">
+                    <Link href="/kolte-patil-the-reserve-contact" className="px-8 py-4 border border-[#d4af37] text-[#d4af37] text-xs font-bold uppercase tracking-widest rounded-full hover:bg-[#d4af37] hover:text-slate-950 transition-colors">
                       Enquire for Pricing
                     </Link>
                   </div>

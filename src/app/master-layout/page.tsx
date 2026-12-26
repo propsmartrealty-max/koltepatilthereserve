@@ -129,7 +129,7 @@ export default function MasterLayoutPage() {
              </div>
 
              <div className="mt-8">
-               <Link href="/floor-plans" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors inline-block shadow-lg">
+               <Link href="/kolte-patil-the-reserve-floor-plans" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors inline-block shadow-lg">
                  Explore Vyana Floor Plans →
                </Link>
              </div>

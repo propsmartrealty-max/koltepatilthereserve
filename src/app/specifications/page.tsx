@@ -154,7 +154,7 @@ export default function SpecificationsPage() {
             <h4 className="font-serif text-2xl text-white">Download Technical Specifications PDF</h4>
             <p className="text-white/60 text-xs font-light mt-1">Get the complete architectural fixture list and brand certifications.</p>
           </div>
-          <Link href="/contact" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0 shadow-lg">
+          <Link href="/kolte-patil-the-reserve-contact" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0 shadow-lg">
             Request Spec Sheet
           </Link>
         </div>

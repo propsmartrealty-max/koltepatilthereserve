@@ -109,7 +109,7 @@ export default async function ProjectFeaturePage({
 
           <div className="flex flex-wrap justify-center gap-4">
             <Link
-              href="/contact"
+              href="/kolte-patil-the-reserve-contact"
               className="px-8 py-4 bg-gradient-to-r from-[#D4AF37] to-[#B38F24] hover:from-white hover:to-white text-[#06160E] font-sans tracking-[0.2em] uppercase text-xs font-bold rounded-full transition-all duration-300 shadow-xl flex items-center gap-2"
             >
               <Calendar className="w-4 h-4" />

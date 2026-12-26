@@ -203,7 +203,7 @@ export default function PossessionDatePage() {
               Verify on MahaRERA Portal →
             </a>
             <Link
-              href="/construction-status"
+              href="/kolte-patil-the-reserve-construction-status"
               className="px-6 py-3 rounded-full bg-[#D4AF37] text-[#06160E] text-xs font-bold tracking-widest uppercase hover:bg-white transition-colors"
             >
               Track Live Construction Updates

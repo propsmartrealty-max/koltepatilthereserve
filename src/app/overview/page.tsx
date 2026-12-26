@@ -79,7 +79,7 @@ export default function OverviewPage() {
                 Sinhgad Road itself is one of Pune's most promising growth corridors. With the proposed Pune Ring Road, metro connectivity plans, corridor expansion and a mature ecosystem of schools, hospitals and retail already in place, The Reserve places you at the centre of the city's next chapter — without giving up the calm of the riverside.
               </p>
               <MagneticButton>
-                <Link href="/location" className="inline-block px-8 py-4 border border-[#d4af37] text-[#d4af37] font-sans tracking-[0.2em] uppercase text-[10px] font-bold rounded-full hover:bg-[#d4af37] hover:text-[#0B2B1B] transition-colors">
+                <Link href="/kolte-patil-the-reserve-location" className="inline-block px-8 py-4 border border-[#d4af37] text-[#d4af37] font-sans tracking-[0.2em] uppercase text-[10px] font-bold rounded-full hover:bg-[#d4af37] hover:text-[#0B2B1B] transition-colors">
                   Explore Location
                 </Link>
               </MagneticButton>
@@ -150,7 +150,7 @@ export default function OverviewPage() {
                 ))}
               </ul>
               <MagneticButton>
-                <Link href="/floor-plans" className="inline-block px-8 py-4 bg-[#d4af37] text-[#0B2B1B] font-sans tracking-[0.2em] uppercase text-[10px] font-bold rounded-full hover:bg-white transition-colors">
+                <Link href="/kolte-patil-the-reserve-floor-plans" className="inline-block px-8 py-4 bg-[#d4af37] text-[#0B2B1B] font-sans tracking-[0.2em] uppercase text-[10px] font-bold rounded-full hover:bg-white transition-colors">
                   View Floor Plans
                 </Link>
               </MagneticButton>
@@ -219,7 +219,7 @@ export default function OverviewPage() {
               <p className="font-mono text-xl text-white font-bold">Registration No: PM1261012600748</p>
               <p className="text-white/50 text-xs font-light mt-1">Project Registered as Vyana Phase-I-T5, T6, T7 | maharera.maharashtra.gov.in</p>
             </div>
-            <Link href="/contact" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0 shadow-lg">
+            <Link href="/kolte-patil-the-reserve-contact" className="px-8 py-4 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0 shadow-lg">
               Book Site Visit
             </Link>
           </div>

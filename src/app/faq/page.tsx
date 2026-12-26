@@ -95,7 +95,7 @@ export default function FAQPage() {
 
         <div className="mt-16 text-center">
           <p className="font-sans text-slate-400 font-light mb-6">Cannot find what you are looking for?</p>
-          <Link href="/contact" className="px-8 py-4 bg-[#d4af37] text-slate-950 font-sans tracking-[0.2em] uppercase text-xs font-bold hover:bg-white transition-colors inline-block">
+          <Link href="/kolte-patil-the-reserve-contact" className="px-8 py-4 bg-[#d4af37] text-slate-950 font-sans tracking-[0.2em] uppercase text-xs font-bold hover:bg-white transition-colors inline-block">
             Contact Sales Team
           </Link>
         </div>

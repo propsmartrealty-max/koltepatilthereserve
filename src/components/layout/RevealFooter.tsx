@@ -105,7 +105,7 @@ export default function RevealFooter() {
               Connectivity
             </span>
             <ul className="space-y-2.5 font-light text-white/75">
-              <li><Link href="/location" className="hover:text-[#D4AF37] transition-colors">Location Overview</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-location" className="hover:text-[#D4AF37] transition-colors">Location Overview</Link></li>
               <li><Link href="/kolte-patil-the-reserve-location" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">Sinhgad Road Flyover (12 Mins)</Link></li>
               <li><Link href="/location/nanded-fata" className="hover:text-[#D4AF37] transition-colors">Nanded Fata (3 Mins)</Link></li>
               <li><Link href="/location/swargate" className="hover:text-[#D4AF37] transition-colors">Swargate Metro (15 Mins)</Link></li>
@@ -267,7 +267,7 @@ export default function RevealFooter() {
             <Link href="/privacy" className="hover:text-[#D4AF37] transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-[#D4AF37] transition-colors">Terms of Use</Link>
             <Link href="/faq" className="hover:text-[#D4AF37] transition-colors">FAQs</Link>
-            <Link href="/contact" className="hover:text-[#D4AF37] transition-colors">Contact</Link>
+            <Link href="/kolte-patil-the-reserve-contact" className="hover:text-[#D4AF37] transition-colors">Contact</Link>
           </div>
         </div>
 

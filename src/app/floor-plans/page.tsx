@@ -199,7 +199,7 @@ export default function FloorPlansPage() {
 
               <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap justify-between items-center gap-4">
                 <span className="text-white/50 text-xs font-mono">Structure: {plans[activePlan].structure}</span>
-                <a href="/contact" className="px-6 py-3 bg-[#d4af37] text-slate-950 text-xs uppercase tracking-widest font-bold rounded-full hover:bg-white transition-colors">
+                <a href="/kolte-patil-the-reserve-contact" className="px-6 py-3 bg-[#d4af37] text-slate-950 text-xs uppercase tracking-widest font-bold rounded-full hover:bg-white transition-colors">
                   Request Official PDF Blueprint
                 </a>
               </div>

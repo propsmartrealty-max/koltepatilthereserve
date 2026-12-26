@@ -90,7 +90,7 @@ export default function TheResidences() {
                 <span className="font-sans text-[10px] tracking-[0.4em] uppercase text-[#d4af37] font-bold block mb-4">Availability</span>
                 <h2 className="font-serif text-4xl text-slate-100">Vyana Floor Plans</h2>
               </div>
-              <a href="/floor-plans" className="text-[10px] tracking-[0.2em] uppercase text-[#d4af37] border border-[#d4af37] px-6 py-3 hover:bg-[#d4af37] hover:text-slate-950 transition-colors mt-8 md:mt-0 font-bold rounded-full">
+              <a href="/kolte-patil-the-reserve-floor-plans" className="text-[10px] tracking-[0.2em] uppercase text-[#d4af37] border border-[#d4af37] px-6 py-3 hover:bg-[#d4af37] hover:text-slate-950 transition-colors mt-8 md:mt-0 font-bold rounded-full">
                 View Full Room Dimensions →
               </a>
             </div>
@@ -102,7 +102,7 @@ export default function TheResidences() {
                 </div>
                 <h3 className="font-serif text-2xl text-white mb-2">Vyana 3 BHK (1,016 Sq.Ft.)</h3>
                 <p className="text-white/60 text-xs font-light mb-4">Towers T5, T6, T7 | 3.05 m Slab-to-Slab Height</p>
-                <a href="/floor-plans" className="text-xs uppercase tracking-widest text-[#d4af37] font-bold hover:text-white transition-colors">
+                <a href="/kolte-patil-the-reserve-floor-plans" className="text-xs uppercase tracking-widest text-[#d4af37] font-bold hover:text-white transition-colors">
                   Explore 3 BHK Specifications →
                 </a>
               </div>
@@ -113,7 +113,7 @@ export default function TheResidences() {
                 </div>
                 <h3 className="font-serif text-2xl text-white mb-2">Vyana 2 BHK (791 Sq.Ft.)</h3>
                 <p className="text-white/60 text-xs font-light mb-4">Towers T5, T6, T7 | Full Aluform Monolithic Structure</p>
-                <a href="/floor-plans" className="text-xs uppercase tracking-widest text-[#d4af37] font-bold hover:text-white transition-colors">
+                <a href="/kolte-patil-the-reserve-floor-plans" className="text-xs uppercase tracking-widest text-[#d4af37] font-bold hover:text-white transition-colors">
                   Explore 2 BHK Specifications →
                 </a>
               </div>

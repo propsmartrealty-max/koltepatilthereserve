@@ -36,7 +36,7 @@ export default function StickyCTA() {
             <span className="text-[#d4af37] text-xs font-bold uppercase tracking-widest">Kolte Patil The Reserve</span>
             <span className="text-white text-sm">Luxury 2 & 3 BHK</span>
           </div>
-          <Link href="/contact" className="px-6 py-3 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest hover:bg-white transition-colors">
+          <Link href="/kolte-patil-the-reserve-contact" className="px-6 py-3 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest hover:bg-white transition-colors">
             Book Visit
           </Link>
         </motion.div>

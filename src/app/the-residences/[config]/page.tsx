@@ -202,7 +202,7 @@ export default async function ConfigurationPage({
 
             <div className="flex flex-wrap gap-4 pt-2">
               <Link
-                href="/floor-plans"
+                href="/kolte-patil-the-reserve-floor-plans"
                 className="px-8 py-4 bg-[#D4AF37] text-[#06160E] font-sans tracking-[0.2em] uppercase text-xs font-bold rounded-full hover:bg-white transition-colors shadow-lg flex items-center gap-2"
               >
                 <Ruler className="w-4 h-4" />

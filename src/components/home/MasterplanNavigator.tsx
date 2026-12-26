@@ -111,13 +111,13 @@ export default function MasterplanNavigator() {
         </div>
         <div className="flex items-center gap-3">
           <Link
-            href="/master-layout"
+            href="/kolte-patil-the-reserve-master-layout"
             className="px-5 py-2.5 bg-white/5 border border-white/20 text-white hover:bg-white hover:text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full transition-colors"
           >
             3D Master Model →
           </Link>
           <Link
-            href="/floor-plans"
+            href="/kolte-patil-the-reserve-floor-plans"
             className="px-5 py-2.5 bg-[#D4AF37] text-[#06160E] text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors"
           >
             Floor Plans
@@ -223,7 +223,7 @@ export default function MasterplanNavigator() {
               WhatsApp Dossier
             </a>
             <Link
-              href="/contact"
+              href="/kolte-patil-the-reserve-contact"
               className="text-center px-6 py-3.5 bg-white/5 border border-white/20 text-white text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white hover:text-slate-950 transition-colors"
             >
               Book Site Visit

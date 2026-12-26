@@ -85,7 +85,7 @@ export default function DeveloperPage() {
               </div>
 
               <div className="mt-16 text-center">
-                <Link href="/contact" className="px-10 py-5 bg-[#d4af37] text-slate-950 font-sans tracking-[0.2em] uppercase text-xs font-bold rounded-full hover:bg-white transition-colors inline-block shadow-2xl">
+                <Link href="/kolte-patil-the-reserve-contact" className="px-10 py-5 bg-[#d4af37] text-slate-950 font-sans tracking-[0.2em] uppercase text-xs font-bold rounded-full hover:bg-white transition-colors inline-block shadow-2xl">
                   Connect with Developer Office
                 </Link>
               </div>

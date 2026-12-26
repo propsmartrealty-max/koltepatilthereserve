@@ -218,13 +218,13 @@ export default async function MicroMarketPage({
             </div>
             <div className="pt-6 border-t border-white/10 flex justify-between items-center">
               <Link
-                href="/floor-plans"
+                href="/kolte-patil-the-reserve-floor-plans"
                 className="text-xs uppercase tracking-widest text-[#D4AF37] font-bold hover:text-white transition-colors"
               >
                 View Full Dimensions →
               </Link>
               <Link
-                href="/contact"
+                href="/kolte-patil-the-reserve-contact"
                 className="px-5 py-2.5 bg-[#D4AF37] text-[#06160E] text-[10px] font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors"
               >
                 Enquire
@@ -256,13 +256,13 @@ export default async function MicroMarketPage({
             </div>
             <div className="pt-6 border-t border-white/10 flex justify-between items-center">
               <Link
-                href="/floor-plans"
+                href="/kolte-patil-the-reserve-floor-plans"
                 className="text-xs uppercase tracking-widest text-[#D4AF37] font-bold hover:text-white transition-colors"
               >
                 View Full Dimensions →
               </Link>
               <Link
-                href="/contact"
+                href="/kolte-patil-the-reserve-contact"
                 className="px-5 py-2.5 bg-[#D4AF37] text-[#06160E] text-[10px] font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors"
               >
                 Enquire
@@ -301,7 +301,7 @@ export default async function MicroMarketPage({
               <span>WhatsApp Brochure</span>
             </a>
             <Link
-              href="/contact"
+              href="/kolte-patil-the-reserve-contact"
               className="px-6 py-3.5 bg-[#D4AF37] text-[#06160E] text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors flex items-center gap-2"
             >
               <Calendar className="w-4 h-4" />

@@ -164,7 +164,7 @@ export default function Home() {
 
             {/* Masterplan */}
             <Link
-              href="/master-layout"
+              href="/kolte-patil-the-reserve-master-layout"
               className="px-6 py-4 rounded-full bg-white/5 hover:bg-white/15 text-white/90 font-sans text-xs font-semibold tracking-wider border border-white/15 backdrop-blur-md transition-colors"
             >
               Master Layout →
@@ -427,7 +427,7 @@ export default function Home() {
                         Request 3 BHK Pricing & Cost Sheet
                       </button>
                       <Link
-                        href="/floor-plans"
+                        href="/kolte-patil-the-reserve-floor-plans"
                         className="px-6 py-3.5 rounded-full bg-white/5 hover:bg-white/10 text-white text-xs font-semibold uppercase tracking-wider border border-white/10 transition-colors"
                       >
                         Full Architectural Specs →
@@ -511,7 +511,7 @@ export default function Home() {
                         Request 2 BHK Pricing & Cost Sheet
                       </button>
                       <Link
-                        href="/floor-plans"
+                        href="/kolte-patil-the-reserve-floor-plans"
                         className="px-6 py-3.5 rounded-full bg-white/5 hover:bg-white/10 text-white text-xs font-semibold uppercase tracking-wider border border-white/10 transition-colors"
                       >
                         Full Architectural Specs →
@@ -542,7 +542,7 @@ export default function Home() {
               </h2>
             </div>
             <Link
-              href="/amenities"
+              href="/kolte-patil-the-reserve-amenities"
               className="mt-4 md:mt-0 text-xs uppercase tracking-widest text-[#D4AF37] hover:text-white transition-colors flex items-center gap-1 font-semibold"
             >
               <span>Explore All 25+ Amenities</span>

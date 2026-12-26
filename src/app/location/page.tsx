@@ -199,7 +199,7 @@ export default function LocationPage() {
               >
                 Open Google Maps Navigation 📍
               </a>
-              <Link href="/contact" className="px-6 py-3.5 bg-white/10 text-white text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white hover:text-slate-950 transition-colors">
+              <Link href="/kolte-patil-the-reserve-contact" className="px-6 py-3.5 bg-white/10 text-white text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white hover:text-slate-950 transition-colors">
                 Book Visit
               </Link>
             </div>

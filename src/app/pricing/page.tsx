@@ -240,13 +240,13 @@ export default function PricingPage() {
 
             <div className="mt-8 pt-6 flex flex-col sm:flex-row gap-3">
               <Link
-                href="/contact"
+                href="/kolte-patil-the-reserve-contact"
                 className="flex-1 py-3.5 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#B38F24] hover:from-white hover:to-white text-[#06160E] font-sans text-xs font-bold tracking-widest uppercase text-center transition-all shadow-lg"
               >
                 Request Cost Sheet PDF
               </Link>
               <Link
-                href="/floor-plans"
+                href="/kolte-patil-the-reserve-floor-plans"
                 className="px-6 py-3.5 rounded-full bg-white/5 hover:bg-white/15 text-white font-sans text-xs font-semibold tracking-wider border border-white/15 text-center transition-colors"
               >
                 View 791 Sq.Ft. Blueprint
@@ -322,13 +322,13 @@ export default function PricingPage() {
 
             <div className="mt-8 pt-6 flex flex-col sm:flex-row gap-3">
               <Link
-                href="/contact"
+                href="/kolte-patil-the-reserve-contact"
                 className="flex-1 py-3.5 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#B38F24] hover:from-white hover:to-white text-[#06160E] font-sans text-xs font-bold tracking-widest uppercase text-center transition-all shadow-lg"
               >
                 Request Cost Sheet PDF
               </Link>
               <Link
-                href="/floor-plans"
+                href="/kolte-patil-the-reserve-floor-plans"
                 className="px-6 py-3.5 rounded-full bg-white/5 hover:bg-white/15 text-white font-sans text-xs font-semibold tracking-wider border border-white/15 text-center transition-colors"
               >
                 View 1,016 Sq.Ft. Blueprint

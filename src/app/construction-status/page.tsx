@@ -207,7 +207,7 @@ export default function ConstructionStatusPage() {
           </p>
           <div className="mt-6 flex flex-wrap gap-4 justify-center">
             <Link
-              href="/contact"
+              href="/kolte-patil-the-reserve-contact"
               className="px-8 py-3.5 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#B38F24] hover:from-white hover:to-white text-[#06160E] font-sans text-xs font-bold tracking-widest uppercase transition-all shadow-lg"
             >
               Schedule Guided Site Tour

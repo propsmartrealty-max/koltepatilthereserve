@@ -138,7 +138,7 @@ export default function AmenitiesPage() {
           </div>
 
           <div className="mt-16 text-center">
-            <Link href="/contact" className="px-10 py-5 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors inline-block shadow-2xl">
+            <Link href="/kolte-patil-the-reserve-contact" className="px-10 py-5 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors inline-block shadow-2xl">
               Schedule Private Amenities Tour
             </Link>
           </div>

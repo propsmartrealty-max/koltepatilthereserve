@@ -115,7 +115,7 @@ export default function CompetitorComparison() {
             In-Depth Guide →
           </Link>
           <Link
-            href="/floor-plans"
+            href="/kolte-patil-the-reserve-floor-plans"
             className="px-6 py-3 bg-[#D4AF37] text-[#06160E] text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors"
           >
             Explore Floor Plans
