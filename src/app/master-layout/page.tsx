@@ -48,7 +48,7 @@ export default function MasterLayoutPage() {
         {/* 3D Masterplan Engine */}
         <motion.div 
           initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.2, delay: 0.6 }}
-          className="relative w-full h-[50vh] md:h-[70vh] bg-[#05140D] rounded-[3rem] border border-white/10 overflow-hidden mb-24 shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+          className="relative w-full h-[50vh] md:h-[70vh] bg-[#05140D] rounded-[3rem] border border-white/10 overflow-hidden mb-16 shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
         >
           <ArchitecturalModel3D />
           <div className="absolute bottom-6 right-6 bg-black/50 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 flex items-center pointer-events-none">
@@ -56,6 +56,53 @@ export default function MasterLayoutPage() {
              <span className="text-[10px] uppercase tracking-widest text-white/70">Interactive Digital Twin</span>
           </div>
         </motion.div>
+
+        {/* Official 21.03-Acre Master Plan Blueprint & Layout */}
+        <section aria-label="21.03-Acre Master Plan Blueprint" className="mb-24 p-6 md:p-10 rounded-[2.5rem] bg-[#05140D] border border-[#d4af37]/30 shadow-2xl">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+            <div>
+              <span className="text-[#d4af37] text-xs uppercase tracking-widest font-bold block mb-1">
+                21.03-Acre Site Layout
+              </span>
+              <h2 className="font-serif text-2xl md:text-4xl text-white">
+                Master Plan Layout &amp; Tower Orientation
+              </h2>
+            </div>
+            <Link
+              href="/kolte-patil-the-reserve-brochure"
+              className="px-6 py-3 bg-[#d4af37] text-slate-950 text-xs font-bold uppercase tracking-widest rounded-full hover:bg-white transition-colors shrink-0"
+            >
+              Download Master Plan PDF
+            </Link>
+          </div>
+          <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-white/10 bg-black/40">
+            <Image
+              src="/images/overview/21-acres-masterplan.jpg"
+              alt="The Reserve by Kolte-Patil 21.03-Acre Master Plan Layout at Vadgaon Khurd, Sinhgad Road"
+              fill
+              sizes="(max-width: 768px) 100vw, 90vw"
+              className="object-cover"
+            />
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+            <div className="p-4 rounded-xl bg-white/5 border border-white/10">
+              <span className="text-[11px] uppercase tracking-wider text-[#d4af37] font-bold block">Total Land</span>
+              <span className="text-white text-base font-serif mt-1 block">21.03 Acres</span>
+            </div>
+            <div className="p-4 rounded-xl bg-white/5 border border-white/10">
+              <span className="text-[11px] uppercase tracking-wider text-[#d4af37] font-bold block">Vyana Phase I</span>
+              <span className="text-white text-base font-serif mt-1 block">Towers T5, T6, T7</span>
+            </div>
+            <div className="p-4 rounded-xl bg-white/5 border border-white/10">
+              <span className="text-[11px] uppercase tracking-wider text-[#d4af37] font-bold block">Open Greens</span>
+              <span className="text-white text-base font-serif mt-1 block">70%+ Riverside</span>
+            </div>
+            <div className="p-4 rounded-xl bg-white/5 border border-white/10">
+              <span className="text-[11px] uppercase tracking-wider text-[#d4af37] font-bold block">Larger Layouts</span>
+              <span className="text-white text-base font-serif mt-1 block">3 &amp; 4 BHK Options</span>
+            </div>
+          </div>
+        </section>
 
         {/* 6 Masterplan Zones */}
         <div className="mb-24">

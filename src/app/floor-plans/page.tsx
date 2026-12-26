@@ -55,11 +55,52 @@ const plans = {
       '1 Dedicated Parking with EV Charging Provision'
     ],
     image: '/images/floor-plans/vyana-2bhk-floorplan.png'
+  },
+  '3BHK_GRANDE': {
+    name: 'The Reserve 3 BHK Grande (Larger-Format Edition)',
+    tower: 'Master Layout Larger-Format Release — Enquire for Tower Availability',
+    carpet: '1,250+ Sq.Ft. (Indicative Larger-Format)',
+    structure: 'Full Aluform Monolithic Concrete Construction',
+    ceilingHeight: '3.05 m+ Slab-to-Slab Height',
+    rooms: [
+      { name: 'Grand Living & Dining Pavilion', size: '24\'0" x 12\'6"', desc: 'Corner panoramic living space opening onto an oversized river deck.' },
+      { name: 'Primary Master Suite', size: '14\'6" x 12\'0"', desc: 'Walk-in wardrobe niche, dual-aspect glazing, and luxury en-suite.' },
+      { name: 'Bedroom 02 & 03', size: '12\'6" x 11\'0" each', desc: 'Full-sized family suites with cross-ventilation and attached baths.' },
+      { name: 'Modular Kitchen & Utility', size: '12\'0" x 8\'6" + Utility', desc: 'Island-ready culinary layout with separate wet/dry balcony.' },
+      { name: 'Panoramic Riverfront Deck', size: '14\'0" x 5\'6"', desc: 'Extended sit-out deck overlooking Mutha River & NDA hills.' }
+    ],
+    highlights: [
+      'Designed for upgraders seeking larger 3 BHK footprints (1,250+ sq.ft.)',
+      'Corner ventilation with dual river & landscaped podium vistas',
+      'Verify exact MahaRERA phase & unit sanction on official cost sheet',
+      'Full access to 19,750 sq.ft. clubhouse & 21.03-acre riverside greens'
+    ],
+    image: '/images/floor-plans/3-bhk.png'
+  },
+  '4BHK_JODI': {
+    name: 'The Reserve 4 BHK Dual-Wing / Jodi Residence',
+    tower: 'Vyana Combine-Ready / Larger-Format Master Layout',
+    carpet: '1,807 – 2,032 Sq.Ft. (Combined / Larger-Format)',
+    structure: 'Full Aluform Monolithic Concrete Construction',
+    ceilingHeight: '3.05 m Slab-to-Slab (~2.9 m Clear Height)',
+    rooms: [
+      { name: 'Dual Living & Formal Dining', size: '28\'0" x 13\'0"', desc: 'Expansive entertaining pavilion with private foyer entry.' },
+      { name: 'Master Suite + 3 Bedrooms', size: '4 Full Bedrooms', desc: 'Private multi-generational wing separation for joint families.' },
+      { name: 'Home Office / Puja / Family Lounge', size: '11\'6" x 10\'0"', desc: 'Flexible fifth space for remote executives or senior suite.' },
+      { name: 'Twin Panoramic Decks', size: '24\'0" Combined Frontage', desc: 'Uninterrupted Mutha River and NDA hill vistas.' }
+    ],
+    highlights: [
+      'Ideal for joint families & HNI buyers from Kothrud, Warje & NRIs',
+      'Achievable via adjacent Vyana unit combinations or larger-format stacks',
+      '2–3 Covered EV-ready parking bays allocation options',
+      'Subject to official developer sanction & MahaRERA confirmation'
+    ],
+    image: '/images/floor-plans/vyana-3bhk-floorplan.png'
   }
 };
 
 export default function FloorPlansPage() {
-  const [activePlan, setActivePlan] = useState<'3BHK' | '2BHK'>('3BHK');
+  const [activePlan, setActivePlan] = useState<'3BHK' | '3BHK_GRANDE' | '4BHK_JODI' | '2BHK'>('3BHK');
 
   return (
     <main className="min-h-screen bg-[#0B2B1B] text-white relative pt-32 pb-24 selection:bg-[#d4af37] selection:text-[#0B2B1B]">
@@ -97,23 +138,41 @@ export default function FloorPlansPage() {
           {/* Controls & Specs */}
           <div className="lg:w-1/3 flex flex-col gap-6">
             
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-3">
               <button 
                 onClick={() => setActivePlan('3BHK')}
-                className={`text-left p-6 md:p-8 rounded-[2rem] border transition-all duration-500 relative overflow-hidden ${activePlan === '3BHK' ? 'bg-[#d4af37]/10 border-[#d4af37]/50 shadow-[0_0_30px_rgba(212,175,55,0.1)]' : 'bg-white/[0.02] border-white/5 hover:border-white/20'}`}
+                className={`text-left p-5 md:p-6 rounded-[1.5rem] border transition-all duration-500 relative overflow-hidden ${activePlan === '3BHK' ? 'bg-[#d4af37]/10 border-[#d4af37]/50 shadow-[0_0_30px_rgba(212,175,55,0.1)]' : 'bg-white/[0.02] border-white/5 hover:border-white/20'}`}
               >
                 {activePlan === '3BHK' && <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#d4af37]"></div>}
-                <h3 className={`text-3xl font-light mb-2 ${activePlan === '3BHK' ? 'text-[#e5c158]' : 'text-white'}`}>3 Bed Residence</h3>
-                <p className="text-white/50 text-sm font-light">Tower 05 — Type 02</p>
+                <h3 className={`text-2xl font-light mb-1 ${activePlan === '3BHK' ? 'text-[#e5c158]' : 'text-white'}`}>3 Bed Residence (1,016 Sq.Ft.)</h3>
+                <p className="text-white/60 text-xs font-light">Vyana Phase I — Confirmed (T5, T6, T7)</p>
+              </button>
+
+              <button 
+                onClick={() => setActivePlan('3BHK_GRANDE')}
+                className={`text-left p-5 md:p-6 rounded-[1.5rem] border transition-all duration-500 relative overflow-hidden ${activePlan === '3BHK_GRANDE' ? 'bg-[#d4af37]/10 border-[#d4af37]/50 shadow-[0_0_30px_rgba(212,175,55,0.1)]' : 'bg-white/[0.02] border-white/5 hover:border-white/20'}`}
+              >
+                {activePlan === '3BHK_GRANDE' && <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#d4af37]"></div>}
+                <h3 className={`text-2xl font-light mb-1 ${activePlan === '3BHK_GRANDE' ? 'text-[#e5c158]' : 'text-white'}`}>3 BHK Grande (Larger Format)</h3>
+                <p className="text-white/60 text-xs font-light">1,250+ Sq.Ft. Indicative — Request Dossier</p>
+              </button>
+
+              <button 
+                onClick={() => setActivePlan('4BHK_JODI')}
+                className={`text-left p-5 md:p-6 rounded-[1.5rem] border transition-all duration-500 relative overflow-hidden ${activePlan === '4BHK_JODI' ? 'bg-[#d4af37]/10 border-[#d4af37]/50 shadow-[0_0_30px_rgba(212,175,55,0.1)]' : 'bg-white/[0.02] border-white/5 hover:border-white/20'}`}
+              >
+                {activePlan === '4BHK_JODI' && <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#d4af37]"></div>}
+                <h3 className={`text-2xl font-light mb-1 ${activePlan === '4BHK_JODI' ? 'text-[#e5c158]' : 'text-white'}`}>4 BHK Jodi / Sky Residence</h3>
+                <p className="text-white/60 text-xs font-light">1,807 – 2,032 Sq.Ft. — Dual-Wing Layout</p>
               </button>
               
               <button 
                 onClick={() => setActivePlan('2BHK')}
-                className={`text-left p-6 md:p-8 rounded-[2rem] border transition-all duration-500 relative overflow-hidden ${activePlan === '2BHK' ? 'bg-[#d4af37]/10 border-[#d4af37]/50 shadow-[0_0_30px_rgba(212,175,55,0.1)]' : 'bg-white/[0.02] border-white/5 hover:border-white/20'}`}
+                className={`text-left p-5 md:p-6 rounded-[1.5rem] border transition-all duration-500 relative overflow-hidden ${activePlan === '2BHK' ? 'bg-[#d4af37]/10 border-[#d4af37]/50 shadow-[0_0_30px_rgba(212,175,55,0.1)]' : 'bg-white/[0.02] border-white/5 hover:border-white/20'}`}
               >
                 {activePlan === '2BHK' && <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#d4af37]"></div>}
-                <h3 className={`text-3xl font-light mb-2 ${activePlan === '2BHK' ? 'text-[#e5c158]' : 'text-white'}`}>2 Bed Residence</h3>
-                <p className="text-white/50 text-sm font-light">Tower 06 — Type 03</p>
+                <h3 className={`text-2xl font-light mb-1 ${activePlan === '2BHK' ? 'text-[#e5c158]' : 'text-white'}`}>2 Bed Residence (791 Sq.Ft.)</h3>
+                <p className="text-white/60 text-xs font-light">Vyana Phase I — Confirmed (T5, T6, T7)</p>
               </button>
             </div>
 
@@ -219,19 +278,41 @@ export default function FloorPlansPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
             <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10">
               <span className="text-[10px] uppercase tracking-wider text-white/50 block mb-1">Configuration</span>
-              <p className="font-serif text-xl text-white font-medium">{activePlan === '3BHK' ? '3 BHK (1,016 Sq.Ft.)' : '2 BHK (791 Sq.Ft.)'}</p>
-              <p className="text-[11px] text-[#d4af37] mt-1 font-mono">{activePlan === '3BHK' ? 'Towers T5, T6, T7' : 'Towers T5, T6, T7'}</p>
+              <p className="font-serif text-xl text-white font-medium">
+                {activePlan === '3BHK'
+                  ? '3 BHK (1,016 Sq.Ft.)'
+                  : activePlan === '3BHK_GRANDE'
+                  ? '3 BHK Grande (1,250+ Sq.Ft.)'
+                  : activePlan === '4BHK_JODI'
+                  ? '4 BHK Jodi (1,807–2,032 Sq.Ft.)'
+                  : '2 BHK (791 Sq.Ft.)'}
+              </p>
+              <p className="text-[11px] text-[#d4af37] mt-1 font-mono">
+                {activePlan === '3BHK' || activePlan === '2BHK' ? 'Vyana Phase I (T5, T6, T7)' : 'Master Layout Larger-Format'}
+              </p>
             </div>
 
             <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10">
               <span className="text-[10px] uppercase tracking-wider text-white/50 block mb-1">Stamp Duty (7% PMC)</span>
-              <p className="font-serif text-xl text-white font-medium">{activePlan === '3BHK' ? '₹9.45 Lakhs*' : '₹5.95 Lakhs*'}</p>
+              <p className="font-serif text-xl text-white font-medium">
+                {activePlan === '3BHK'
+                  ? '₹9.45 Lakhs*'
+                  : activePlan === '2BHK'
+                  ? '₹5.95 Lakhs*'
+                  : 'As per Agreement*'}
+              </p>
               <p className="text-[11px] text-white/50 mt-1 font-light">1% concession for female owners</p>
             </div>
 
             <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/10">
               <span className="text-[10px] uppercase tracking-wider text-white/50 block mb-1">GST (5% RERA)</span>
-              <p className="font-serif text-xl text-white font-medium">{activePlan === '3BHK' ? '₹6.75 Lakhs*' : '₹4.25 Lakhs*'}</p>
+              <p className="font-serif text-xl text-white font-medium">
+                {activePlan === '3BHK'
+                  ? '₹6.75 Lakhs*'
+                  : activePlan === '2BHK'
+                  ? '₹4.25 Lakhs*'
+                  : '5% Applicable*'}
+              </p>
               <p className="text-[11px] text-white/50 mt-1 font-light">Applicable on construction</p>
             </div>
 
