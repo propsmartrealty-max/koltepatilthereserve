@@ -1,4 +1,5 @@
 import { locationData } from "@/lib/seoData";
+import { LANDMARK_CONNECTIVITY_18 } from "@/lib/keywordEcosystem";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -263,6 +264,28 @@ export default async function MicroMarketPage({
             </div>
           </div>
         </div>
+
+        {/* Landmark & Transit Connectivity Ecosystem */}
+        <section aria-label="Key Landmarks and Connectivity" className="mb-14 p-8 rounded-3xl bg-[#081E13]/80 border border-white/10">
+          <h2 className="font-serif text-xl md:text-2xl text-white font-semibold mb-2">
+            Sinhgad Road Landmarks &amp; Regional Connectivity from Vadgaon Khurd
+          </h2>
+          <p className="text-white/60 text-xs md:text-sm font-light mb-5">
+            Estimated transit corridors from Vyana Phase I at The Reserve (MahaRERA PM1261012600748) across schools, hospitals, retail, and Pune metro nodes.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {LANDMARK_CONNECTIVITY_18.map((lm) => (
+              <Link
+                key={lm.name}
+                href={`/location/${lm.slug}`}
+                className="flex items-center justify-between px-4 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#D4AF37]/50 transition-colors"
+              >
+                <span className="text-xs font-medium text-white">{lm.name}</span>
+                <span className="text-[11px] text-[#D4AF37]">{lm.corridor}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
 
         {/* Cross-Linking Mesh to Other Pune Micro-Markets */}
         <InternalLinkingMesh

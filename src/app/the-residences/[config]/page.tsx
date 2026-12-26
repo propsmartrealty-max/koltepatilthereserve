@@ -1,4 +1,5 @@
 import { configData } from "@/lib/seoData";
+import { AMENITY_CLUSTERS_27 } from "@/lib/keywordEcosystem";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -220,6 +221,27 @@ export default async function ConfigurationPage({
             </div>
           </div>
         </div>
+
+        {/* Lifestyle & Amenity Ecosystem */}
+        <section aria-label="Lifestyle and Amenities" className="mb-14 p-8 rounded-3xl bg-[#081E13]/80 border border-white/10">
+          <h2 className="font-serif text-xl md:text-2xl text-white font-semibold mb-2">
+            21.03-Acre Riverside Sanctuary &amp; Resort Clubhouse Highlights
+          </h2>
+          <p className="text-white/60 text-xs md:text-sm font-light mb-5">
+            Confirmed Vyana Phase I configurations: 2 BHK (791 sq.ft. RERA carpet), 2.5 BHK, and 3 BHK (1,016 sq.ft. RERA carpet) across Towers T5, T6 &amp; T7 (MahaRERA PM1261012600748).
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {AMENITY_CLUSTERS_27.map((item) => (
+              <Link
+                key={item}
+                href="/kolte-patil-the-reserve-amenities"
+                className="px-3.5 py-2 rounded-full bg-white/5 border border-white/10 text-xs text-white/85 hover:border-[#D4AF37]/50 hover:text-[#D4AF37] transition-colors"
+              >
+                {item}
+              </Link>
+            ))}
+          </div>
+        </section>
 
         {/* Cross-linking to Other Configurations */}
         <InternalLinkingMesh

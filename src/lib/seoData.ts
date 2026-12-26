@@ -534,6 +534,38 @@ export const locationData: Record<string, { title: string; keyword: string; exce
     distance: "11.5 km",
     driveTime: "22 mins",
     highlight: "Seamless central-west Pune commute to peaceful riverside living."
+  },
+  "nanded-phata": {
+    title: "Flats Near Nanded Phata (Nanded Fata), Sinhgad Road | The Reserve",
+    keyword: "2 & 3 BHK Flats Near Nanded Phata Pune",
+    excerpt: "Located 3 minutes from the Nanded Phata junction at Vadgaon Khurd, Vyana Phase I at The Reserve offers 2 BHK (791 sq.ft.) and 3 BHK (1,016 sq.ft.) riverside homes.",
+    distance: "1.5 km",
+    driveTime: "3 mins",
+    highlight: "Direct Sinhgad Road and Ring Road junction connectivity with tranquil Mutha riverfront living."
+  },
+  "warje-malwadi": {
+    title: "Flats Near Warje Malwadi & NH-48 | Kolte Patil The Reserve",
+    keyword: "2 & 3 BHK Flats Near Warje Malwadi Pune",
+    excerpt: "Homebuyers in Warje Malwadi seeking 21-acre gated living, NDA hill views, and MahaRERA-verified (PM1261012600748) quality upgrade to The Reserve on Sinhgad Road.",
+    distance: "4.2 km",
+    driveTime: "8 mins",
+    highlight: "Quick NH-48 Mumbai-Bengaluru Bypass access without highway traffic noise."
+  },
+  "dhayari-phata": {
+    title: "Flats Near Dhayari Phata, Sinhgad Road | Kolte Patil The Reserve",
+    keyword: "New Projects Near Dhayari Phata Pune",
+    excerpt: "Minutes from Dhayari Phata, The Reserve by Kolte-Patil delivers 100% Aluform 2 & 3 BHK homes with a 19,750 sq.ft. clubhouse and 70%+ open greens.",
+    distance: "2.4 km",
+    driveTime: "5 mins",
+    highlight: "Low-density 21.03-acre riverside sanctuary superior to congested standalone buildings."
+  },
+  "mit-world-peace-university": {
+    title: "Flats Near MIT World Peace University (MIT-WPU) Kothrud Pune",
+    keyword: "Apartments Near MIT World Peace University Pune",
+    excerpt: "Faculty, academic families, and West Pune professionals near MIT-WPU choose The Reserve for peaceful 2 & 3 BHK riverside living with quick Warje-Kothrud connectivity.",
+    distance: "8.8 km",
+    driveTime: "16 mins",
+    highlight: "Spacious 791 & 1,016 sq.ft. residences in a 21.03-acre nature-first township."
   }
 };
 

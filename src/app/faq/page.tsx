@@ -67,6 +67,30 @@ const faqs = [
   {
     question: "Can NRIs from Dubai, USA, UK, or Singapore buy at The Reserve?",
     answer: "Yes. NRIs and OCI cardholders can purchase residential apartments at The Reserve using NRE/NRO accounts under FEMA guidelines, with digital booking, Power of Attorney (POA) assistance, and MahaRERA escrow protection."
+  },
+  {
+    question: "Is Sinhgad Road a good place to buy a flat in 2026?",
+    answer: "Yes. With the Sinhgad Road Elevated Flyover, Swargate Metro access, and proximity to the upcoming Pune Ring Road corridor, Sinhgad Road offers strong end-user livability, established schools and hospitals, and steady capital appreciation."
+  },
+  {
+    question: "What is included in the price of The Reserve apartments and how do I get the cost sheet?",
+    answer: "All-inclusive cost sheets cover basic agreement value, floor-rise, clubhouse/infrastructure charges, GST, and statutory PMC stamp duty (7% standard, 6% for women co-owners) and registration (capped at ₹30,000). Request the official Vyana Phase I cost sheet via our enquiry form or WhatsApp concierge."
+  },
+  {
+    question: "Which are the best 2 BHK and 3 BHK projects on Sinhgad Road?",
+    answer: "For buyers prioritizing low density, riverfront greens, and Grade-A listed developer reliability, Vyana Phase I at The Reserve by Kolte-Patil (MahaRERA PM1261012600748) stands out with 791 sq.ft. 2 BHK and 1,016 sq.ft. 3 BHK layouts across a 21.03-acre master plan."
+  },
+  {
+    question: "Is Kolte Patil The Reserve suitable for families and senior citizens?",
+    answer: "Yes. Over 70% of the 21.03-acre master layout is dedicated to landscaped gardens, traffic-free podium zones, a senior citizen sit-out, children's play areas, a pet park, jogging/cycling tracks, and 24x7 gated security."
+  },
+  {
+    question: "What is the possession timeline of Vyana Phase 1 at The Reserve?",
+    answer: "Vyana Phase I (Towers T5, T6, and T7) is currently under active monolithic Aluform construction with RERA-registered milestone schedules under MahaRERA PM1261012600748. Contact our sales desk for the latest tower-wise completion schedule."
+  },
+  {
+    question: "Are home loans approved by major banks for The Reserve?",
+    answer: "Yes. Vyana Phase I at The Reserve carries pre-approved project status with leading public and private sector banks including SBI, HDFC, ICICI Bank, Axis Bank, and Kotak Mahindra Bank."
   }
 ];
 
