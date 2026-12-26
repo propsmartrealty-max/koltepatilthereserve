@@ -374,6 +374,62 @@ export const locationData: Record<string, { title: string; keyword: string; exce
     distance: "28.0 km",
     driveTime: "34 mins",
     highlight: "Gateway access connecting Mumbai-Pune expressway corridor to South-West Pune."
+  },
+  "hingne-khurd": {
+    title: "Flats in Hingne Khurd Sinhgad Road | Kolte Patil The Reserve",
+    keyword: "2 & 3 BHK Flats in Hingne Khurd Pune",
+    excerpt: "Looking for new launch 2 & 3 BHK flats in Hingne Khurd, Sinhgad Road? Upgrade to The Reserve's 21.03-acre Mutha riverfront sanctuary at adjacent Vadgaon Khurd (MahaRERA PM1261012600748).",
+    distance: "3.2 km",
+    driveTime: "8 mins",
+    highlight: "Immediate Sinhgad Road corridor proximity with full 21.03-acre gated community scale."
+  },
+  "ambegaon-budruk": {
+    title: "Flats in Ambegaon Budruk & Katraj Belt vs The Reserve Sinhgad Road",
+    keyword: "2 & 3 BHK Apartments in Ambegaon Budruk Pune",
+    excerpt: "Compare Ambegaon Budruk residential projects with The Reserve by Kolte-Patil (Vyana Phase I). Enjoy river-facing 2 & 3 BHK residences (791 & 1,016 sq.ft.) with 19,750 sq.ft. clubhouse.",
+    distance: "6.5 km",
+    driveTime: "14 mins",
+    highlight: "Superior monolithic Aluform construction and riverside calm minutes from Ambegaon."
+  },
+  "sinhgad-institute": {
+    title: "Flats Near Sinhgad Institute Vadgaon | Kolte Patil The Reserve",
+    keyword: "Flats Near Sinhgad Institute Vadgaon Pune",
+    excerpt: "Premium 2 & 3 BHK apartments near Sinhgad Institutes & Sinhgad College, Vadgaon. Ideal for faculty, families, and long-term rental demand along Sinhgad Road.",
+    distance: "2.4 km",
+    driveTime: "6 mins",
+    highlight: "Strong academic & family rental catchment right beside Sinhgad Institutes Vadgaon."
+  },
+  "chandani-chowk": {
+    title: "Flats Near Chandani Chowk Pune | Kolte Patil The Reserve Connectivity",
+    keyword: "Flats with Chandani Chowk Connectivity Pune",
+    excerpt: "Seamless NH-48 bypass connectivity from The Reserve at Vadgaon Khurd to Chandani Chowk, Kothrud, and Bavdhan—delivering larger 2 & 3 BHK river-view homes at smarter value.",
+    distance: "10.5 km",
+    driveTime: "18 mins",
+    highlight: "Multi-level Chandani Chowk interchange access linking West Pune to Sinhgad Road."
+  },
+  "deccan": {
+    title: "Deccan Gymkhana & Central Pune Upgrade to The Reserve Sinhgad Road",
+    keyword: "Residential Projects Near Deccan Gymkhana Pune",
+    excerpt: "Central Pune families from Deccan Gymkhana seeking modern G+21 towers, 30% EV parking, and 70%+ open riverside greens choose Vyana Phase I at The Reserve.",
+    distance: "11.2 km",
+    driveTime: "22 mins",
+    highlight: "Operational Sinhgad Road Elevated Flyover brings central Pune closer to riverside serenity."
+  },
+  "shivajinagar": {
+    title: "Shivajinagar & Pune Station Corridor to The Reserve Sinhgad Road",
+    keyword: "Flats Near Shivajinagar Pune",
+    excerpt: "Evaluate central Pune redevelopment vs The Reserve's 21.03-acre masterplanned riverside sanctuary with Swargate Metro & Pune Railway Station connectivity.",
+    distance: "13.0 km",
+    driveTime: "25 mins",
+    highlight: "Direct Swargate Metro & arterial connectivity to Shivajinagar and Pune Railway Station."
+  },
+  "balaji-nagar": {
+    title: "Flats Near Balaji Nagar & Dhankawadi | Kolte Patil The Reserve",
+    keyword: "Apartments in Balaji Nagar Pune",
+    excerpt: "Families upgrading from Balaji Nagar and Dhankawadi find spacious 2 & 3 BHK Vastu-compliant residences (791 & 1,016 sq.ft.) at The Reserve, Vadgaon Khurd.",
+    distance: "7.8 km",
+    driveTime: "16 mins",
+    highlight: "Upgrade from congested South Pune lanes to 21.03 acres of landscaped riverfront living."
   }
 };
 

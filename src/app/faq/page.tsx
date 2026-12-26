@@ -47,6 +47,26 @@ const faqs = [
   {
     question: "How can I book a site visit or request official pricing?",
     answer: "You can book a private VIP presentation at our Sales Experience Centre on Sinhgad Road by connecting via our phone or WhatsApp concierge or submitting an online enquiry."
+  },
+  {
+    question: "Does Kolte Patil The Reserve offer Mutha River and NDA hill views?",
+    answer: "Yes. The 21.03-acre master layout sits along the Mutha River edge at Vadgaon Khurd, offering scenic riverfront greens and panoramic views of the NDA hills from select decks and upper floors."
+  },
+  {
+    question: "How close is The Reserve to Nanded City, Nanded Phata, Dhayari, and Chandani Chowk?",
+    answer: "The Reserve is located at Vadgaon Khurd on Sinhgad Road, approximately 3 minutes from Nanded Fata and Nanded City, 5-8 minutes from Dhayari and Vadgaon Budruk, 12 minutes from Swargate Metro via the Sinhgad Road Elevated Flyover, and roughly 18 minutes from the Chandani Chowk interchange."
+  },
+  {
+    question: "What schools, hospitals, and retail landmarks are near The Reserve?",
+    answer: "Key nearby landmarks include D-Mart Vadgaon, Orchids The International School, Sinhgad Institutes & College, Sinhgad Hospital, and Abhiruchi Mall along the Sinhgad Road corridor."
+  },
+  {
+    question: "What are the Maharashtra Stamp Duty and Registration charges in PMC?",
+    answer: "Under Pune Municipal Corporation (PMC) limits, standard stamp duty is 7% (reduced to 6% under the 1% Maharashtra female owner/co-owner concession) plus statutory registration capped at ₹30,000. You can calculate exact estimates using our Stamp Duty Calculator."
+  },
+  {
+    question: "Can NRIs from Dubai, USA, UK, or Singapore buy at The Reserve?",
+    answer: "Yes. NRIs and OCI cardholders can purchase residential apartments at The Reserve using NRE/NRO accounts under FEMA guidelines, with digital booking, Power of Attorney (POA) assistance, and MahaRERA escrow protection."
   }
 ];
 
