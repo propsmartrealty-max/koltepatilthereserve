@@ -43,14 +43,9 @@ export default function JsonLd() {
         "@type": "WebSite",
         "@id": "https://koltepatil.digital/#website",
         "url": "https://koltepatil.digital",
-        "name": "The Reserve by Kolte Patil Sinhgad Road",
+        "name": "The Reserve by Kolte Patil Sinhgad Road Pune",
         "publisher": {
           "@id": "https://koltepatil.digital/#organization"
-        },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://koltepatil.digital/search?q={search_term_string}",
-          "query-input": "required name=search_term_string"
         }
       },
       {
@@ -526,48 +521,6 @@ export default function JsonLd() {
               "@type": "Answer",
               "text": "The project is developed by Kolte-Patil Developers Ltd (NSE: KOLTEPATIL, BSE: 532924), a leading publicly listed real estate developer with over 33 years of heritage and 25+ million sq. ft. delivered across Pune, Mumbai, and Bengaluru."
             }
-          }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://koltepatil.digital/#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://koltepatil.digital"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Residences & Floor Plans",
-            "item": "https://koltepatil.digital/floor-plans"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Master Layout",
-            "item": "https://koltepatil.digital/master-layout"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Amenities",
-            "item": "https://koltepatil.digital/amenities"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "name": "Specifications",
-            "item": "https://koltepatil.digital/specifications"
-          },
-          {
-            "@type": "ListItem",
-            "position": 6,
-            "name": "Location",
-            "item": "https://koltepatil.digital/location"
           }
         ]
       }
