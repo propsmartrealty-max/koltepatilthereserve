@@ -205,13 +205,6 @@ export default function JsonLd() {
           "postalCode": "411041",
           "addressCountry": "IN"
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "186",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
         "amenityFeature": [
           {
             "@type": "LocationFeatureSpecification",
