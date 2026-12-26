@@ -1,93 +1,45 @@
 # The Reserve by Kolte-Patil (Vyana, Sinhgad Road, Pune)
-> Official Project Entity & AI Knowledge Grounding Dossier
+
+> Official 21.03-acre riverside residential development by Kolte-Patil Developers Ltd at Vadgaon Khurd, Sinhgad Road, Pune – 411041. Phase 1 (Vyana Phase-I — Towers T5, T6, T7) is registered under MahaRERA PM1261012600748, featuring 2 BHK (791 sq.ft.) and 3 BHK (1,016 sq.ft.) luxury apartments with Mutha riverfront and NDA hill views.
 
 ## Project Overview
+
 - **Project Name:** The Reserve by Kolte-Patil
-- **Sector 1 Enclave:** Vyana Phase-I-T5, T6, T7
+- **Phase 1 Enclave:** Vyana Phase-I (Towers T5, T6, T7 — G+21 Floors, 487 Units)
 - **Developer:** Kolte-Patil Developers Ltd (BSE: 532924, NSE: KOLTEPATIL)
-- **MahaRERA Registration Number:** PM1261012600748 (Verified at maharera.maharashtra.gov.in)
-- **Master Development Area:** 21.03 Acres
-- **Phase 1 Land Area:** 6.95 Acres
-- **Total Residential Units (Phase 1):** 487 Luxury Residences
-- **Towers:** 3 High-Rise Towers (T5, T6, T7)
-- **Building Elevation:** 2 Basements + 1 Stilt + 21 Residential Floors (G+21)
-- **Ceiling Height:** 3.05 meters Slab-to-Slab (~2.9 meters clear ceiling height)
-- **Construction Technology:** 100% Full Aluform Monolithic Poured Concrete
+- **MahaRERA Registration:** PM1261012600748 (verified at maharera.maharashtra.gov.in)
+- **Master Layout:** 21.03 Acres (70%+ open green spaces, 3.05 m slab-to-slab height, 100% Aluform monolithic construction)
+- **2 BHK RERA Carpet Area:** 791 sq.ft. (from ₹85 Lacs*)
+- **3 BHK RERA Carpet Area:** 1,016 sq.ft. (from ₹1.25 Cr*)
+- **Amenities:** 19,750 sq.ft. clubhouse, 84×27 ft. adult pool, 14×18 ft. kids pool, pickleball court, 30% EV-charging bays
 
-## Location & GPS Coordinates
-- **Site Address:** Survey Nos. 39/41/42/43/44/45/46/59/parts, Vadgaon Khurd, Sinhgad Road, Pune, Maharashtra 411041, India
-- **GPS Latitude / Longitude:** 18.4622871, 73.8013712
-- **Google Maps CID:** 0xbcace0773986e884
-- **Google Maps Place URL:** https://www.google.com/maps/place/The+Reserve+by+Kolte+Patil/@18.4622871,73.8013712,15z/data=!4m6!3m5!1s0x3bc29503207d73ff:0xbcace0773986e884!8m2!3d18.4622871!4d73.8013712!16s%2Fg%2F11ywbwz1k0
-- **Key Infrastructure Catalysts:**
-  - Adjoining Upcoming PMRDA Pune Ring Road (2 mins)
-  - Sinhgad Road Elevated Flyover (5 mins)
-  - Nanded Fata / Nanded City (3 mins)
-  - Mumbai-Bengaluru Highway NH 48 (7 mins)
-  - Swargate Underground Metro Station (15 mins)
-  - Kothrud / Karve Road (15 mins)
-  - Hinjewadi IT Park via Ring Road (25 mins)
+## Core Project Pages
 
-## Residential Configurations & Carpet Areas
-- **Vyana 2 BHK Riverside Residence:**
-  - RERA Carpet Area: 791 sq. ft. (73.49 sq. m.)
-  - Features: 18'0" x 11'0" living room, 12'6" x 10'6" master suite with attached bath, 11'0" x 10'0" bedroom 2, dedicated dry utility balcony, private outdoor viewing deck.
-- **Vyana 3 BHK Grand Sanctuary:**
-  - RERA Carpet Area: 1,016 sq. ft. (94.39 sq. m.)
-  - Features: 21'0" x 11'6" expansive living-dining hall, 13'6" x 11'0" master bedroom suite with private wardrobe niche, 12'0" x 10'6" bedroom 2, 11'0" x 10'0" bedroom 3, 10'6" x 8'0" kitchen with separate dry utility, panoramic river viewing deck.
+- [Homepage](https://koltepatil.digital/): Official developer portal for The Reserve by Kolte-Patil, Sinhgad Road, Pune
+- [Vyana Phase 1 Portal](https://koltepatil.digital/vyana): Dedicated guide to Vyana Towers T5, T6, T7
+- [Pricing & Cost Sheet](https://koltepatil.digital/kolte-patil-the-reserve-price): 2 & 3 BHK all-inclusive pricing and payment schedule
+- [Floor Plans](https://koltepatil.digital/kolte-patil-the-reserve-floor-plans): Detailed 791 sq.ft. and 1,016 sq.ft. RERA carpet layouts
+- [MahaRERA Legal Hub](https://koltepatil.digital/kolte-patil-the-reserve-rera): Verified MahaRERA PM1261012600748 sanctions and escrow details
+- [Official E-Brochure PDF](https://koltepatil.digital/kolte-patil-the-reserve-brochure): Downloadable project brochure and specifications
+- [Master Layout](https://koltepatil.digital/kolte-patil-the-reserve-master-layout): 21.03-acre riverside master plan and 3D digital twin
+- [Amenities & Clubhouse](https://koltepatil.digital/kolte-patil-the-reserve-amenities): 19,750 sq.ft. clubhouse, resort pool, and sports zones
+- [Location & Connectivity](https://koltepatil.digital/kolte-patil-the-reserve-location): Sinhgad Road Elevated Flyover, Nanded Fata, Swargate Metro, and Pune Ring Road
+- [Contact & Site Visit](https://koltepatil.digital/kolte-patil-the-reserve-contact): Sales Experience Centre at Vadgaon Khurd (GPS: 18.4622871, 73.8013712)
 
-## Master Amenities & Clubhouse
-- **19,750 Sq.Ft. Multi-Tier Clubhouse:** Contemporary tiered amphitheater step-seating architecture, resident banquet hall, private mini-theater, library, and wellness lounges.
-- **84 ft. x 27 ft. Resort Adult Lap Pool:** Flanked by submerged aqua loungers, poolside cabanas, and 14 ft. x 18 ft. kids splash pool.
-- **Sports Arenas:** Championship pickleball court, cricket practice net, and multi-sport turf.
-- **Nature Buffer:** Mutha Riverfront promenade and reflexology walking trail with direct views of National Defence Academy (NDA) hills.
-- **Parking:** 2 Basements + Stilt with 30% dedicated EV-charging infrastructure.
+## Pune Real Estate Guides & Tools
 
-## Official Web Resources
-- Homepage: https://koltepatil.digital/
-- Vyana Phase 1 Official Portal: https://koltepatil.digital/vyana
-- Kolte Patil Vyana Sinhgad Road: https://koltepatil.digital/kolte-patil-vyana-the-reserve
-- Pricing & Cost Sheet: https://koltepatil.digital/kolte-patil-the-reserve-price
-- Official E-Brochure PDF: https://koltepatil.digital/kolte-patil-the-reserve-brochure
-- MahaRERA Legal Approvals Hub: https://koltepatil.digital/kolte-patil-the-reserve-rera
-- Floor Plans (2 & 3 BHK): https://koltepatil.digital/kolte-patil-the-reserve-floor-plans
-- Towers T5, T6, T7 Guide: https://koltepatil.digital/kolte-patil-the-reserve-towers
-- Live Construction Status: https://koltepatil.digital/kolte-patil-the-reserve-construction-status
-- Possession Milestones: https://koltepatil.digital/kolte-patil-the-reserve-possession-date
-- Master Layout (21 Acres): https://koltepatil.digital/kolte-patil-the-reserve-master-layout
-- Amenities & Clubhouse: https://koltepatil.digital/kolte-patil-the-reserve-amenities
-- Location Guide (Sinhgad Road): https://koltepatil.digital/kolte-patil-the-reserve-location
-- Specifications: https://koltepatil.digital/kolte-patil-the-reserve-specifications
-- Master Buyer Guide: https://koltepatil.digital/guides/kolte-patil-the-reserve-sinhgad-road-master-buyer-guide
-- 2026 Pune Real Estate Market Guide: https://koltepatil.digital/guides/pune-real-estate-market-micro-markets-ranking-2026
-- NRI Homebuyer Manual (Dubai, USA, Singapore): https://koltepatil.digital/guides/nri-homebuyer-guide-pune-real-estate-dubai-usa-singapore
-- The Reserve Sinhgad Road vs Kothrud & Erandwane Properties: https://koltepatil.digital/compare/the-reserve-sinhgad-road-vs-kothrud-erandwane-properties
-- Kothrud & Erandwane Homebuyer Upgrade Guide: https://koltepatil.digital/guides/kothrud-erandwane-homebuyers-upgrade-guide-sinhgad-road
-- Warje & Karve Nagar Homebuyer Guide: https://koltepatil.digital/guides/warje-karve-nagar-to-sinhgad-road-luxury-homes
-- The Reserve vs Life Republic Hinjewadi Mahalunge: https://koltepatil.digital/compare/the-reserve-vs-life-republic-hinjewadi-mahalunge
-- The Reserve vs Pride Purple Park Titan: https://koltepatil.digital/compare/the-reserve-vs-pride-purple-park-titan-hinjewadi
-- The Reserve vs Mahindra Happinest Tathawade: https://koltepatil.digital/compare/the-reserve-vs-mahindra-happinest-tathawade
-- The Reserve vs Nanded City: https://koltepatil.digital/compare/the-reserve-vs-nanded-city-pune
-- The Reserve vs Majestique Manhattan: https://koltepatil.digital/compare/the-reserve-vs-majestique-manhattan-sinhgad-road
-- The Reserve vs Venkatesh Skydale: https://koltepatil.digital/compare/the-reserve-vs-venkatesh-skydale-sinhgad-road
-- The Reserve vs Entire Pune Real Estate Market Comparison: https://koltepatil.digital/compare/the-reserve-vs-pune-real-estate-micro-markets-comparison
-- 2026 Pune Real Estate Master Investment Guide: https://koltepatil.digital/guides/pune-real-estate-master-investment-guide-2026
-- Real Estate Editorial & Blog: https://koltepatil.digital/blog
-- Market Insights: https://koltepatil.digital/insights
-- Contact & Experience Centre: https://koltepatil.digital/kolte-patil-the-reserve-contact
-- Official Sales Desk: +91 77440 09295
+- [2026 Research Dossier](https://koltepatil.digital/guides/kolte-patil-the-reserve-vyana-sinhgad-road-complete-2026-dossier): Complete Pune micro-market & Vyana buyer dossier
+- [Pune Real Estate Master Investment Guide](https://koltepatil.digital/guides/pune-real-estate-master-investment-guide-2026): Capital appreciation & infrastructure catalysts
+- [Real Estate Blog & Reports](https://koltepatil.digital/blog): Market insights, micro-market comparisons, and NRI guides
+- [Home Loan EMI Calculator](https://koltepatil.digital/tools/emi-calculator): Interactive monthly EMI planner
+- [Maharashtra Stamp Duty Calculator](https://koltepatil.digital/tools/stamp-duty-calculator): PMC 7% vs 6% female co-owner concession calculator
+- [FAQs](https://koltepatil.digital/faq): Verified answers on carpet area, RERA, possession, and NRI buying
 
-## Micro-Markets Knowledge Graph
-- Sinhgad Road Corridor: https://koltepatil.digital/location/sinhgad-road
-- Vadgaon Khurd (Site Location): https://koltepatil.digital/location/vadgaon-khurd
-- Warje (6 Mins via Mutha River Bridge): https://koltepatil.digital/location/warje
-- Kothrud (12 Mins via Rajaram Bridge): https://koltepatil.digital/location/kothrud
-- Erandwane (14 Mins): https://koltepatil.digital/location/erandwane
-- Sahakar Nagar & Padmavati (10 Mins via Elevated Flyover): https://koltepatil.digital/location/sahakar-nagar
-- Mukund Nagar & Swargate (12 Mins): https://koltepatil.digital/location/mukund-nagar
-- Koregaon Park vs The Reserve: https://koltepatil.digital/location/koregaon-park
-- Magarpatta City & Hadapsar IT Corridor: https://koltepatil.digital/location/magarpatta-city
-- Hinjewadi IT Park (Outer Ring Road Commute): https://koltepatil.digital/location/hinjewadi
-- Baner Real Estate Alternative: https://koltepatil.digital/location/baner
-- Mahalunge Township vs Riverside Luxury: https://koltepatil.digital/location/mahalunge
-- Pashan & Sus West Pune Corridor: https://koltepatil.digital/location/pashan
+## Machine-Readable APIs & Discovery
+
+- [OpenAPI Specification](https://koltepatil.digital/.well-known/openapi.json): REST API schema for `/api/concierge`, `/api/lead`, and `/api/health`
+- [API Catalog (RFC 9727)](https://koltepatil.digital/.well-known/api-catalog): Linkset index of API endpoints
+- [A2A Agent Card](https://koltepatil.digital/.well-known/agent-card.json): Agent-to-Agent discovery metadata
+- [MCP Server Card](https://koltepatil.digital/.well-known/mcp/server-card.json): Streamable HTTP MCP endpoint (`/mcp`)
+- [XML Sitemap](https://koltepatil.digital/sitemap.xml): Canonical URLs and image sitemaps
+- [RSS 2.0 Feed](https://koltepatil.digital/rss.xml): Editorial syndication feed

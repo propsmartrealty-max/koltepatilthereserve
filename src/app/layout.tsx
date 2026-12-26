@@ -168,8 +168,6 @@ export default function RootLayout({
         {/* High-Performance Edge Preconnects for Core Web Vitals */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://www.koltepatil.com" />
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
         
         {/* DNS Prefetching */}
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />

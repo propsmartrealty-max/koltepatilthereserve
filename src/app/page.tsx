@@ -609,9 +609,9 @@ export default function Home() {
                 </div>
 
                 <div className="p-6">
-                  <h4 className="font-serif text-xl text-white font-bold mb-2 group-hover:text-[#D4AF37] transition-colors">
+                  <h3 className="font-serif text-xl text-white font-bold mb-2 group-hover:text-[#D4AF37] transition-colors">
                     {amenity.title}
-                  </h4>
+                  </h3>
                   <p className="text-xs text-white/70 font-light leading-relaxed">
                     {amenity.desc}
                   </p>
@@ -888,7 +888,7 @@ export default function Home() {
             {formSubmitted ? (
               <div className="text-center py-10 px-6 rounded-2xl bg-[#D4AF37]/10 border border-[#D4AF37]/40 max-w-md mx-auto">
                 <CheckCircle2 className="w-12 h-12 text-[#D4AF37] mx-auto mb-3" />
-                <h4 className="font-serif text-2xl text-white font-bold mb-2">Inquiry Confirmed</h4>
+                <h3 className="font-serif text-2xl text-white font-bold mb-2">Inquiry Confirmed</h3>
                 <p className="text-white/80 text-xs leading-relaxed mb-4">
                   Thank you, <span className="text-[#D4AF37] font-semibold">{leadForm.name || "Valued Patron"}</span>! Our Kolte-Patil Relationship Concierge will connect with your verified cost sheet and invitation pass.
                 </p>
@@ -910,7 +910,7 @@ export default function Home() {
                     placeholder="Full Name *"
                     value={leadForm.name}
                     onChange={(e) => setLeadForm({ ...leadForm, name: e.target.value })}
-                    className="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/15 text-white placeholder:text-white/30 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
+                    className="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/15 text-white placeholder:text-white/60 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
                   <input
                     type="tel"
@@ -918,7 +918,7 @@ export default function Home() {
                     placeholder="Phone Number *"
                     value={leadForm.phone}
                     onChange={(e) => setLeadForm({ ...leadForm, phone: e.target.value })}
-                    className="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/15 text-white placeholder:text-white/30 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
+                    className="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/15 text-white placeholder:text-white/60 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
                 </div>
 
@@ -929,9 +929,10 @@ export default function Home() {
                     placeholder="Email Address *"
                     value={leadForm.email}
                     onChange={(e) => setLeadForm({ ...leadForm, email: e.target.value })}
-                    className="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/15 text-white placeholder:text-white/30 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
+                    className="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/15 text-white placeholder:text-white/60 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
                   />
                   <select
+                    aria-label="Select Residence Configuration"
                     value={leadForm.interest}
                     onChange={(e) => setLeadForm({ ...leadForm, interest: e.target.value })}
                     className="w-full px-5 py-4 rounded-xl bg-[#081E13] border border-white/15 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"

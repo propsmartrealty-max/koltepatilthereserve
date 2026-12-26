@@ -264,10 +264,10 @@ export default function RevealFooter() {
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] text-white/50 uppercase tracking-[0.2em]">
           <p>© {new Date().getFullYear()} The Reserve by Kolte-Patil Developers Ltd. All rights reserved.</p>
           <div className="flex gap-6">
-            <Link href="/privacy" className="hover:text-[#D4AF37] transition-colors">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-[#D4AF37] transition-colors">Terms of Use</Link>
-            <Link href="/faq" className="hover:text-[#D4AF37] transition-colors">FAQs</Link>
-            <Link href="/kolte-patil-the-reserve-contact" className="hover:text-[#D4AF37] transition-colors">Contact</Link>
+            <Link href="/privacy" className="hover:text-[#D4AF37] transition-colors py-1.5 inline-block">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-[#D4AF37] transition-colors py-1.5 inline-block">Terms of Use</Link>
+            <Link href="/faq" className="hover:text-[#D4AF37] transition-colors py-1.5 inline-block">FAQs</Link>
+            <Link href="/kolte-patil-the-reserve-contact" className="hover:text-[#D4AF37] transition-colors py-1.5 inline-block">Contact</Link>
           </div>
         </div>
 
