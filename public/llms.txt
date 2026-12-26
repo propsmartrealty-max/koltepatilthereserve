@@ -1,17 +1,6 @@
-# The Reserve by Kolte-Patil (Vyana, Sinhgad Road, Pune)
+# The Reserve by Kolte-Patil
 
-> Official 21.03-acre riverside residential development by Kolte-Patil Developers Ltd at Vadgaon Khurd, Sinhgad Road, Pune – 411041. Phase 1 (Vyana Phase-I — Towers T5, T6, T7) is registered under MahaRERA PM1261012600748, featuring 2 BHK (791 sq.ft.) and 3 BHK (1,016 sq.ft.) luxury apartments with Mutha riverfront and NDA hill views.
-
-## Project Overview
-
-- **Project Name:** The Reserve by Kolte-Patil
-- **Phase 1 Enclave:** Vyana Phase-I (Towers T5, T6, T7 — G+21 Floors, 487 Units)
-- **Developer:** Kolte-Patil Developers Ltd (BSE: 532924, NSE: KOLTEPATIL)
-- **MahaRERA Registration:** PM1261012600748 (verified at maharera.maharashtra.gov.in)
-- **Master Layout:** 21.03 Acres (70%+ open green spaces, 3.05 m slab-to-slab height, 100% Aluform monolithic construction)
-- **2 BHK RERA Carpet Area:** 791 sq.ft. (from ₹85 Lacs*)
-- **3 BHK RERA Carpet Area:** 1,016 sq.ft. (from ₹1.25 Cr*)
-- **Amenities:** 19,750 sq.ft. clubhouse, 84×27 ft. adult pool, 14×18 ft. kids pool, pickleball court, 30% EV-charging bays
+> Official 21.03-acre riverside residential sanctuary by Kolte-Patil Developers Ltd (NSE: KOLTEPATIL, BSE: 532924) at Vadgaon Khurd, Sinhgad Road, Pune – 411041. Vyana Phase I (Towers T5, T6, T7 — G+21 floors, 487 units) is registered under MahaRERA PM1261012600748, featuring confirmed 2 BHK (791 sq.ft. RERA carpet, from ₹85 Lacs*), 2.5 BHK, and 3 BHK (1,016 sq.ft. RERA carpet, from ₹1.25 Cr*) apartments with Mutha riverfront and NDA hill views, a 19,750 sq.ft. clubhouse, 84×27 ft. adult pool, pickleball court, 70%+ open greens, and 30% EV-charging bays.
 
 ## Core Project Pages
 
@@ -41,7 +30,7 @@
 - [Maharashtra Stamp Duty Calculator](https://koltepatil.digital/tools/stamp-duty-calculator): PMC 7% vs 6% female co-owner concession calculator
 - [FAQs](https://koltepatil.digital/faq): Verified answers on carpet area, RERA, possession, and NRI buying
 
-## Machine-Readable APIs & Discovery
+## Optional
 
 - [OpenAPI Specification](https://koltepatil.digital/.well-known/openapi.json): REST API schema for `/api/concierge`, `/api/lead`, and `/api/health`
 - [API Catalog (RFC 9727)](https://koltepatil.digital/.well-known/api-catalog): Linkset index of API endpoints
