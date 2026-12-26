@@ -1,13 +1,19 @@
 "use client";
 
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { useConcierge } from "@/context/ConciergeContext";
 import LuxuryTicker from "@/components/home/LuxuryTicker";
-import MasterplanNavigator from "@/components/home/MasterplanNavigator";
-import CompetitorComparison from "@/components/home/CompetitorComparison";
+
+const MasterplanNavigator = dynamic(() => import("@/components/home/MasterplanNavigator"), {
+  loading: () => <div className="min-h-[420px] bg-[#06160E]" />,
+});
+const CompetitorComparison = dynamic(() => import("@/components/home/CompetitorComparison"), {
+  loading: () => <div className="min-h-[420px] bg-[#06160E]" />,
+});
 import {
   Calendar,
   MapPin,
@@ -74,6 +80,8 @@ export default function Home() {
         <div className="absolute inset-0 z-0 overflow-hidden">
           <Image
             priority
+            loading="eager"
+            fetchPriority="high"
             src="/images/gallery/vyana-towers.jpg"
             alt="The Reserve by Kolte Patil Vyana Towers Sinhgad Road Pune"
             fill
@@ -105,11 +113,8 @@ export default function Home() {
             </Link>
           </motion.div>
 
-          {/* Monumental Headline */}
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
+          {/* Monumental Headline - immediately visible for instant FCP/LCP */}
+          <h1
             className="font-serif text-5xl sm:text-6xl md:text-8xl lg:text-9xl text-white tracking-tight leading-[1.05] drop-shadow-2xl"
           >
             THE RESERVE
@@ -119,18 +124,15 @@ export default function Home() {
             <span className="block font-sans text-xs sm:text-sm md:text-base font-semibold tracking-[0.25em] uppercase text-white/80 mt-4">
               Vyana Phase 1 • Sinhgad Road, Pune
             </span>
-          </motion.h1>
+          </h1>
 
           {/* Narrative Subtitle (Targeted by Google Assistant / Voice Search Speakable Schema) */}
-          <motion.p
+          <p
             id="project-speakable-summary"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
             className="mt-6 font-sans text-sm md:text-base lg:text-lg text-[#C8D6CF] tracking-wide max-w-3xl leading-relaxed font-light"
           >
             Curated 2 & 3 BHK Riverside Residences along the Mutha River at Vadgaon Khurd, Sinhgad Road, Pune. Featuring an iconic 19,750 sq.ft. clubhouse, 84-ft resort pool, and panoramic NDA Hill vistas.
-          </motion.p>
+          </p>
 
           {/* Action Button Strip */}
           <motion.div

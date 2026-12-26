@@ -166,9 +166,9 @@ export default function MasterplanNavigator() {
                 src={activeZone.image}
                 alt={activeZone.title}
                 fill
+                loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 60vw"
                 className="object-cover"
-                priority
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#06160E] via-transparent to-transparent opacity-80" />
             </motion.div>
