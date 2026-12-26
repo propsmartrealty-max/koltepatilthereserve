@@ -32,6 +32,16 @@ export const onRequestPost = async (context: {
     );
   }
 
+  const name = (body.Name || "").trim();
+  const phone = (body.Phone || "").trim();
+  const email = (body.Email || "").trim();
+  if (!name || (!phone && !email)) {
+    return new Response(
+      JSON.stringify({ success: false, message: "Name and either phone or email are required." }),
+      { status: 400, headers: { "Content-Type": "application/json" } }
+    );
+  }
+
   try {
     const upstream = await fetch(`https://formsubmit.co/ajax/${recipient}`, {
       method: "POST",
@@ -41,18 +51,20 @@ export const onRequestPost = async (context: {
       },
       body: JSON.stringify({
         _subject: body._subject || "VIP Lead: The Reserve by Kolte Patil",
-        Name: body.Name || "",
-        Phone: body.Phone || "",
-        Email: body.Email || "",
+        Name: name,
+        Phone: phone,
+        Email: email,
         Interest: body.Interest || "General Enquiry",
       }),
     });
+
+    console.log(JSON.stringify({ event: "lead_submit", ok: upstream.ok, interest: body.Interest || "General Enquiry" }));
 
     return new Response(
       JSON.stringify({ success: upstream.ok }),
       {
         status: upstream.ok ? 200 : 502,
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", "X-Robots-Tag": "noindex" },
       }
     );
   } catch {

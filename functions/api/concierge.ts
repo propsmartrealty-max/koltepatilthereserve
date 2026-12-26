@@ -72,10 +72,11 @@ export const onRequestPost = async (context: {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
     const answer = data.candidates?.[0]?.content?.parts?.[0]?.text || "";
+    console.log(JSON.stringify({ event: "concierge_query", model: "gemini-3.5-flash-lite", ok: true }));
 
     return new Response(
       JSON.stringify({ success: true, answer }),
-      { status: 200, headers: { "Content-Type": "application/json" } }
+      { status: 200, headers: { "Content-Type": "application/json", "X-Robots-Tag": "noindex" } }
     );
   } catch {
     return new Response(

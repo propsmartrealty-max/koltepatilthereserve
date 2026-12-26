@@ -44,7 +44,19 @@ export const onRequest = async (context: {
   next: () => Promise<Response>;
 }): Promise<Response> => {
   const response = await context.next();
+  const url = new URL(context.request.url);
   const contentType = response.headers.get("content-type") || "";
+
+  if (url.pathname.startsWith("/api/") || url.pathname === "/mcp") {
+    const apiHeaders = new Headers(response.headers);
+    apiHeaders.set("X-Robots-Tag", "noindex, nofollow");
+    apiHeaders.set("X-Content-Type-Options", "nosniff");
+    return new Response(response.body, {
+      status: response.status,
+      statusText: response.statusText,
+      headers: apiHeaders,
+    });
+  }
 
   if (!contentType.includes("text/html")) {
     return response;
