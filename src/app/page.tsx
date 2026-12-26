@@ -14,6 +14,9 @@ const MasterplanNavigator = dynamic(() => import("@/components/home/MasterplanNa
 const CompetitorComparison = dynamic(() => import("@/components/home/CompetitorComparison"), {
   loading: () => <div className="min-h-[420px] bg-[#06160E]" />,
 });
+const BuyerIntelligenceHub = dynamic(() => import("@/components/home/BuyerIntelligenceHub"), {
+  loading: () => <div className="min-h-[420px] bg-[#071A10]" />,
+});
 import {
   Calendar,
   MapPin,
@@ -1098,6 +1101,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <BuyerIntelligenceHub />
 
     </div>
   );
