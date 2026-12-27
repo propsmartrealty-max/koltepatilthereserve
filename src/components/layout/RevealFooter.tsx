@@ -86,6 +86,12 @@ export default function RevealFooter() {
               <li><Link href="/kolte-patil-the-reserve-sinhgad-road" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">The Reserve Sinhgad Road</Link></li>
               <li><Link href="/kolte-patil-the-reserve-2-bhk" className="hover:text-[#D4AF37] transition-colors">2 BHK Residences (791 Sq.Ft.)</Link></li>
               <li><Link href="/kolte-patil-the-reserve-3-bhk" className="hover:text-[#D4AF37] transition-colors">3 BHK Residences (1,016 Sq.Ft.)</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-4-bhk-jodi" className="hover:text-[#D4AF37] transition-colors">Larger 3 &amp; 4 BHK Jodi Layouts</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-nanded-city" className="hover:text-[#D4AF37] transition-colors">The Reserve Near Nanded City</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-vadgaon-khurd" className="hover:text-[#D4AF37] transition-colors">The Reserve Vadgaon Khurd</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-payment-plan" className="hover:text-[#D4AF37] transition-colors">Payment Plan &amp; Home Loans</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-sample-flat" className="hover:text-[#D4AF37] transition-colors">Sample Flat &amp; Experience Centre</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-investment" className="hover:text-[#D4AF37] transition-colors">Investment Potential &amp; ROI</Link></li>
               <li><Link href="/overview" className="hover:text-[#D4AF37] transition-colors">The Narrative & Vision</Link></li>
               <li><Link href="/kolte-patil-the-reserve-price" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">Pricing & Cost Sheet</Link></li>
               <li><Link href="/kolte-patil-the-reserve-brochure" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">Download E-Brochure PDF</Link></li>
