@@ -137,7 +137,21 @@ async function main() {
     console.log(`[Feed/Sitemap Health] ${endpoint} -> ${check.status || check.error}`);
   }
 
-  // 2. IndexNow Batch Submission (Bing, Yahoo, Yandex, Naver, Seznam)
+  // 2. Google WebSub (PubSubHubbub) Feed Ping for Google FeedFetcher / Discover
+  for (const feedUrl of [`${BASE_URL}/rss.xml`, `${BASE_URL}/feed.xml`]) {
+    try {
+      const wsRes = await fetch('https://pubsubhubbub.appspot.com/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ 'hub.mode': 'publish', 'hub.url': feedUrl }).toString(),
+      });
+      console.log(`[Google WebSub] ${feedUrl} -> ${wsRes.status}`);
+    } catch (err) {
+      console.warn('[Google WebSub] Skipped:', err.message);
+    }
+  }
+
+  // 3. IndexNow Batch Submission (Bing, Yahoo, Yandex, Naver, Seznam)
   const indexNowResult = await submitIndexNow(DOMAIN, INDEXNOW_KEY, HIGH_PRIORITY_URLS);
   console.log(`[IndexNow] Status: ${indexNowResult.status || indexNowResult.error}`);
 

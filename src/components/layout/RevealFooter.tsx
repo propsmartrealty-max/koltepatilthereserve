@@ -83,6 +83,9 @@ export default function RevealFooter() {
               Explore
             </span>
             <ul className="space-y-2.5 font-light text-white/75">
+              <li><Link href="/kolte-patil-the-reserve-sinhgad-road" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">The Reserve Sinhgad Road</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-2-bhk" className="hover:text-[#D4AF37] transition-colors">2 BHK Residences (791 Sq.Ft.)</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-3-bhk" className="hover:text-[#D4AF37] transition-colors">3 BHK Residences (1,016 Sq.Ft.)</Link></li>
               <li><Link href="/overview" className="hover:text-[#D4AF37] transition-colors">The Narrative & Vision</Link></li>
               <li><Link href="/kolte-patil-the-reserve-price" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">Pricing & Cost Sheet</Link></li>
               <li><Link href="/kolte-patil-the-reserve-brochure" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">Download E-Brochure PDF</Link></li>
@@ -93,6 +96,9 @@ export default function RevealFooter() {
               <li><Link href="/kolte-patil-the-reserve-possession-date" className="hover:text-[#D4AF37] transition-colors">Possession & Handover Dates</Link></li>
               <li><Link href="/kolte-patil-the-reserve-master-layout" className="hover:text-[#D4AF37] transition-colors">21-Acre Master Layout</Link></li>
               <li><Link href="/kolte-patil-the-reserve-amenities" className="hover:text-[#D4AF37] transition-colors">The 19,750 Sq.Ft. Clubhouse</Link></li>
+              <li><Link href="/the-reserve-sinhgad-road-connectivity" className="hover:text-[#D4AF37] transition-colors">Sinhgad Road Connectivity</Link></li>
+              <li><Link href="/kolte-patil-the-reserve-review" className="hover:text-[#D4AF37] transition-colors">Project Review & Pros/Cons</Link></li>
+              <li><Link href="/kolte-patil-developers-pune-projects" className="hover:text-[#D4AF37] transition-colors">Kolte-Patil Pune Projects</Link></li>
               <li><Link href="/the-club" className="hover:text-[#D4AF37] transition-colors">The Club Privileges</Link></li>
               <li><Link href="/kolte-patil-the-reserve-specifications" className="hover:text-[#D4AF37] transition-colors">Architectural Specifications</Link></li>
               <li><Link href="/gallery" className="hover:text-[#D4AF37] transition-colors">Visual Gallery</Link></li>
