@@ -81,9 +81,12 @@ const HIGH_PRIORITY_URLS = [
 
 function pingUrl(url) {
   return new Promise((resolve) => {
-    https.get(url, (res) => {
+    const req = https.get(url, { agent: false, timeout: 8000 }, (res) => {
+      res.resume();
       resolve({ url, status: res.statusCode });
-    }).on('error', (err) => {
+    });
+    req.on('timeout', () => req.destroy(new Error('Request timeout')));
+    req.on('error', (err) => {
       resolve({ url, error: err.message });
     });
   });
