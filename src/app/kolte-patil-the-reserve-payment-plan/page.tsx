@@ -47,6 +47,32 @@ export default function KoltePatilTheReservePaymentPlanPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "Indicative RERA Construction-Linked Payment Milestone Schedule (CLP)",
+        subtitle: "Escrow-protected disbursements under MahaRERA PM1261012600748 (confirm exact tower-wise dates on official cost sheet).",
+        headers: ["Milestone Stage", "Indicative % Due", "Cumulative %", "Verification Basis"],
+        rows: [
+          ["Booking & Application Token", "10% (Less Token)", "10%", "Allotment Letter"],
+          ["Agreement for Sale Registration", "20% (incl. Stamp Duty)", "30%", "Registered Agreement"],
+          ["Plinth & Basement Completion", "15%", "45%", "Architect Certificate"],
+          ["Progressive Aluform Slabs (P1–P21)", "25% (Split across slabs)", "70%", "Stage-wise Slab Cert."],
+          ["Internal Brickwork, Plaster & MEP", "15%", "85%", "Engineering Milestone"],
+          ["Flooring, Painting & Lift Fit-Out", "10%", "95%", "Finishing Inspection"],
+          ["OC & Possession Handover", "5%", "100%", "Occupancy Certificate"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/overview/experience-center.jpg",
+          alt: "The Reserve by Kolte-Patil Sales Experience Centre at Vadgaon Khurd Pune",
+          caption: "Sales Experience Centre on Sinhgad Road for 1-on-1 cost sheet & bank loan consultations.",
+        },
+        {
+          src: "/images/gallery/central-boulevard.jpg",
+          alt: "Central landscaped boulevard at Kolte Patil The Reserve",
+          caption: "21.03-acre traffic-calmed boulevard and residential drop-off plazas.",
+        },
+      ]}
       faqs={[
         {
           question: "Which banks have approved home loans for Kolte Patil The Reserve?",

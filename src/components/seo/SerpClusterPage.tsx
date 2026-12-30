@@ -1,9 +1,9 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
-import { Calendar, MessageCircle, ShieldCheck, ArrowRight, CheckCircle2 } from "lucide-react";
+import { Calendar, MessageCircle, ShieldCheck, CheckCircle2 } from "lucide-react";
 import InternalLinkingMesh from "@/components/seo/InternalLinkingMesh";
-import { LANDMARK_CONNECTIVITY_18, AMENITY_CLUSTERS_27 } from "@/lib/keywordEcosystem";
 
 export interface SerpClusterHighlight {
   label: string;
@@ -14,6 +14,19 @@ export interface SerpClusterHighlight {
 export interface SerpClusterFaq {
   question: string;
   answer: string;
+}
+
+export interface SerpClusterTable {
+  title: string;
+  subtitle?: string;
+  headers: string[];
+  rows: string[][];
+}
+
+export interface SerpClusterPhoto {
+  src: string;
+  alt: string;
+  caption: string;
 }
 
 export interface SerpClusterProps {
@@ -27,6 +40,8 @@ export interface SerpClusterProps {
     paragraphs: string[];
     bullets?: string[];
   }>;
+  dataTable?: SerpClusterTable;
+  galleryPhotos?: SerpClusterPhoto[];
   faqs: SerpClusterFaq[];
   relatedLinks: Array<{ title: string; url: string }>;
 }
@@ -38,6 +53,8 @@ export default function SerpClusterPage({
   subtitle,
   highlights,
   bodySections,
+  dataTable,
+  galleryPhotos,
   faqs,
   relatedLinks,
 }: SerpClusterProps) {
@@ -52,6 +69,7 @@ export default function SerpClusterPage({
         url: canonicalUrl,
         name: h1,
         description: subtitle,
+        inLanguage: "en-IN",
         isPartOf: { "@id": "https://koltepatil.digital/#website" },
       },
       {
@@ -154,50 +172,68 @@ export default function SerpClusterPage({
           ))}
         </div>
 
-        {/* Landmarks & Amenities Snapshot */}
-        <section className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-14">
-          <div className="p-7 rounded-3xl bg-[#081E13] border border-white/10">
-            <h2 className="font-serif text-xl text-white font-semibold mb-4">
-              Sinhgad Road &amp; Pune Connectivity Corridors
+        {/* Page-Specific Data Table (Floor-Rise, CLP Milestones, or Neighborhood Comparison) */}
+        {dataTable && (
+          <section aria-label={dataTable.title} className="mb-14 p-8 rounded-3xl bg-[#081E13] border border-[#D4AF37]/25 shadow-xl">
+            <h2 className="font-serif text-2xl md:text-3xl text-white font-semibold mb-2">
+              {dataTable.title}
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              {LANDMARK_CONNECTIVITY_18.slice(0, 10).map((lm) => (
-                <Link
-                  key={lm.name}
-                  href={`/location/${lm.slug}`}
-                  className="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 hover:border-[#D4AF37]/50 text-xs transition-colors"
-                >
-                  <span className="text-white">{lm.name}</span>
-                  <span className="text-[#D4AF37]">{lm.corridor}</span>
-                </Link>
-              ))}
+            {dataTable.subtitle && (
+              <p className="text-white/65 text-xs md:text-sm font-light mb-6">
+                {dataTable.subtitle}
+              </p>
+            )}
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-xs md:text-sm text-white/85 border-collapse">
+                <thead>
+                  <tr className="border-b border-[#D4AF37]/30 text-[#D4AF37] uppercase tracking-wider text-[11px]">
+                    {dataTable.headers.map((h) => (
+                      <th key={h} className="py-3 pr-4 font-bold">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-white/10 font-light">
+                  {dataTable.rows.map((row, rIdx) => (
+                    <tr key={rIdx} className="hover:bg-white/[0.03] transition-colors">
+                      {row.map((cell, cIdx) => (
+                        <td
+                          key={cIdx}
+                          className={`py-3.5 pr-4 ${cIdx === 0 ? "font-medium text-white" : "text-white/75"}`}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
-          </div>
+          </section>
+        )}
 
-          <div className="p-7 rounded-3xl bg-[#081E13] border border-white/10">
-            <h2 className="font-serif text-xl text-white font-semibold mb-4">
-              21.03-Acre Resort Amenities &amp; Lifestyle
-            </h2>
-            <div className="flex flex-wrap gap-2">
-              {AMENITY_CLUSTERS_27.map((am) => (
-                <Link
-                  key={am}
-                  href="/kolte-patil-the-reserve-amenities"
-                  className="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-white/80 hover:border-[#D4AF37]/50 hover:text-[#D4AF37] transition-colors"
-                >
-                  {am}
-                </Link>
+        {/* Page-Specific Photography / Blueprints */}
+        {galleryPhotos && galleryPhotos.length > 0 && (
+          <section aria-label="Project Visuals & Blueprints" className="mb-14">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {galleryPhotos.map((photo) => (
+                <figure key={photo.src} className="rounded-3xl overflow-hidden bg-[#081E13] border border-white/10">
+                  <div className="relative aspect-[16/10] w-full bg-black/40">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <figcaption className="px-6 py-4 text-xs text-white/75 font-light border-t border-white/10">
+                    {photo.caption}
+                  </figcaption>
+                </figure>
               ))}
             </div>
-            <Link
-              href="/kolte-patil-the-reserve-floor-plans"
-              className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#D4AF37] font-bold hover:text-white transition-colors"
-            >
-              <span>Inspect 2 &amp; 3 BHK Floor Plans</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-        </section>
+          </section>
+        )}
 
         {/* FAQs */}
         <section aria-label="Frequently Asked Questions" className="mb-14">

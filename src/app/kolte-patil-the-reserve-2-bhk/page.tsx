@@ -48,6 +48,30 @@ export default function KoltePatilTheReserve2BhkPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "2 BHK (791 Sq.Ft. RERA Carpet) — Architectural Room Dimensions & Floor-Rise Bands",
+        subtitle: "Zero-wastage ergonomic layout with 3.05 m slab-to-slab ceiling height in Towers T5, T6 & T7.",
+        headers: ["Space / Zone", "Indicative Dimensions", "Floor-Rise / Elevation Tier", "Key Specification"],
+        rows: [
+          ["Living & Dining Room", "18'0\" x 11'0\"", "Floors 1–7 (Garden/Podium)", "Kajaria glazed vitrified flooring"],
+          ["Master Bedroom", "12'6\" x 10'6\"", "Floors 8–14 (Mid-Rise Breeze)", "Attached bath + AC point provision"],
+          ["Bedroom 02", "11'0\" x 10'0\"", "Floors 15–21 (Panoramic River/Hill)", "Full-height sliding window + mosquito mesh"],
+          ["Kitchen + Dry Balcony", "9'6\" x 7'6\" + 5'0\" x 4'0\"", "All Stacks", "Granite platform + SS sink + utility"],
+          ["Viewing Deck Balcony", "10'0\" x 4'6\"", "Vastu-aligned orientation", "Toughened glass railing"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/floor-plans/vyana-2bhk-floorplan.png",
+          alt: "Vyana 2 BHK 791 sq.ft. RERA carpet floor plan at Kolte Patil The Reserve",
+          caption: "Official Vyana Phase I 2 BHK (791 sq.ft. RERA carpet) blueprint with zero dead corridor space.",
+        },
+        {
+          src: "/images/gallery/interior-deck.jpg",
+          alt: "2 BHK living room and balcony deck at Kolte Patil The Reserve Sinhgad Road",
+          caption: "Bright living-to-deck flow with 3.05 m slab-to-slab height and cross-ventilation.",
+        },
+      ]}
       faqs={[
         {
           question: "What is the carpet area and starting price of 2 BHK at Kolte Patil The Reserve?",

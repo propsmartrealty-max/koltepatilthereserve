@@ -47,6 +47,28 @@ export default function KoltePatilTheReserveSinhgadRoadPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "Vyana Phase I — Tower-Wise Floor & Orientation Matrix (T5, T6, T7)",
+        subtitle: "Registered under MahaRERA PM1261012600748 across 487 units (G+21 storeys, 3 elevators per tower).",
+        headers: ["Tower / Wing", "Storeys", "Primary Views", "Confirmed Configurations", "Structure"],
+        rows: [
+          ["Tower T5 (Vyana)", "G + 21 Floors", "Mutha Riverfront & Central Greens", "2 BHK (791 sq.ft.) & 3 BHK (1,016 sq.ft.)", "100% Aluform"],
+          ["Tower T6 (Vyana)", "G + 21 Floors", "Clubhouse Podium & NDA Hills", "2 BHK (791 sq.ft.) & 2.5 BHK", "100% Aluform"],
+          ["Tower T7 (Vyana)", "G + 21 Floors", "NDA Hills & Eco-Buffer", "2 BHK (791 sq.ft.) & 3 BHK (1,016 sq.ft.)", "100% Aluform"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/gallery/vyana-towers.jpg",
+          alt: "Vyana Phase I Towers T5 T6 T7 at The Reserve by Kolte-Patil Sinhgad Road",
+          caption: "Vyana Phase I architectural elevation at Vadgaon Khurd, Sinhgad Road (MahaRERA PM1261012600748).",
+        },
+        {
+          src: "/images/overview/21-acres-masterplan.jpg",
+          alt: "21.03-acre riverside master plan at Kolte Patil The Reserve Pune",
+          caption: "21.03-acre master layout with 70%+ open spaces along the Mutha River corridor.",
+        },
+      ]}
       faqs={[
         {
           question: "What is the exact location of Kolte Patil The Reserve on Sinhgad Road?",

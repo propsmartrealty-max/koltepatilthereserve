@@ -46,6 +46,31 @@ export default function KoltePatilTheReserveVadgaonKhurdPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "Vadgaon Khurd Civic, Education, Healthcare & Transit Matrix",
+        subtitle: "Verified surrounding social infrastructure within PMC limits (Survey Nos. 39–59, Vadgaon Khurd).",
+        headers: ["Landmark / Facility", "Category", "Approx. Drive Time", "Corridor"],
+        rows: [
+          ["D-Mart Sinhgad Road", "Daily Retail & Groceries", "4 Mins", "Vadgaon Khurd / Sinhgad Rd"],
+          ["Orchids International School", "K-12 Education", "5 Mins", "Sinhgad Road"],
+          ["Sinhgad Hospital & Institutes", "Healthcare & College", "5–6 Mins", "Vadgaon Budruk"],
+          ["Nanded City & Nanded Phata", "Township / IT & Retail", "3 Mins", "Sinhgad Road Junction"],
+          ["Warje Junction & NH-48", "Highway Connectivity", "7 Mins", "Mumbai-Bengaluru Bypass"],
+          ["Swargate Metro Hub", "Multimodal Metro", "12 Mins", "Via Elevated Flyover"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/overview/location-map.jpg",
+          alt: "Location map of Kolte Patil The Reserve at Vadgaon Khurd Sinhgad Road Pune",
+          caption: "Vadgaon Khurd micro-market map showing Sinhgad Road, Nanded Fata, Warje, and Ring Road links.",
+        },
+        {
+          src: "/images/gallery/landscaped-plazas.jpg",
+          alt: "Landscaped plazas and eco-park at Kolte Patil The Reserve Vadgaon Khurd",
+          caption: "Pedestrian-only landscaped gardens and riverfront green buffer inside Vadgaon Khurd.",
+        },
+      ]}
       faqs={[
         {
           question: "Is Vadgaon Khurd under Pune Municipal Corporation (PMC)?",

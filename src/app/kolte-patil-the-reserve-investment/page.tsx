@@ -46,6 +46,29 @@ export default function KoltePatilTheReserveInvestmentPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "Pune Micro-Market Investment Comparison (2026 Buyer & NRI Lens)",
+        subtitle: "Why South-West Pune (Vadgaon Khurd / Sinhgad Road) offers a compelling entry-value and appreciation balance.",
+        headers: ["Corridor", "Typical Ticket (2/3 BHK)", "Key Growth Catalyst", "End-User / Rental Profile"],
+        rows: [
+          ["Sinhgad Road (The Reserve)", "₹85 Lacs* – ₹1.25 Cr+*", "Elevated Flyover + Ring Road + Swargate Metro", "Families, Kothrud upgraders, Nanded IT & NRIs"],
+          ["Kothrud / Erandwane", "₹1.6 Cr – ₹3.5 Cr+", "Saturated redevelopment supply", "Legacy families (limited 20+ acre townships)"],
+          ["Baner / Balewadi", "₹1.35 Cr – ₹2.6 Cr+", "Hinjewadi & Metro Line 3", "Higher entry cost per sq.ft."],
+          ["Hinjewadi / Mahalunge", "₹80 Lacs – ₹1.6 Cr", "Phase 1–3 IT Parks", "High-density IT rental supply"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/gallery/sports-turf.jpg",
+          alt: "Sports turf and pickleball arena at Kolte Patil The Reserve Pune",
+          caption: "High-demand lifestyle amenities (pickleball, sports turf, 84x27 ft. pool) supporting strong rental retention.",
+        },
+        {
+          src: "/images/gallery/vyana-towers.jpg",
+          alt: "Vyana Towers at The Reserve by Kolte-Patil Sinhgad Road",
+          caption: "Grade-A Kolte-Patil asset backing long-term resale liquidity and NRI confidence.",
+        },
+      ]}
       faqs={[
         {
           question: "Is Sinhgad Road good for long-term property investment in 2026?",

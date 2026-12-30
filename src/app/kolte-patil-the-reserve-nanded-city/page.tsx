@@ -47,6 +47,30 @@ export default function KoltePatilTheReserveNandedCityPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "Neighborhood Comparison: The Reserve vs Nanded City vs Dhayari Standalone",
+        subtitle: "Objective buyer comparison across density, construction tech, ceiling height, and open greens.",
+        headers: ["Parameter", "The Reserve (Vyana Phase I)", "Nanded City Township", "Standalone Dhayari/Vadgaon"],
+        rows: [
+          ["Master Land & Density", "21.03 Acres (487 units in Phase 1)", "700 Acres (10,000+ total units)", "0.5–2 Acres (Single/Twin tower)"],
+          ["Construction Tech", "100% Monolithic Aluform", "Mixed RCC / Conventional", "Conventional Brick/RCC"],
+          ["Slab-to-Slab Height", "3.05 m (~2.9 m Clear)", "Standard 2.85–2.95 m", "Standard 2.85 m"],
+          ["Clubhouse & Pool", "19,750 sq.ft. + 84x27 ft. pool", "Shared township club", "Minimal / Rooftop only"],
+          ["EV Parking Readiness", "30% EV-Ready Multi-Level Bays", "Limited / Retrofitted", "Rare"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/gallery/river-hills.jpg",
+          alt: "Mutha River and NDA hill views from Kolte Patil The Reserve near Nanded City",
+          caption: "Scenic Mutha riverfront edge and NDA hills just 3 minutes from Nanded City.",
+        },
+        {
+          src: "/images/gallery/resort-swimming-pool.jpg",
+          alt: "84x27 ft resort swimming pool at Kolte Patil The Reserve clubhouse",
+          caption: "Dedicated 19,750 sq.ft. clubhouse and 84x27 ft. swimming pool exclusive to The Reserve residents.",
+        },
+      ]}
       faqs={[
         {
           question: "How far is Kolte Patil The Reserve from Nanded City Pune?",

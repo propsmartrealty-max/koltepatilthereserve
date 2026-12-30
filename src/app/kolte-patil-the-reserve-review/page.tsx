@@ -53,6 +53,30 @@ export default function KoltePatilTheReserveReviewPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "2026 Buyer Due-Diligence Scorecard: The Reserve (Vyana Phase I)",
+        subtitle: "Independent evaluation across developer track record, construction, livability, and commute factors.",
+        headers: ["Evaluation Pillar", "Scorecard Rating", "Verified Observation"],
+        rows: [
+          ["Developer Credibility", "Strong (NSE/BSE Listed)", "Kolte-Patil Developers Ltd — 33+ years, 25M+ sq.ft. delivered"],
+          ["Master Plan & Open Space", "9.5 / 10", "21.03 acres with 70%+ open riverside greens & NDA hill views"],
+          ["Construction & Ceiling", "9.4 / 10", "100% monolithic Aluform + 3.05 m slab-to-slab ceiling height"],
+          ["RERA & Legal Clarity", "Verified", "Vyana Phase I registered under MahaRERA PM1261012600748"],
+          ["Traffic / Peak-Hour Watch", "Moderate (Improving)", "Nanded Phata peak traffic offset by Elevated Flyover & upcoming Ring Road"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/gallery/architectural-grandeur.jpg",
+          alt: "Architectural elevation of Kolte Patil The Reserve Sinhgad Road",
+          caption: "Contemporary G+21 facade and podium landscaping at Vyana Phase I.",
+        },
+        {
+          src: "/images/gallery/clubhouse-lounge.jpg",
+          alt: "19,750 sq.ft. clubhouse lounge at Kolte Patil The Reserve Pune",
+          caption: "Clubhouse indoor lounge, co-working, and community social spaces.",
+        },
+      ]}
       faqs={[
         {
           question: "Is Kolte Patil The Reserve worth buying for self-use or investment?",

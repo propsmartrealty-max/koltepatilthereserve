@@ -46,6 +46,29 @@ export default function KoltePatilTheReserve4BhkJodiPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "Configuration Matrix: Standard Vyana Phase I vs Larger-Format & Jodi Options",
+        subtitle: "Clear distinction between MahaRERA-confirmed Vyana Phase I configurations and enquiry-based larger formats.",
+        headers: ["Configuration", "Carpet Area", "Status / Verification", "Ideal Buyer Profile"],
+        rows: [
+          ["2 BHK (Vyana Phase I)", "791 sq.ft.", "Confirmed (MahaRERA PM1261012600748)", "Young families & rental investors"],
+          ["3 BHK (Vyana Phase I)", "1,016 sq.ft.", "Confirmed (MahaRERA PM1261012600748)", "Growing families & Kothrud upgraders"],
+          ["3 BHK Grande", "1,250+ sq.ft.", "Larger-Format / Verify Availability", "Executives seeking oversized living decks"],
+          ["4 BHK Jodi / Dual-Wing", "1,807 – 2,032 sq.ft.", "Adjacent Combination / Sanction Subject", "Joint families & HNI / NRI buyers"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/floor-plans/3-bhk.png",
+          alt: "Larger format 3 BHK Grande floor plan concept at The Reserve",
+          caption: "Spacious 3 BHK layout concept for upgraders prioritizing large living-dining proportions.",
+        },
+        {
+          src: "/images/floor-plans/vyana-3bhk-floorplan.png",
+          alt: "Vyana 3 BHK stack blueprint suitable for dual-wing Jodi planning",
+          caption: "Vyana Phase I 3 BHK (1,016 sq.ft.) stack layout — enquire for adjacent Jodi unit feasibility.",
+        },
+      ]}
       faqs={[
         {
           question: "Are 4 BHK residences available at Kolte Patil The Reserve?",

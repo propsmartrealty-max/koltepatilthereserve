@@ -45,6 +45,30 @@ export default function KoltePatilTheReserveSampleFlatPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "Sample Flat Specification & Interior Finish Checklist",
+        subtitle: "Inspect these standard Vyana Phase I specifications during your Experience Centre walkthrough.",
+        headers: ["Component", "Specified Standard / Brand", "Buyer Benefit"],
+        rows: [
+          ["Superstructure", "100% Monolithic Aluform Concrete", "Leakage resistance, crisp edges & seismic durability"],
+          ["Floor-to-Floor Height", "3.05 m (~2.9 m Clear Ceiling)", "Superior daylight, air volume & false-ceiling room"],
+          ["Flooring", "Glazed Vitrified Tiles (Kajaria / Equiv.)", "Low-maintenance luxury finish across living & bedrooms"],
+          ["Sanitary & CP Fittings", "Jaquar Premium Series", "Concealed cisterns, anti-skid bath flooring"],
+          ["Security & Smart Access", "Digital Door Lock + Video Door Phone", "Keyless entry + 24x7 gated boom-barrier security"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/gallery/clubhouse-step-seating.jpg",
+          alt: "Amphitheater step seating and clubhouse at The Reserve Sinhgad Road",
+          caption: "Contemporary amphitheater step-seating and social plaza near the Experience Centre.",
+        },
+        {
+          src: "/images/gallery/interior-deck.jpg",
+          alt: "Sample flat living room and deck at Kolte Patil The Reserve",
+          caption: "Sample residence interior showcasing 3.05 m ceiling volume and wide balcony sliders.",
+        },
+      ]}
       faqs={[
         {
           question: "How can I book a sample flat visit at Kolte Patil The Reserve?",

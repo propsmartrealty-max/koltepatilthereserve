@@ -48,6 +48,30 @@ export default function KoltePatilTheReserve3BhkPage() {
           ],
         },
       ]}
+      dataTable={{
+        title: "3 BHK (1,016 Sq.Ft. RERA Carpet) — Room Dimensions & View Orientation Matrix",
+        subtitle: "Spacious corner & river-facing stacks in Vyana Phase I (starting ₹1.25 Cr*, subject to floor-rise).",
+        headers: ["Space / Zone", "Indicative Dimensions", "View / Stack Advantage", "Included Finish"],
+        rows: [
+          ["Living & Dining Hall", "21'0\" x 11'6\"", "Opens to River/Hill Deck", "Digital door lock + Video door phone"],
+          ["Master Bedroom Suite", "13'6\" x 11'0\"", "Corner natural light", "Jaquar CP/Sanitary + Wardrobe niche"],
+          ["Bedroom 02 (Guest/Parents)", "12'0\" x 10'6\"", "Cross-ventilated window", "AC point & concealed wiring"],
+          ["Bedroom 03 (Study/Kids)", "11'0\" x 10'0\"", "Flexible work/family suite", "Kajaria vitrified flooring"],
+          ["Panoramic River Deck", "11'6\" x 5'0\"", "Mutha River & NDA Hill vistas", "Anti-skid deck tiles + glass balustrade"],
+        ],
+      }}
+      galleryPhotos={[
+        {
+          src: "/images/floor-plans/vyana-3bhk-floorplan.png",
+          alt: "Vyana 3 BHK 1,016 sq.ft. RERA carpet floor plan at Kolte Patil The Reserve",
+          caption: "Vyana Phase I 3 BHK (1,016 sq.ft. RERA carpet) layout with private river-facing deck.",
+        },
+        {
+          src: "/images/gallery/master-bedroom.jpg",
+          alt: "Master bedroom suite at Kolte Patil The Reserve Sinhgad Road Pune",
+          caption: "Spacious master bedroom suite designed for joint families and Kothrud/Warje upgraders.",
+        },
+      ]}
       faqs={[
         {
           question: "What is the carpet area and price of 3 BHK at Kolte Patil The Reserve?",
