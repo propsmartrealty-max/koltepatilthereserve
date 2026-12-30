@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { getInsightBySlug, getAllInsights } from '@/lib/mdx';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import { notFound } from 'next/navigation';
@@ -55,25 +56,53 @@ export default async function InsightPost({ params }: { params: Promise<{ slug: 
 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": post.meta.title,
-    "datePublished": post.meta.date,
-    "description": post.meta.excerpt,
-    "image": post.meta.coverImage ? [post.meta.coverImage] : [],
-    "author": [{
-        "@type": "Organization",
-        "name": "Kolte Patil The Reserve"
-    }]
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": post.meta.title,
+        "datePublished": post.meta.date,
+        "dateModified": post.meta.date,
+        "description": post.meta.excerpt,
+        "mainEntityOfPage": `https://koltepatil.digital/insights/${post.slug}`,
+        "image": post.meta.coverImage ? [`https://koltepatil.digital${post.meta.coverImage}`] : ["https://koltepatil.digital/images/gallery/vyana-towers.jpg"],
+        "author": {
+          "@type": "Organization",
+          "name": "Kolte Patil The Reserve"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Kolte Patil The Reserve",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://koltepatil.digital/kolte-patil-logo.png"
+          }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://koltepatil.digital/" },
+          { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://koltepatil.digital/insights" },
+          { "@type": "ListItem", "position": 3, "name": post.meta.title, "item": `https://koltepatil.digital/insights/${post.slug}` }
+        ]
+      }
+    ]
   };
 
   const components = {
     h1: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <h2 className="font-serif text-3xl md:text-4xl mt-12 mb-6 text-white" {...props} />,
     h2: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <h2 className="font-serif text-3xl mt-10 mb-5 text-[#E6E0D4]" {...props} />,
+    h3: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <h3 className="font-serif text-2xl mt-8 mb-4 text-[#D4AF37]" {...props} />,
     p: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <p className="text-gray-300 font-light leading-relaxed mb-6 text-lg" {...props} />,
+    strong: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <strong className="font-semibold text-white" {...props} />,
     ul: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <ul className="list-disc pl-6 mb-6 text-gray-300 font-light" {...props} />,
     li: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <li className="mb-2" {...props} />,
     a: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <a className="text-[#B28A4A] hover:underline" {...props} />,
     blockquote: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <blockquote className="border-l-2 border-[#B28A4A] pl-6 my-8 italic text-xl text-gray-400 font-serif" {...props} />,
+    table: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <div className="overflow-x-auto my-8 rounded-2xl border border-white/10"><table className="w-full text-left border-collapse text-sm" {...props} /></div>,
+    thead: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <thead className="bg-[#0E2E1D] text-[#D4AF37] uppercase text-xs tracking-wider" {...props} />,
+    th: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <th className="py-3.5 px-4 font-semibold border-b border-white/10" {...props} />,
+    td: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <td className="py-3 px-4 text-gray-300 border-b border-white/5" {...props} />,
     AISummaryBox,
     InternalLinkingMesh,
   };
@@ -117,9 +146,12 @@ export default async function InsightPost({ params }: { params: Promise<{ slug: 
             <p className="text-gray-400 font-light mb-8 max-w-xl mx-auto">
               Discover the pinnacle of riverside luxury on Sinhgad Road. Schedule a private tour of our 2 & 3 BHK signature residences today.
             </p>
-            <button className="px-8 py-4 bg-[#d4af37] text-slate-900 font-sans tracking-[0.2em] uppercase text-xs font-bold hover:bg-white transition-colors">
+            <Link
+              href="/kolte-patil-the-reserve-contact"
+              className="inline-block px-8 py-4 bg-[#d4af37] text-slate-900 font-sans tracking-[0.2em] uppercase text-xs font-bold hover:bg-white transition-colors"
+            >
               Request VIP Access
-            </button>
+            </Link>
           </div>
 
           <RelatedArticles articles={getAllInsights().filter(a => a.slug !== post.slug).slice(0, 3).map(a => a.meta)} />

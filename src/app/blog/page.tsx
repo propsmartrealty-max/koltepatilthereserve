@@ -122,12 +122,19 @@ export default function BlogPage() {
             title="Explore The Reserve Real Estate Dossier" 
             links={[
               { title: "Kolte Patil The Reserve Price & Cost Sheet", url: "/kolte-patil-the-reserve-price" },
+              { title: "2 BHK (791 Sq.Ft.) Residences", url: "/kolte-patil-the-reserve-2-bhk" },
+              { title: "3 BHK (1,016 Sq.Ft.) Residences", url: "/kolte-patil-the-reserve-3-bhk" },
+              { title: "4 BHK Jodi Luxury Residences", url: "/kolte-patil-the-reserve-4-bhk-jodi" },
+              { title: "Kolte Patil The Reserve Sinhgad Road", url: "/kolte-patil-the-reserve-sinhgad-road" },
+              { title: "Flats Near Nanded City Pune", url: "/kolte-patil-the-reserve-nanded-city" },
+              { title: "Vadgaon Khurd Riverside Living", url: "/kolte-patil-the-reserve-vadgaon-khurd" },
               { title: "Download Official Project E-Brochure PDF", url: "/kolte-patil-the-reserve-brochure" },
               { title: "Vyana 2 & 3 BHK Floor Plans", url: "/kolte-patil-the-reserve-floor-plans" },
               { title: "MahaRERA PM1261012600748 Legal Hub", url: "/kolte-patil-the-reserve-rera" },
               { title: "Live Construction Status & On-Site Updates", url: "/kolte-patil-the-reserve-construction-status" },
               { title: "Towers T5, T6, T7 Elevation & Layouts", url: "/kolte-patil-the-reserve-towers" },
               { title: "21-Acre Master Layout Plan", url: "/kolte-patil-the-reserve-master-layout" },
+              { title: "Investment & Appreciation Potential", url: "/kolte-patil-the-reserve-investment" },
               { title: "Sales Office & Site Navigation", url: "/kolte-patil-the-reserve-contact" },
             ]} 
           />
