@@ -48,5 +48,6 @@ Disallow: /private/
 Disallow: /thank-you
 
 Sitemap: https://koltepatil.digital/sitemap.xml
+Sitemap: https://koltepatil.digital/sitemap-news.xml
 Sitemap: https://koltepatil.digital/rss.xml
 Sitemap: https://koltepatil.digital/feed.xml

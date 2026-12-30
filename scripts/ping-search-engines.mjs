@@ -189,7 +189,14 @@ async function main() {
       const { access_token: token } = await tokRes.json();
       if (token) {
         const encSite = encodeURIComponent(`sc-domain:${DOMAIN}`);
-        for (const sm of [SITEMAP_URL, `${BASE_URL}/rss.xml`]) {
+        for (const sm of [
+          SITEMAP_URL,
+          `${BASE_URL}/sitemap-core.xml`,
+          `${BASE_URL}/sitemap-localities.xml`,
+          `${BASE_URL}/sitemap-editorial.xml`,
+          `${BASE_URL}/sitemap-news.xml`,
+          `${BASE_URL}/rss.xml`,
+        ]) {
           const putRes = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${encSite}/sitemaps/${encodeURIComponent(sm)}`, {
             method: 'PUT',
             headers: { Authorization: `Bearer ${token}` },

@@ -29,8 +29,10 @@ jobs:
       - name: Install Dependencies
         run: npm install --no-audit --no-fund
 
-      - name: Generate RSS & Atom Syndication Feeds
-        run: node scripts/generate-rss-feed.mjs
+      - name: Generate RSS & Google Sitemap Index
+        run: |
+          node scripts/generate-rss-feed.mjs
+          node scripts/generate-sitemaps.mjs
 
       - name: Google Search Console Sitemap Sync & IndexNow Dispatch
         run: node scripts/ping-search-engines.mjs
