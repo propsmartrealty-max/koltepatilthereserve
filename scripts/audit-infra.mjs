@@ -11,7 +11,7 @@ import http from 'http';
 
 const CANONICAL_HOST = 'koltepatil.digital';
 const FALLBACK_ORIGIN = 'koltepatilthereserve.pages.dev';
-const REDIRECT_HOSTS = ['www.koltepatil.digital', 'thereserve.koltepatil.digital'];
+const REDIRECT_HOSTS = ['www.koltepatil.digital'];
 
 function requestHeaders(url) {
   return new Promise((resolve) => {
