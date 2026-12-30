@@ -34,7 +34,6 @@ export default function KoltePatilAmenitiesLayout({ children }: { children: Reac
 
   return (
     <>
-      <h1 className="sr-only">Kolte Patil The Reserve Amenities & 19,750 Sq.Ft. Clubhouse Sinhgad Road Pune</h1>
       <Script id="json-ld-kolte-patil-amenities" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {children}
     </>

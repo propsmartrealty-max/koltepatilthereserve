@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import { Button } from "@/components/ui/Button";
 import Link from "next/link";
 import { CheckCircle } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Enquiry Confirmed | The Reserve by Kolte Patil Pune",
+  description: "Your enquiry for The Reserve by Kolte-Patil, Sinhgad Road, Pune has been received.",
+  robots: { index: false, follow: false },
+};
 
 export default function ThankYouPage() {
   return (

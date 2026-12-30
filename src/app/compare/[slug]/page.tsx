@@ -66,7 +66,7 @@ export default async function ComparePost({ params }: { params: Promise<{ slug: 
   };
 
   const components = {
-    h1: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <h1 className="font-serif text-4xl mt-12 mb-6 text-white" {...props} />,
+    h1: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <h2 className="font-serif text-3xl md:text-4xl mt-12 mb-6 text-white" {...props} />,
     h2: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <h2 className="font-serif text-3xl mt-10 mb-5 text-[#E6E0D4]" {...props} />,
     p: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <p className="text-gray-300 font-light leading-relaxed mb-6 text-lg" {...props} />,
     ul: (props: any /* eslint-disable-line @typescript-eslint/no-explicit-any */) => <ul className="list-disc pl-6 mb-6 text-gray-300 font-light" {...props} />,

@@ -43,7 +43,6 @@ export default function KoltePatilFloorPlansLayout({ children }: { children: Rea
 
   return (
     <>
-      <h1 className="sr-only">Kolte Patil The Reserve Floor Plans - 2 & 3 BHK Blueprints Sinhgad Road Pune</h1>
       <Script id="json-ld-kolte-patil-floorplans" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {children}
     </>

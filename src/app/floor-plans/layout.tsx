@@ -35,7 +35,6 @@ export default function FloorPlansLayout({ children }: { children: React.ReactNo
 
   return (
     <>
-      <h1 className="sr-only">2 & 3 BHK Luxury Floor Plans in Pune by Kolte Patil Sinhgad Road</h1>
       <Script id="json-ld-floorplans" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {children}
     </>

@@ -43,7 +43,6 @@ export default function KoltePatilLocationLayout({ children }: { children: React
 
   return (
     <>
-      <h1 className="sr-only">Kolte Patil The Reserve Location & Address - Vadgaon Khurd, Sinhgad Road, Pune</h1>
       <Script id="json-ld-kolte-patil-location" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {children}
     </>

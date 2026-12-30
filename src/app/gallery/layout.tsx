@@ -15,7 +15,6 @@ export const metadata: Metadata = {
 export default function GalleryLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <h1 className="sr-only">Kolte Patil The Reserve Image Gallery - Sinhgad Road, Pune</h1>
       {children}
     </>
   );

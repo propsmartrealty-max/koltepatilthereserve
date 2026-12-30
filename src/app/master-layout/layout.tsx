@@ -15,7 +15,6 @@ export const metadata: Metadata = {
 export default function MasterLayoutLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <h1 className="sr-only">21 Acre Master Layout - The Reserve by Kolte Patil Sinhgad Road</h1>
       {children}
     </>
   );

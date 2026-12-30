@@ -15,7 +15,6 @@ export const metadata: Metadata = {
 export default function StampDutyCalculatorLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <h1 className="sr-only">Stamp Duty and Registration Calculator Pune - The Reserve by Kolte Patil</h1>
       {children}
     </>
   );

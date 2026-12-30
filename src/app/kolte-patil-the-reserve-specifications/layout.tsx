@@ -21,7 +21,6 @@ export const metadata: Metadata = {
 export default function KoltePatilSpecificationsLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <h1 className="sr-only">Kolte Patil The Reserve Specifications - Sinhgad Road Pune</h1>
       {children}
     </>
   );

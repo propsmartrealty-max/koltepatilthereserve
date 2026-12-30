@@ -27,7 +27,6 @@ export default function AmenitiesLayout({ children }: { children: React.ReactNod
 
   return (
     <>
-      <h1 className="sr-only">Ultra-Luxury Amenities at The Reserve by Kolte Patil Sinhgad Road</h1>
       <Script id="json-ld-amenities" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {children}
     </>

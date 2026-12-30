@@ -36,7 +36,6 @@ export default function LocationLayout({ children }: { children: React.ReactNode
 
   return (
     <>
-      <h1 className="sr-only">Location & Connectivity - The Reserve by Kolte Patil, Sinhgad Road, Pune</h1>
       <Script id="json-ld-location" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {children}
     </>

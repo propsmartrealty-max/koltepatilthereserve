@@ -15,7 +15,6 @@ export const metadata: Metadata = {
 export default function EmiCalculatorLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <h1 className="sr-only">Home Loan EMI Calculator - The Reserve by Kolte Patil Sinhgad Road</h1>
       {children}
     </>
   );

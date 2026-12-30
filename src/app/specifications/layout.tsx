@@ -15,7 +15,6 @@ export const metadata: Metadata = {
 export default function SpecificationsLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <h1 className="sr-only">Luxury Project Specifications - The Reserve Sinhgad Road</h1>
       {children}
     </>
   );
