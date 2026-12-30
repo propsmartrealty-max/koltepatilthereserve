@@ -68,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/kolte-patil-the-reserve-sample-flat', priority: 0.95, changeFrequency: 'weekly' as const },
     { route: '/kolte-patil-the-reserve-investment', priority: 0.95, changeFrequency: 'weekly' as const },
     { route: '/kolte-patil-the-reserve-4-bhk-jodi', priority: 0.95, changeFrequency: 'weekly' as const },
+    { route: '/kolte-patil-kharadi-new-launch', priority: 0.98, changeFrequency: 'daily' as const },
     { route: '/kolte-patil-the-reserve-price', priority: 0.98, changeFrequency: 'daily' as const },
     { route: '/kolte-patil-the-reserve-brochure', priority: 0.98, changeFrequency: 'daily' as const },
     { route: '/kolte-patil-the-reserve-floor-plans', priority: 0.98, changeFrequency: 'daily' as const },

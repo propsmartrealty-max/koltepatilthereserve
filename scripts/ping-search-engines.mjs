@@ -31,6 +31,7 @@ const HIGH_PRIORITY_URLS = [
   `${BASE_URL}/kolte-patil-the-reserve-sample-flat`,
   `${BASE_URL}/kolte-patil-the-reserve-investment`,
   `${BASE_URL}/kolte-patil-the-reserve-4-bhk-jodi`,
+  `${BASE_URL}/kolte-patil-kharadi-new-launch`,
   `${BASE_URL}/kolte-patil-the-reserve-price`,
   `${BASE_URL}/kolte-patil-the-reserve-brochure`,
   `${BASE_URL}/kolte-patil-the-reserve-floor-plans`,

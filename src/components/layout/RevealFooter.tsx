@@ -105,6 +105,7 @@ export default function RevealFooter() {
               <li><Link href="/the-reserve-sinhgad-road-connectivity" className="hover:text-[#D4AF37] transition-colors">Sinhgad Road Connectivity</Link></li>
               <li><Link href="/kolte-patil-the-reserve-review" className="hover:text-[#D4AF37] transition-colors">Project Review & Pros/Cons</Link></li>
               <li><Link href="/kolte-patil-developers-pune-projects" className="hover:text-[#D4AF37] transition-colors">Kolte-Patil Pune Projects</Link></li>
+              <li><Link href="/kolte-patil-kharadi-new-launch" className="hover:text-[#D4AF37] transition-colors font-medium text-[#D4AF37]">Kolte-Patil Kharadi New Launch</Link></li>
               <li><Link href="/the-club" className="hover:text-[#D4AF37] transition-colors">The Club Privileges</Link></li>
               <li><Link href="/kolte-patil-the-reserve-specifications" className="hover:text-[#D4AF37] transition-colors">Architectural Specifications</Link></li>
               <li><Link href="/gallery" className="hover:text-[#D4AF37] transition-colors">Visual Gallery</Link></li>
