@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { locationData, configData, investmentData, projectData } from '@/lib/seoData';
+import { locationData, configData, investmentData } from '@/lib/seoData';
 import { getAllInsights, getAllGuides, getAllCompares } from '@/lib/mdx';
 
 export const dynamic = 'force-static';
@@ -104,32 +104,69 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: getImagesForRoute(item.route),
   }));
 
-  // 2. Dynamic Location Micro-Market Pages
-  const locationRoutes = Object.keys(locationData).map((market) => ({
-    url: `${baseUrl}/location/${market}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.85,
-    images: getImagesForRoute(`/location/${market}`),
-  }));
+  // 2. Focused Core Sinhgad Road Corridor Micro-Market Pages (prevents doorway bloat)
+  const coreLocations = new Set([
+    'sinhgad-road',
+    'vadgaon-khurd',
+    'nanded-city',
+    'nanded-fata',
+    'nanded-phata',
+    'dhayari',
+    'dhayari-phata',
+    'vadgaon-budruk',
+    'anand-nagar',
+    'khadakwasla',
+    'warje',
+    'kothrud',
+  ]);
+  const locationRoutes = Object.keys(locationData)
+    .filter((market) => coreLocations.has(market))
+    .map((market) => ({
+      url: `${baseUrl}/location/${market}`,
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+      images: getImagesForRoute(`/location/${market}`),
+    }));
 
-  // 3. Dynamic Configuration Pages
-  const configRoutes = Object.keys(configData).map((config) => ({
-    url: `${baseUrl}/the-residences/${config}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.9,
-    images: getImagesForRoute(`/the-residences/${config}`),
-  }));
+  // 3. Confirmed & Core Configuration Pages (Vyana Phase I 2, 2.5 & 3 BHK focus)
+  const coreConfigs = new Set([
+    '2-bhk-pune',
+    '2-5-bhk-pune',
+    '3-bhk-pune',
+    '2-bhk-791-sqft-sinhgad-road',
+    '3-bhk-1016-sqft-sinhgad-road',
+    'riverside-apartments-pune',
+    'vastu-compliant-homes',
+    'luxury-apartments-pune',
+  ]);
+  const configRoutes = Object.keys(configData)
+    .filter((config) => coreConfigs.has(config))
+    .map((config) => ({
+      url: `${baseUrl}/the-residences/${config}`,
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+      images: getImagesForRoute(`/the-residences/${config}`),
+    }));
 
-  // 4. Dynamic Investment Intent Pages
-  const investmentRoutes = Object.keys(investmentData).map((intent) => ({
-    url: `${baseUrl}/investment/${intent}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.85,
-    images: defaultImages,
-  }));
+  // 4. Focused Investment Intent Pages
+  const coreInvestments = new Set([
+    'roi-apartments-pune',
+    'nri-investment-pune',
+    'nri-homes-dubai-gulf-usa',
+    'sinhgad-road-capital-appreciation',
+    'pune-ring-road-growth',
+  ]);
+  const investmentRoutes = Object.keys(investmentData)
+    .filter((intent) => coreInvestments.has(intent))
+    .map((intent) => ({
+      url: `${baseUrl}/investment/${intent}`,
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+      images: defaultImages,
+    }));
 
   // 5. Dynamic MDX Insight Articles
   const insights = getAllInsights();
@@ -161,18 +198,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: defaultImages,
   }));
 
-  // 8. Dynamic Project Feature Pages (exclude routes redirected in _redirects)
-  const projectRoutes = Object.keys(projectData)
-    .filter((feat) => feat !== 'rera-approvals-pm1261012600748')
-    .map((feat) => ({
-      url: `${baseUrl}/project/${feat}`,
-      lastModified: now,
-      changeFrequency: 'weekly' as const,
-      priority: 0.85,
-      images: getImagesForRoute(`/project/${feat}`),
-    }));
-
-  // 9. Interactive Financial SEO Tools
+  // 8. Interactive Financial SEO Tools
   const toolRoutes = [
     { route: '/tools/emi-calculator', priority: 0.9 },
     { route: '/tools/stamp-duty-calculator', priority: 0.9 },
@@ -192,7 +218,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...insightRoutes,
     ...guideRoutes,
     ...compareRoutes,
-    ...projectRoutes,
     ...toolRoutes,
   ];
 }
