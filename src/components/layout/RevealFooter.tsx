@@ -25,7 +25,7 @@ export default function RevealFooter() {
             <div className="relative h-12 w-28 shrink-0">
               <Image
                 src="/kolte-patil-logo.png"
-                alt="Kolte-Patil Developers Ltd"
+                alt="Kolte Patil The Reserve"
                 fill
                 sizes="120px"
                 className="object-contain object-left filter brightness-110"
@@ -268,14 +268,25 @@ export default function RevealFooter() {
           </div>
         </div>
 
-        {/* LEGAL DISCLAIMER */}
-        <div className="py-8 text-[9px] text-white/40 leading-relaxed max-w-5xl mx-auto text-center font-light border-b border-white/10">
-          DISCLAIMER: The project is registered under MahaRERA as &lsquo;Vyana Phase-I-T5, T6, T7&rsquo; under Registration No: PM1261012600748, details available at maharera.maharashtra.gov.in. &ldquo;The Reserve&rdquo; is the marketing identity for the larger 21.03-acre master layout. All images, renders, maps, floor plans, and amenities depicted are artistic impressions and indicative for illustrative purposes only. The developer reserves the right to alter specifications, layouts, or amenities in compliance with statutory approvals.
+        {/* GOOGLE & MAHARERA COMPLIANCE DISCLAIMER */}
+        <div className="py-8 text-[11px] text-white/65 leading-relaxed max-w-5xl mx-auto text-center font-light border-b border-white/10 space-y-2">
+          <p>
+            <strong className="text-[#D4AF37] font-semibold uppercase tracking-wider">Disclaimer:</strong>{" "}
+            This website (https://koltepatil.digital) is an independent informational and marketing portal for{" "}
+            <strong className="text-white/90 font-medium">Kolte Patil The Reserve</strong> at Vadgaon Khurd, Sinhgad Road, Pune, and is not the official corporate website of the promoter. The Phase I enclave is registered with MahaRERA under{" "}
+            <strong className="text-white/90 font-medium">Vyana Phase-I — Towers T5, T6 &amp; T7 (MahaRERA Reg. No: PM1261012600748)</strong>, verifiable at{" "}
+            <a href="https://maharera.maharashtra.gov.in" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] underline hover:text-white">
+              maharera.maharashtra.gov.in
+            </a>.
+          </p>
+          <p>
+            All floor plans, carpet areas, indicative prices, renders, visuals, distances, and amenities are for general informational purposes only and do not constitute an offer or legal contract. Prices and unit availability are subject to change without prior notice as per official cost sheets and statutory RERA approvals.
+          </p>
         </div>
 
         {/* BOTTOM COPYRIGHT & LEGAL LINKS */}
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] text-white/50 uppercase tracking-[0.2em]">
-          <p>© {new Date().getFullYear()} The Reserve by Kolte-Patil Developers Ltd. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Kolte Patil The Reserve All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-[#D4AF37] transition-colors py-1.5 inline-block">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-[#D4AF37] transition-colors py-1.5 inline-block">Terms of Use</Link>

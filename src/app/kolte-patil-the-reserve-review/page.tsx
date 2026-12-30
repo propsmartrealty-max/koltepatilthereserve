@@ -26,7 +26,7 @@ export default function KoltePatilTheReserveReviewPage() {
       h1="Kolte Patil The Reserve Review: Pros, Cons & Buyer Verdict"
       subtitle="An objective look at Vyana Phase I at The Reserve (Vadgaon Khurd, Sinhgad Road) — evaluating its 21.03-acre master plan, 791 & 1,016 sq.ft. layouts, Aluform build quality, and Sinhgad Road traffic/infra outlook."
       highlights={[
-        { label: "Developer Track Record", value: "33+ Years", detail: "NSE/BSE listed Kolte-Patil Developers Ltd" },
+        { label: "Developer Track Record", value: "33+ Years", detail: "NSE/BSE listed Kolte Patil The Reserve" },
         { label: "Open Space Ratio", value: "70%+", detail: "21.03-acre low-density riverfront layout" },
         { label: "Build Technology", value: "100% Aluform", detail: "Monolithic concrete with 3.05 m slab height" },
         { label: "Legal Verification", value: "MahaRERA", detail: "Vyana Phase I ID: PM1261012600748" },
@@ -58,7 +58,7 @@ export default function KoltePatilTheReserveReviewPage() {
         subtitle: "Independent evaluation across developer track record, construction, livability, and commute factors.",
         headers: ["Evaluation Pillar", "Scorecard Rating", "Verified Observation"],
         rows: [
-          ["Developer Credibility", "Strong (NSE/BSE Listed)", "Kolte-Patil Developers Ltd — 33+ years, 25M+ sq.ft. delivered"],
+          ["Developer Credibility", "Strong (NSE/BSE Listed)", "Kolte Patil The Reserve — 33+ years, 25M+ sq.ft. delivered"],
           ["Master Plan & Open Space", "9.5 / 10", "21.03 acres with 70%+ open riverside greens & NDA hill views"],
           ["Construction & Ceiling", "9.4 / 10", "100% monolithic Aluform + 3.05 m slab-to-slab ceiling height"],
           ["RERA & Legal Clarity", "Verified", "Vyana Phase I registered under MahaRERA PM1261012600748"],

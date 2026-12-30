@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import SerpClusterPage from "@/components/seo/SerpClusterPage";
 
 export const metadata: Metadata = {
-  title: "Kolte Patil Developers Pune Projects | The Reserve Sinhgad Road Flagship",
+  title: "Kolte Patil The Reserve Pune Projects | The Reserve Sinhgad Road Flagship",
   description:
-    "Explore Kolte-Patil Developers Ltd (NSE: KOLTEPATIL) Pune residential portfolio & flagship Sinhgad Road project: The Reserve (Vyana Phase I, MahaRERA PM1261012600748).",
+    "Explore Kolte Patil The Reserve (NSE: KOLTEPATIL) Pune residential portfolio & flagship Sinhgad Road project: The Reserve (Vyana Phase I, MahaRERA PM1261012600748).",
   keywords: [
     "Kolte Patil projects in Pune",
-    "Kolte Patil Developers Pune",
+    "Kolte Patil The Reserve Pune",
     "Kolte Patil Sinhgad Road project",
     "Kolte Patil Vadgaon Khurd project",
     "Kolte Patil MahaRERA projects Pune",
@@ -25,8 +25,8 @@ export default function KoltePatilDevelopersPuneProjectsPage() {
     <SerpClusterPage
       canonicalPath="/kolte-patil-developers-pune-projects"
       eyebrow="NSE: KOLTEPATIL • BSE: 532924 • 33+ Years"
-      h1="Kolte-Patil Developers Pune Projects — Featuring The Reserve"
-      subtitle="Backed by over three decades of 'Creation, not Construction' across Pune, Mumbai, and Bengaluru, Kolte-Patil Developers Ltd presents its 21.03-acre South-West Pune flagship: The Reserve at Vadgaon Khurd, Sinhgad Road."
+      h1="Kolte Patil The Reserve Pune Projects — Featuring The Reserve"
+      subtitle="Backed by over three decades of 'Creation, not Construction' across Pune, Mumbai, and Bengaluru, Kolte Patil The Reserve presents its 21.03-acre South-West Pune flagship: The Reserve at Vadgaon Khurd, Sinhgad Road."
       highlights={[
         { label: "Legacy", value: "33+ Years", detail: "Trusted Grade-A listed Pune developer" },
         { label: "Delivered Footprint", value: "25M+ Sq.Ft.", detail: "Across residential & integrated townships" },
@@ -60,7 +60,7 @@ export default function KoltePatilDevelopersPuneProjectsPage() {
       ]}
       relatedLinks={[
         { title: "Kolte Patil The Reserve Sinhgad Road", url: "/kolte-patil-the-reserve-sinhgad-road" },
-        { title: "About Kolte-Patil Developers Ltd", url: "/developer" },
+        { title: "About Kolte Patil The Reserve", url: "/developer" },
         { title: "Vyana Phase I Master Layout", url: "/kolte-patil-the-reserve-master-layout" },
         { title: "Download Official Brochure", url: "/kolte-patil-the-reserve-brochure" },
         { title: "Pune Real Estate Portfolio 2026 Guide", url: "/guides/kolte-patil-pune-projects-portfolio-2026-the-reserve-sinhgad-road" },

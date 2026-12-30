@@ -839,7 +839,7 @@ export default function Home() {
             <span className="italic font-light text-[#D4AF37]">Pune&apos;s Architectural Skyline</span>
           </h2>
           <p className="mt-4 text-[#C8D6CF] text-sm md:text-base font-light max-w-2xl mx-auto leading-relaxed">
-            Founded in 1991, Kolte-Patil Developers Ltd (BSE: 532924, NSE: KOLTEPATIL) is Pune&apos;s premier real estate company, with over 25 million sq.ft. of benchmark developments delivered across Pune, Mumbai, and Bengaluru.
+            Founded in 1991, Kolte Patil The Reserve (BSE: 532924, NSE: KOLTEPATIL) is Pune&apos;s premier real estate company, with over 25 million sq.ft. of benchmark developments delivered across Pune, Mumbai, and Bengaluru.
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mt-12">

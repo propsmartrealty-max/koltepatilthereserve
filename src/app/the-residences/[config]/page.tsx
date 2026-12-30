@@ -84,7 +84,7 @@ export default async function ConfigurationPage({
     image: `https://koltepatil.digital${floorplanImage}`,
     brand: {
       "@type": "Brand",
-      name: "Kolte-Patil Developers Ltd",
+      name: "Kolte Patil The Reserve",
     },
     aggregateRating: {
       "@type": "AggregateRating",
@@ -101,7 +101,7 @@ export default async function ConfigurationPage({
       availability: "https://schema.org/InStock",
       seller: {
         "@type": "RealEstateAgent",
-        name: "Kolte-Patil Developers Ltd",
+        name: "Kolte Patil The Reserve",
       },
     },
   };

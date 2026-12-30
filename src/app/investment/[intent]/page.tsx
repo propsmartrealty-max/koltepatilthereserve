@@ -114,7 +114,7 @@ export default async function InvestmentIntentPage({
                 Developer Security
               </span>
               <span className="font-serif text-lg text-white font-semibold block">
-                Kolte-Patil Developers Ltd
+                Kolte Patil The Reserve
               </span>
               <span className="text-white/60 text-xs font-light mt-1 block">
                 NSE/BSE Listed • 33+ Yrs • CRISIL Rated

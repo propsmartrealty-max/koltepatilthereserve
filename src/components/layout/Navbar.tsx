@@ -47,7 +47,7 @@ export default function Navbar() {
             <div className="relative h-9 w-9 rounded-lg overflow-hidden bg-white shrink-0">
               <Image
                 src="/kolte-patil-logo.jpg"
-                alt="Kolte-Patil Developers Ltd"
+                alt="Kolte Patil The Reserve"
                 fill
                 sizes="36px"
                 priority
@@ -228,7 +228,7 @@ export default function Navbar() {
 
             {/* Bottom Credits */}
             <div className="max-w-5xl mx-auto w-full pt-8 mt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center text-xs text-white/40 font-light">
-              <span>© {new Date().getFullYear()} The Reserve by Kolte-Patil Developers Ltd.</span>
+              <span>© {new Date().getFullYear()} Kolte Patil The Reserve</span>
               <span className="mt-2 sm:mt-0 font-mono text-[11px] text-[#D4AF37]/80">
                 Vadgaon Khurd, Sinhgad Road, Pune
               </span>

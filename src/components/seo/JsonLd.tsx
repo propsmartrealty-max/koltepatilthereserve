@@ -7,12 +7,12 @@ export default function JsonLd() {
       {
         "@type": "Organization",
         "@id": "https://koltepatil.digital/#organization",
-        "name": "Kolte-Patil Developers Ltd",
+        "name": "Kolte Patil The Reserve",
         "url": "https://www.koltepatil.com",
         "logo": {
           "@type": "ImageObject",
           "url": "https://koltepatil.digital/kolte-patil-logo.jpg",
-          "caption": "Kolte-Patil Developers Ltd Logo"
+          "caption": "Kolte Patil The Reserve Logo"
         },
         "telephone": "+91-7744009295",
         "description": "Pune's leading real estate developer with over 3 decades of excellence, shaping the skyline of Pune, Mumbai, and Bengaluru.",
@@ -426,7 +426,7 @@ export default function JsonLd() {
         "image": "https://koltepatil.digital/images/gallery/vyana-towers.jpg",
         "brand": {
           "@type": "Brand",
-          "name": "Kolte-Patil Developers Ltd"
+          "name": "Kolte Patil The Reserve"
         },
         "aggregateRating": {
           "@type": "AggregateRating",
@@ -512,7 +512,7 @@ export default function JsonLd() {
             "name": "Who is the developer of The Reserve?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The project is developed by Kolte-Patil Developers Ltd (NSE: KOLTEPATIL, BSE: 532924), a leading publicly listed real estate developer with over 33 years of heritage and 25+ million sq. ft. delivered across Pune, Mumbai, and Bengaluru."
+              "text": "The project is developed by Kolte Patil The Reserve (NSE: KOLTEPATIL, BSE: 532924), a leading publicly listed real estate developer with over 33 years of heritage and 25+ million sq. ft. delivered across Pune, Mumbai, and Bengaluru."
             }
           }
         ]

@@ -53,7 +53,7 @@ export default function PricingPage() {
     "description": "Luxury 2 & 3 BHK riverside residences at Vadgaon Khurd, Sinhgad Road, Pune. MahaRERA PM1261012600748.",
     "brand": {
       "@type": "Brand",
-      "name": "Kolte-Patil Developers Ltd"
+      "name": "Kolte Patil The Reserve"
     },
     "offers": {
       "@type": "AggregateOffer",
@@ -65,7 +65,7 @@ export default function PricingPage() {
       "availability": "https://schema.org/InStock",
       "seller": {
         "@type": "Organization",
-        "name": "Kolte-Patil Developers Ltd"
+        "name": "Kolte Patil The Reserve"
       }
     }
   };

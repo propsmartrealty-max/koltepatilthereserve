@@ -66,7 +66,7 @@ export default function KoltePatilTheReserveReraPage() {
     { label: "MahaRERA Registration No.", value: "PM1261012600748", highlight: true },
     { label: "Project Registered Name", value: "Vyana Phase-I-T5, T6, T7", highlight: false },
     { label: "Marketing Identity", value: "The Reserve by Kolte-Patil", highlight: false },
-    { label: "Promoter / Developer", value: "Kolte-Patil Developers Ltd (NSE: KOLTEPATIL, BSE: 532924)", highlight: false },
+    { label: "Promoter / Developer", value: "Kolte Patil The Reserve (NSE: KOLTEPATIL, BSE: 532924)", highlight: false },
     { label: "Project Location", value: "Survey Nos. 39/41/42/43/44/45/46/59/parts, Vadgaon Khurd, Sinhgad Road, Pune - 411041", highlight: false },
     { label: "Master Development Area", value: "21.03 Acres (Phase 1: 6.95 Acres)", highlight: false },
     { label: "Total Sanctioned Units (Phase 1)", value: "487 Luxury Residences", highlight: false },

@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     "Kolte Patil The Reserve Sinhgad Road",
     "The Reserve Sinhgad Road Pune",
     "Kolte Patil Sinhgad Road Pune",
-    "Kolte-Patil Developers Ltd Pune",
+    "Kolte Patil The Reserve Pune",
     // Phase 1 Enclave
     "Vyana at The Reserve",
     "Vyana The Reserve Pune",
@@ -101,9 +101,9 @@ export const metadata: Metadata = {
     "Top Residential Projects in Pune 2026",
     "Best Luxury Projects in Pune Real Estate"
   ],
-  authors: [{ name: "Kolte-Patil Developers Ltd" }],
-  creator: "Kolte-Patil Developers Ltd",
-  publisher: "Kolte-Patil Developers Ltd",
+  authors: [{ name: "Kolte Patil The Reserve" }],
+  creator: "Kolte Patil The Reserve",
+  publisher: "Kolte Patil The Reserve",
   openGraph: {
     type: "website",
     locale: "en_IN",

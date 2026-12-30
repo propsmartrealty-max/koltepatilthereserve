@@ -139,7 +139,7 @@ export default function CommandPalette() {
                   <kbd className="px-2 py-1 bg-slate-800 rounded font-mono text-[10px]">esc</kbd>
                   <span>to close</span>
                 </div>
-                <span>Kolte Patil Developers</span>
+                <span>Kolte Patil The Reserve</span>
               </div>
             </motion.div>
           </div>

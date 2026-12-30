@@ -22,7 +22,7 @@ export default function FloorPlansLayout({ children }: { children: React.ReactNo
     "description": "Premium 2 and 3 BHK riverside residences by Kolte Patil on Sinhgad Road, Pune. 791 and 1,016 sq. ft. carpet areas with 3.05 m slab heights.",
     "brand": {
       "@type": "Brand",
-      "name": "Kolte Patil Developers"
+      "name": "Kolte Patil The Reserve"
     },
     "offers": {
       "@type": "AggregateOffer",

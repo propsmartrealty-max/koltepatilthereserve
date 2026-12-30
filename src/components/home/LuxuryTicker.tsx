@@ -13,7 +13,7 @@ export default function LuxuryTicker() {
     "Full Aluform Monolithic Structure",
     "3.05 m Slab-to-Slab Heights",
     "Adjoining Upcoming Pune Ring Road",
-    "By Kolte-Patil Developers Ltd"
+    "By Kolte Patil The Reserve"
   ];
 
   return (

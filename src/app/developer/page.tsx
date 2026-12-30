@@ -3,8 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = {
-  title: "The Developer | Kolte-Patil Developers Ltd",
-  description: "Learn about the 30+ year legacy, excellence, and trust behind Kolte-Patil Developers Ltd. Makers of The Reserve, Life Republic, and 24K Luxury.",
+  title: "The Developer | Kolte Patil The Reserve",
+  description: "Learn about the 30+ year legacy, excellence, and trust behind Kolte Patil The Reserve Makers of The Reserve, Life Republic, and 24K Luxury.",
 };
 
 export default function DeveloperPage() {
@@ -32,7 +32,7 @@ export default function DeveloperPage() {
               Creation, <span className="italic font-light text-[#d4af37]">Not Construction.</span>
             </h1>
             <p className="text-white/70 font-light text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
-              Founded over three decades ago, Kolte-Patil Developers Ltd. (NSE: KOLTEPATIL, BSE: 532924) is Pune&apos;s foremost real estate brand. Driven by our core philosophy of &apos;Creation, not construction&apos;, we have shaped over 25 million sq. ft. of landmark landmarks across Pune, Mumbai, and Bengaluru.
+              Founded over three decades ago, Kolte Patil The Reserve (NSE: KOLTEPATIL, BSE: 532924) is Pune&apos;s foremost real estate brand. Driven by our core philosophy of &apos;Creation, not construction&apos;, we have shaped over 25 million sq. ft. of landmark landmarks across Pune, Mumbai, and Bengaluru.
             </p>
           </div>
         </section>

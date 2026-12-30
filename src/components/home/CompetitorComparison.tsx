@@ -48,7 +48,7 @@ const comparisonData: FeatureRow[] = [
   },
   {
     parameter: "Developer Heritage",
-    reserve: "Kolte-Patil Developers Ltd (NSE/BSE Listed, 33+ Yrs, 25M+ Sq.Ft.)",
+    reserve: "Kolte Patil The Reserve (NSE/BSE Listed, 33+ Yrs, 25M+ Sq.Ft.)",
     reserveHighlight: true,
     township: "Regional Township Developers",
   },

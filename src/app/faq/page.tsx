@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     question: "Who is the developer of The Reserve?",
-    answer: "The Reserve is developed by Kolte-Patil Developers Ltd (NSE: KOLTEPATIL, BSE: 532924), a leading publicly listed real estate developer with over 33 years of heritage and 25+ million sq. ft. delivered across Pune, Mumbai, and Bengaluru."
+    answer: "The Reserve is developed by Kolte Patil The Reserve (NSE: KOLTEPATIL, BSE: 532924), a leading publicly listed real estate developer with over 33 years of heritage and 25+ million sq. ft. delivered across Pune, Mumbai, and Bengaluru."
   },
   {
     question: "How can I book a site visit or request official pricing?",

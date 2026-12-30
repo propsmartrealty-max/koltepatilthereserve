@@ -65,7 +65,7 @@ export default function BlogPage() {
     "url": "https://koltepatil.digital/blog",
     "publisher": {
       "@type": "Organization",
-      "name": "Kolte-Patil Developers Ltd",
+      "name": "Kolte Patil The Reserve",
       "logo": "https://koltepatil.digital/kolte-patil-logo.png"
     },
     "blogPost": allArticles.map((art) => ({

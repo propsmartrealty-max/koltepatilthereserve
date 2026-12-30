@@ -111,7 +111,7 @@ export default function KoltePatilKharadiNewLaunchPage() {
         "@id": `${canonicalUrl}#residence-entity`,
         name: "Kolte Patil Kharadi New Launch",
         description:
-          "Upcoming residential development by Kolte-Patil Developers Ltd in Kharadi, East Pune near EON IT Park and World Trade Center.",
+          "Upcoming residential development by Kolte Patil The Reserve in Kharadi, East Pune near EON IT Park and World Trade Center.",
         url: canonicalUrl,
         image: "https://koltepatil.digital/images/gallery/architectural-grandeur.jpg",
         address: {
@@ -129,7 +129,7 @@ export default function KoltePatilKharadiNewLaunchPage() {
         },
         brand: {
           "@type": "Brand",
-          name: "Kolte-Patil Developers Ltd",
+          name: "Kolte Patil The Reserve",
         },
       },
       {
@@ -177,7 +177,7 @@ export default function KoltePatilKharadiNewLaunchPage() {
 
           <p className="text-white/75 text-base md:text-lg max-w-3xl leading-relaxed font-light mb-8">
             An independent East Pune residential launch by{" "}
-            <strong className="text-white font-medium">Kolte-Patil Developers Ltd (NSE: KOLTEPATIL)</strong>{" "}
+            <strong className="text-white font-medium">Kolte Patil The Reserve (NSE: KOLTEPATIL)</strong>{" "}
             in Kharadi — minutes from EON IT Park, World Trade Center Pune, and Pune International Airport. Register for pre-launch floor plans, unit availability, and official cost sheets.
           </p>
         </header>

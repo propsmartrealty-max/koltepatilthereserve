@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const ogUrl = `https://koltepatil.digital/kolte-patil-logo.jpg`;
     return {
       title: `${meta.title} | Real Estate Market Trends | The Reserve by Kolte Patil`,
-      description: `${meta.excerpt} Stay ahead of Pune property trends. Read our latest insights and book a consultation with Kolte Patil developers today.`,
+      description: `${meta.excerpt} Stay ahead of Pune property trends. Read our latest insights and book a consultation with Kolte Patil The Reserve today.`,
       alternates: {
         canonical: `https://koltepatil.digital/insights/${resolvedParams.slug}`,
         languages: {
@@ -62,7 +62,7 @@ export default async function InsightPost({ params }: { params: Promise<{ slug: 
     "image": post.meta.coverImage ? [post.meta.coverImage] : [],
     "author": [{
         "@type": "Organization",
-        "name": "Kolte Patil Developers"
+        "name": "Kolte Patil The Reserve"
     }]
   };
 

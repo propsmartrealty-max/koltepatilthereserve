@@ -41,7 +41,7 @@ export default function KoltePatilTheReserveSinhgadRoadPage() {
           ],
           bullets: [
             "Official MahaRERA Registration (Vyana Phase I): PM1261012600748",
-            "Publicly listed developer: Kolte-Patil Developers Ltd (NSE: KOLTEPATIL)",
+            "Publicly listed developer: Kolte Patil The Reserve (NSE: KOLTEPATIL)",
             "Direct Mutha Riverfront edge and panoramic NDA hill views",
             "3 mins to Nanded City & Nanded Phata; 5 mins to D-Mart & Orchids School",
           ],

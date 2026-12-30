@@ -61,7 +61,7 @@ export default async function ComparePost({ params }: { params: Promise<{ slug: 
     "image": post.meta.coverImage ? [post.meta.coverImage] : [],
     "author": [{
         "@type": "Organization",
-        "name": "Kolte Patil Developers"
+        "name": "Kolte Patil The Reserve"
     }]
   };
 

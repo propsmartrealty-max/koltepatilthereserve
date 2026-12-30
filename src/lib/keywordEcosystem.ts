@@ -101,12 +101,12 @@ export const KEYWORD_ECOSYSTEM: KeywordClusterGroup[] = [
   },
   {
     id: "developer-ecosystem",
-    title: "Kolte-Patil Developers Ltd — Pune Residential Ecosystem",
+    title: "Kolte Patil The Reserve — Pune Residential Ecosystem",
     intent: "Navigational / Commercial",
     targetPath: "/developer",
     priority: "High",
     terms: [
-      "Kolte Patil Developers Pune",
+      "Kolte Patil The Reserve Pune",
       "Kolte Patil projects in Pune",
       "Kolte Patil Sinhgad Road project",
       "Kolte Patil Vadgaon Khurd project",

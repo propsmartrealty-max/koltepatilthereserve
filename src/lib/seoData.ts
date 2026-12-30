@@ -477,7 +477,7 @@ export const locationData: Record<string, { title: string; keyword: string; exce
     excerpt: "Compare Mohammed Wadi luxury apartments with Vyana Phase I at The Reserve (MahaRERA PM1261012600748)—100% Aluform monolithic build and 84×27 ft. resort pool.",
     distance: "14.5 km",
     driveTime: "27 mins",
-    highlight: "Exclusive 21.03-acre riverfront sanctuary by publicly listed Kolte-Patil Developers."
+    highlight: "Exclusive 21.03-acre riverfront sanctuary by publicly listed Kolte Patil The Reserve."
   },
   "pisoli": {
     title: "Flats in Pisoli vs The Reserve by Kolte Patil Sinhgad Road Pune",
@@ -867,7 +867,7 @@ export const masterFaqData = [
   {
     category: "Brand & Overview",
     q: "What is The Reserve by Kolte Patil?",
-    a: "The Reserve is a flagship 21.03-acre master-planned riverside development by Kolte-Patil Developers Ltd, situated at Vadgaon Khurd near Nanded Fata on Sinhgad Road, Pune. It offers luxury 2 & 3 BHK residences with 70%+ open-to-sky greens, a 19,750 sq.ft. clubhouse, and scenic NDA hill views."
+    a: "The Reserve is a flagship 21.03-acre master-planned riverside development by Kolte Patil The Reserve, situated at Vadgaon Khurd near Nanded Fata on Sinhgad Road, Pune. It offers luxury 2 & 3 BHK residences with 70%+ open-to-sky greens, a 19,750 sq.ft. clubhouse, and scenic NDA hill views."
   },
   {
     category: "Brand & Overview",
@@ -917,7 +917,7 @@ export const masterFaqData = [
   {
     category: "Developer Track Record",
     q: "Who is the developer of The Reserve?",
-    a: "The project is developed by Kolte-Patil Developers Ltd (NSE: KOLTEPATIL, BSE: 532924), a leading publicly listed real estate developer with over 33 years of heritage and 25+ million sq. ft. delivered across Pune, Mumbai, and Bengaluru."
+    a: "The project is developed by Kolte Patil The Reserve (NSE: KOLTEPATIL, BSE: 532924), a leading publicly listed real estate developer with over 33 years of heritage and 25+ million sq. ft. delivered across Pune, Mumbai, and Bengaluru."
   },
   {
     category: "Infrastructure & Growth",

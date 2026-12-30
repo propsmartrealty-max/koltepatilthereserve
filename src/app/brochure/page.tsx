@@ -54,11 +54,11 @@ export default function BrochurePage() {
     "fileFormat": "application/pdf",
     "author": {
       "@type": "Organization",
-      "name": "Kolte-Patil Developers Ltd"
+      "name": "Kolte Patil The Reserve"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Kolte-Patil Developers Ltd"
+      "name": "Kolte Patil The Reserve"
     }
   };
 
