@@ -117,7 +117,9 @@ export default function SpecificationsPage() {
           >
             Engineering & Quality
           </motion.p>
-          <SplitText text="Project Specifications" className="text-5xl md:text-7xl font-light tracking-tight mb-8 uppercase" delay={0.2} />
+          <h1 className="text-5xl md:text-7xl font-light tracking-tight mb-8 uppercase">
+            <SplitText text="Project Specifications" className="text-5xl md:text-7xl font-light tracking-tight uppercase" delay={0.2} />
+          </h1>
           <motion.p 
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 0.4 }}
             className="text-lg md:text-xl text-white/70 font-light max-w-3xl mx-auto leading-relaxed"
