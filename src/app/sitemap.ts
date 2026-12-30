@@ -97,7 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/privacy', priority: 0.5, changeFrequency: 'monthly' as const },
     { route: '/terms', priority: 0.5, changeFrequency: 'monthly' as const },
   ].map((item) => ({
-    url: `${baseUrl}${item.route}`,
+    url: item.route === '' ? `${baseUrl}/` : `${baseUrl}${item.route}`,
     lastModified: now,
     changeFrequency: item.changeFrequency,
     priority: item.priority,
@@ -203,7 +203,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/tools/emi-calculator', priority: 0.9 },
     { route: '/tools/stamp-duty-calculator', priority: 0.9 },
   ].map((item) => ({
-    url: `${baseUrl}${item.route}`,
+    url: item.route === '' ? `${baseUrl}/` : `${baseUrl}${item.route}`,
     lastModified: now,
     changeFrequency: 'weekly' as const,
     priority: item.priority,
